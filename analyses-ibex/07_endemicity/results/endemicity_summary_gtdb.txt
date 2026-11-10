@@ -1,0 +1,6 @@
+# Endemicity classification, 210 EQ genomes vs GTDB r226
+ALL                n=210  cosmo=150 (71.4%)  regional= 51 (24.3%)  endemic=  9 ( 4.3%)  no_global_hit=  9  no>=95%match=60 (28.6%)  medANI=98.3
+site S59           n=130  cosmo=107 (82.3%)  regional= 15 (11.5%)  endemic=  8 ( 6.2%)  no_global_hit=  8  no>=95%match=23 (17.7%)  medANI=98.7
+site S60           n= 80  cosmo= 43 (53.8%)  regional= 36 (45.0%)  endemic=  1 ( 1.2%)  no_global_hit=  1  no>=95%match=37 (46.2%)  medANI=97.0
+source WGS         n=123  cosmo=101 (82.1%)  regional= 17 (13.8%)  endemic=  5 ( 4.1%)  no_global_hit=  5  no>=95%match=22 (17.9%)  medANI=98.5
+source MAG         n= 87  cosmo= 49 (56.3%)  regional= 34 (39.1%)  endemic=  4 ( 4.6%)  no_global_hit=  4  no>=95%match=38 (43.7%)  medANI=97.8

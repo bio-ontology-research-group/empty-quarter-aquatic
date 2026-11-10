@@ -1,0 +1,38 @@
+RuBisCO (rbcL/cbbL) plasmid-vs-chromosome resolution — notes
+============================================================
+
+WHY rbcL initially matched nothing
+----------------------------------
+geNomad's marker DB labels the RuBisCO large-subunit gene with
+KO=K08965, Pfam=PF02788 (RuBisCO_large_N), TIGRFAM=TIGR03326, COG1850,
+description "Ribulose bisphosphate carboxylase large chain, N-terminal domain".
+It does NOT use KEGG K01601 or TIGR01108/02788/02789. The first pass searched
+only K01601 + those TIGRFAMs, so every rbcL was missed. Fix: add KO K08965
+(plus canonical K01601/K01602/cbbM) and Pfam PF00016/PF02788 with description
+confirmation, same KO-primary / Pfam-or-TIGRFAM-plus-description logic as Sox.
+
+Result (geNomad gene calls over all 211 genomes)
+------------------------------------------------
+rbcL large subunit: 18 hits in 16 genomes -> 14 chromosomal, 4 plasmid.
+rbcS small subunit: 18 chromosomal (context only; large subunit is the call).
+
+The 4 plasmid-borne rbcL are ALL Site-60 (sulfidic oasis):
+  MR60-2      contig_3   233,985 bp   plasmid_score 0.97
+  MR60-28     contig_1   233,987 bp   plasmid
+  EQ60_MAG03  ctg1401    233,984 bp   plasmid
+  EQ60_MAG40  ctg8311     20,720 bp   plasmid
+The three ~233,985 bp contigs are near-identical -> a shared ~234 kb
+RuBisCO-bearing megaplasmid recovered in three Site-60 genomes.
+geNomad topology = "No terminal repeats" for all four (high plasmid score but
+not graph-closed), so circular=no in the table; ONT long reads support the
+megaplasmid but assembly did not report terminal repeats.
+
+Caveat: EQ59_MAG39 (Site-59 Bacilli) is rubisco_inmodel=1 in the crosswalk but
+has NO RuBisCO gene in its geNomad gene calls (no K08965/PF02788/etc.). Its
+gap-filled-model rubisco flag therefore rests on a partial or divergent gene
+that geNomad's marker search did not recover, not on a contig that can be
+localized plasmid vs chromosome. Reported as undetected.
+
+Nitrogenase note: nifD+nifK detected, all chromosomal (EQ60_MAG27/28 etc.).
+nifH (K02588) is not recovered as a geNomad marker in the nif genomes (only the
+DRAT regulator K05951 appears), consistent with chromosomal nitrogenase.

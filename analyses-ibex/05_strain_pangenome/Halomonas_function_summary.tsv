@@ -1,0 +1,110 @@
+genus	category	query	gene	annotation	n_present	n_total	pct	core_or_accessory	n_S59	n_S60	genomes
+Halomonas	osmo_betaine	betABIT	yehX	Glycine betaine uptake system ATP-binding protein YehX	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	pcaH	Protocatechuate 3,4-dioxygenase beta chain	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bepA_4	Beta-barrel assembly-enhancing protease	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_ectoine	ectD	ectD	Ectoine dioxygenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yusV_1	putative siderophore transport system ATP-binding protein YusV	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bdhA_1	D-beta-hydroxybutyrate dehydrogenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	iutA_2	Ferric aerobactin receptor	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	rpoC	DNA-directed RNA polymerase subunit beta'	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	gbsA_2	Betaine aldehyde dehydrogenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betI_1	HTH-type transcriptional regulator BetI	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	patB	Cystathionine beta-lyase PatB	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpF_2	Na(+)/H(+) antiporter subunit F	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	hupB	DNA-binding protein HU-beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	glyS	Glycine--tRNA ligase beta subunit	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	etfB	Electron transfer flavoprotein subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpA_1	Na(+)/H(+) antiporter subunit A	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	yehW	Glycine betaine uptake system permease protein YehW	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yfhA_2	putative siderophore transport system permease protein YfhA	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betT_2	High-affinity choline transport protein	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	ureB	Urease subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_ectoine	ectA	ectA	L-2,4-diaminobutyric acid acetyltransferase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betI_2	HTH-type transcriptional regulator BetI	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	xynB	Beta-xylosidase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	pcaF	Beta-ketoadipyl-CoA thiolase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	rpoB	DNA-directed RNA polymerase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yfiY	putative siderophore-binding lipoprotein YfiY	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	translesion	recA	recA	Protein RecA	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	epmA	Elongation factor P--(R)-beta-lysine ligase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mnhE1_2	Na(+)/H(+) antiporter subunit E1	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	opuAA	Glycine betaine transport ATP-binding protein OpuAA	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	opuAA	Glycine betaine transport ATP-binding protein OpuAA	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yfiZ_2	putative siderophore transport system permease protein YfiZ	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	sucC	Succinate--CoA ligase [ADP-forming] subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	opuE_4	Osmoregulated proline transporter OpuE	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpF_1	Na(+)/H(+) antiporter subunit F	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	nhaAB	nhaC	Na(+)/H(+) antiporter NhaC	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	nrdF	Ribonucleoside-diphosphate reductase 2 subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	gmhB	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	opuAB	Glycine betaine transport system permease protein OpuAB	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	opuAB	Glycine betaine transport system permease protein OpuAB	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	fabY	Beta-ketoacyl-[acyl-carrier-protein] synthase FabY	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bepA_3	Beta-barrel assembly-enhancing protease	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpA_2	Na(+)/H(+) antiporter subunit A	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bauA	Beta-alanine--pyruvate aminotransferase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	oadB	Oxaloacetate decarboxylase beta chain	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	translesion	lexA	lexA_2	LexA repressor	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	group_1871	2-oxoisovalerate dehydrogenase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	translesion	lexA	lexA_1	LexA repressor	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betB	NAD/NADP-dependent betaine aldehyde dehydrogenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yfiZ_1	putative siderophore transport system permease protein YfiZ	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_ectoine	ectB	ectB	Diaminobutyrate--2-oxoglutarate transaminase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	nagZ	Beta-hexosaminidase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	yehZ	Glycine betaine-binding protein YehZ	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpD_2	Na(+)/H(+) antiporter subunit D	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	xynZ	Endo-1,4-beta-xylanase Z	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yusV_2	putative siderophore transport system ATP-binding protein YusV	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mnhE1_1	Na(+)/H(+) antiporter subunit E1	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	gbsA_1	Betaine aldehyde dehydrogenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	nhaAB	nhaP2_2	K(+)/H(+) antiporter NhaP2	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_nrps_pks	nrps_pks	pks5	Mycocerosic acid synthase-like polyketide synthase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_ectoine	ectC	ectC	L-ectoine synthase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bepA_2	Beta-barrel assembly-enhancing protease	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_nrps_pks	nrps_pks	ppsC_2	Phthiocerol synthesis polyketide synthase type I PpsC	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	dnaN	Beta sliding clamp	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	opuE_2	Osmoregulated proline transporter OpuE	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpG_1	Na(+)/H(+) antiporter subunit G	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	soxB	Sarcosine oxidase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	trpB	Tryptophan synthase beta chain	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betA	Oxygen-dependent choline dehydrogenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	translesion	lexA	lexA_3	LexA repressor	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mnhC1	Na(+)/H(+) antiporter subunit C1	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	group_2865	Beta-ketodecanoyl-[acyl-carrier-protein] synthase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	opuE_3	Osmoregulated proline transporter OpuE	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpD_1	Na(+)/H(+) antiporter subunit D	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	ihfB	Integration host factor subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bepA_1	Beta-barrel assembly-enhancing protease	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpG_2	Na(+)/H(+) antiporter subunit G	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	nhaAB	nhaD_1	Na(+)/H(+) antiporter NhaD	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	pntB	NAD(P) transhydrogenase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	nrdB	Ribonucleoside-diphosphate reductase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	group_3236	Glycine betaine transporter 2	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	group_3236	Glycine betaine transporter 2	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betT_1	High-affinity choline transport protein	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bepA_5	Beta-barrel assembly-enhancing protease	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	nhaAB	nhaD_2	Na(+)/H(+) antiporter NhaD	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yfhA_1	putative siderophore transport system permease protein YfhA	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	group_402	Glycine betaine/proline/choline transporter	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	group_402	Glycine betaine/proline/choline transporter	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	narY	Respiratory nitrate reductase 2 beta chain	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	iutA_1	Ferric aerobactin receptor	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpC	Na(+)/H(+) antiporter subunit C	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	pheT	Phenylalanine--tRNA ligase beta subunit	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	translesion	dinB_polIV	dinB	DNA polymerase IV	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	atpD	ATP synthase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	accD	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpB	Na(+)/H(+) antiporter subunit B	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	ampC	Beta-lactamase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	opuE_1	Osmoregulated proline transporter OpuE	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	ligE	Beta-etherase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bdhA_2	D-beta-hydroxybutyrate dehydrogenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	group_854	Glycine betaine/proline/choline transporter	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	group_854	Glycine betaine/proline/choline transporter	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	translesion	umuC	umuC	Protein UmuC	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_nrps_pks	nrps_pks	ppsC_1	Phthiocerol synthesis polyketide synthase type I PpsC	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	yehY	Glycine betaine uptake system permease protein YehY	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	blaP	Beta-lactamase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betL	Glycine betaine transporter BetL	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	betL	Glycine betaine transporter BetL	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	nhaAB	nhaP2_1	K(+)/H(+) antiporter NhaP2	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99

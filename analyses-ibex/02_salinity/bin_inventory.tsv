@@ -1,0 +1,13 @@
+catalog_key	mag_id	salinity_gL	gtdb_taxon	class	n_proteins	assembly_bytes
+FLYE-CONCOCT-59-SR1-70_33	EQ59_MAG29	70	Modicisalibacter sp.	Gammaproteobacteria	3847	4200741
+FLYE-MaxBin2-59-SR1-70.001	EQ59_MAG30	70	Cellvibrionaceae bacterium	Gammaproteobacteria	5104	4577044
+FLYE-MaxBin2-59-SR1-70.003_sub	EQ59_MAG31	70	Cellvibrionaceae bacterium	Gammaproteobacteria	6421	6804160
+FLYE-MaxBin2-59-SR1-70.006_sub	EQ59_MAG32	70	Modicisalibacter sp.	Gammaproteobacteria	4044	4274342
+METAMDBG-MaxBin2-59-SR1-70.003	EQ59_MAG33	70	Bacillus_BM sp.	Bacilli	4480	4567211
+METAMDBG-MaxBin2-59-SR1-70.006	EQ59_MAG34	70	Salirhabdus sp.	Bacilli	3947	4025389
+METAMDBG-MaxBin2-59-SR1-70.008	EQ59_MAG35	70	Salinimicrobium sp.	Bacteroidia	4513	4798493
+FLYE-MaxBin2-59-SR1-150.001	EQ59_MAG36	150	Vreelandella sp.	Gammaproteobacteria	3920	4331376
+FLYE-MaxBin2-59-SR1-150.002	EQ59_MAG37	150	Halobacillus aidingensis	Bacilli	4371	4412882
+METAMDBG-MaxBin2-59-SR1-150.004	EQ59_MAG38	150	Salinibacillus sp.	Bacilli	3894	3946009
+METAMDBG-MaxBin2-59-SR1-150.007	EQ59_MAG39	150	Bacillus_BM sp.	Bacilli	2654	2278266
+METAMDBG-MetaBAT2-59-SR1-150.1	EQ59_MAG40	150	Modicisalibacter sp.	Gammaproteobacteria	3591	3959853

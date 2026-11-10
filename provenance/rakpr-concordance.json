@@ -1,0 +1,67 @@
+{
+  "isolates_in_aquatic_catalogue": 124,
+  "isolates_with_rakpr_deposit_record": 105,
+  "identical_contig_sets": 1,
+  "genus_agreement": 105,
+  "species_agreement": 104,
+  "aquatic_clusters": 62,
+  "rakpr_clusters": 63,
+  "aquatic_clusters_split_in_rakpr": {
+    "85_3": [
+      "SC_130",
+      "SC_155"
+    ]
+  },
+  "rakpr_clusters_split_in_aquatic": {},
+  "trait_marker_agreement": {
+    "ectoine": {
+      "both_absent": 63,
+      "rakpr_only": 0,
+      "aquatic_only": 0,
+      "both_present": 42,
+      "agreement": 1.0
+    },
+    "kdp_potassium": {
+      "both_absent": 86,
+      "rakpr_only": 0,
+      "aquatic_only": 0,
+      "both_present": 19,
+      "agreement": 1.0
+    },
+    "dsrAB": {
+      "both_absent": 105,
+      "rakpr_only": 0,
+      "aquatic_only": 0,
+      "both_present": 0,
+      "agreement": 1.0
+    },
+    "taurine_dox": {
+      "both_absent": 87,
+      "rakpr_only": 14,
+      "aquatic_only": 0,
+      "both_present": 4,
+      "agreement": 0.8667
+    },
+    "umuC_tls": {
+      "both_absent": 34,
+      "rakpr_only": 48,
+      "aquatic_only": 0,
+      "both_present": 23,
+      "agreement": 0.5429
+    },
+    "t4ss_conj": {
+      "both_absent": 97,
+      "rakpr_only": 5,
+      "aquatic_only": 1,
+      "both_present": 2,
+      "agreement": 0.9429
+    },
+    "nir_denit": {
+      "both_absent": 83,
+      "rakpr_only": 1,
+      "aquatic_only": 1,
+      "both_present": 20,
+      "agreement": 0.981
+    }
+  }
+}

@@ -1,0 +1,7 @@
+knum	threshold	score_type	profile_type	definition
+K03502	302.07	full	all	DNA polymerase V umuC
+K03503	126.53	full	all	DNA polymerase V umuD
+K00368	198.93	full	all	nirK nitrite reductase (NO-forming)
+K15864	462.57	full	all	nirS nitrite reductase (NO-forming)
+K03199	555.10	full	all	type IV secretion system VirB4
+K03205	259.07	domain	all	type IV secretion system VirD4/TraG

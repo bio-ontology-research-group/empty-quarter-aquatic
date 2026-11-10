@@ -1,0 +1,99 @@
+{
+  "species_assignment": {
+    "all": {
+      "genomes": 211,
+      "species_unassigned": 98,
+      "percentage": 46.44549763033175
+    },
+    "WGS": {
+      "genomes": 124,
+      "species_unassigned": 35,
+      "percentage": 28.225806451612904
+    },
+    "MAG": {
+      "genomes": 87,
+      "species_unassigned": 63,
+      "percentage": 72.41379310344827
+    }
+  },
+  "genera": {
+    "total": 84,
+    "one_site": 79
+  },
+  "species_clusters": 122,
+  "cluster_provenance": {
+    "MAG": 56,
+    "MAG+WGS": 12,
+    "WGS": 54
+  },
+  "representative_classes_from_taxonomy": {
+    "Gammaproteobacteria": 33,
+    "Actinomycetes": 6,
+    "Alphaproteobacteria": 30,
+    "Bacteroidia": 7,
+    "Bacilli": 42,
+    "Bradymonadia": 2,
+    "Rhodothermia": 2
+  },
+  "representative_habitats": {
+    "S59_sediment": {
+      "clusters": 35,
+      "sources": {
+        "MAG": 15,
+        "WGS": 19,
+        "MAG+WGS": 1
+      }
+    },
+    "S59_soil": {
+      "clusters": 19,
+      "sources": {
+        "MAG+WGS": 1,
+        "WGS": 18
+      }
+    },
+    "S60_surfacewater": {
+      "clusters": 4,
+      "sources": {
+        "MAG+WGS": 2,
+        "WGS": 1,
+        "MAG": 1
+      }
+    }
+  },
+  "phylogenetic_tests": {
+    "planned": 12,
+    "finite": 10,
+    "t4ss_nominal_p": 0.0131,
+    "BH_ten_finite": 0.131,
+    "BH_twelve_planned_sensitivity": 0.1572
+  },
+  "GCF_one_site_fraction": 0.9330143540669856,
+  "MAG_no_match_fraction": 0.6318427606807865,
+  "WGS_no_match_fraction": 0.24801819443247083,
+  "WGS_structure_only": 42890,
+  "MAG_structure_only": 306,
+  "rakpr_crosswalk": {
+    "total_wgs": 124,
+    "in_rakpr_122": 109,
+    "rakpr_sc_clusters": 66
+  },
+  "figure_order": [
+    "scheme:1",
+    "fig:1",
+    "fig:S1",
+    "fig:S2",
+    "fig:S3",
+    "fig:2",
+    "fig:3",
+    "fig:4",
+    "fig:S5",
+    "fig:S6",
+    "fig:5",
+    "fig:6",
+    "fig:S7",
+    "fig:7",
+    "fig:8"
+  ],
+  "bibtex_entries": 114,
+  "validation": "All assertions passed"
+}

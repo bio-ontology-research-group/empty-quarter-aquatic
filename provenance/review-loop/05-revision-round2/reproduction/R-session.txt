@@ -1,0 +1,34 @@
+R version 4.5.0 (2025-04-11)
+Platform: x86_64-pc-linux-gnu
+Running under: Rocky Linux 9.4 (Blue Onyx)
+
+Matrix products: default
+BLAS/LAPACK: /usr/lib64/libopenblas-r0.3.21.so;  LAPACK version 3.9.0
+
+locale:
+ [1] LC_CTYPE=en_US.UTF8       LC_NUMERIC=C             
+ [3] LC_TIME=en_US.UTF8        LC_COLLATE=en_US.UTF8    
+ [5] LC_MONETARY=en_US.UTF8    LC_MESSAGES=en_US.UTF8   
+ [7] LC_PAPER=en_US.UTF8       LC_NAME=C                
+ [9] LC_ADDRESS=C              LC_TELEPHONE=C           
+[11] LC_MEASUREMENT=en_US.UTF8 LC_IDENTIFICATION=C      
+
+time zone: Asia/Riyadh
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] phangorn_2.12.1 phylolm_2.6.5   caper_1.0.4     mvtnorm_1.4-1  
+[5] MASS_7.3-65     ape_5.8-1      
+
+loaded via a namespace (and not attached):
+ [1] igraph_2.3.3        digest_0.6.39       codetools_0.2-20   
+ [4] fastmatch_1.1-8     Matrix_1.7-3        lattice_0.22-6     
+ [7] magrittr_2.0.5      parallel_4.5.0      pkgconfig_2.0.3    
+[10] generics_0.1.4      lifecycle_1.0.5     cli_3.6.6          
+[13] parallelly_1.47.0   future_1.70.0       grid_4.5.0         
+[16] compiler_4.5.0      globals_0.19.1      tools_4.5.0        
+[19] nlme_3.1-168        future.apply_1.20.2 listenv_1.0.0      
+[22] Rcpp_1.1.1-1.1      quadprog_1.5-8      rlang_1.2.0        

@@ -1,0 +1,211 @@
+catalog_key	genome	source	site	gtdb_taxon	class	best_ani	best_af_query	best_ref	endemicity
+19_MR59-1	MR59-1	WGS	S59	Staphylococcus epidermidis	Bacilli	97.28	89.6	NZ_AP019721.1 Staphylococcus epidermidis strain NBRC 100911 chromosome, complete genome	cosmopolitan
+36_MR59-2	MR59-2	WGS	S59	Nocardiopsis_A halophila	Actinomycetes	96.26	76.3	NZ_ANAD01000001.1 Nocardiopsis halophila DSM 44494 contig_1, whole genome shotgun sequence	cosmopolitan
+01_MR59-3	MR59-3	WGS	S59	Vreelandella sp.	Gammaproteobacteria	95.33	75.2	NZ_LYXG01000001.1 Halomonas sp. G11 scaffold1, whole genome shotgun sequence	cosmopolitan
+02_MR59-4	MR59-4	WGS	S59	Idiomarina sp034422975	Gammaproteobacteria	98.70	91.2	NZ_CP139873.1 Idiomarina sp. PL1-037 chromosome, complete genome	cosmopolitan
+03_MR59-5	MR59-5	WGS	S59	Salinivibrio kushneri	Gammaproteobacteria	98.33	87.7	NZ_CP040021.1 Salinivibrio kushneri strain AL184 chromosome 1, complete sequence	cosmopolitan
+35_MR59-6	MR59-6	WGS	S59	Pontibacter sp.	Bacteroidia	95.44	83.8	NZ_CP009621.1 Pontibacter korlensis strain X14-1T chromosome, complete genome	cosmopolitan
+32_MR59-7	MR59-7	WGS	S59	Rossellomorea sp.	Bacilli	100.00	24.8	NZ_LMTJ01000001.1 Bacillus sp. FJAT-29814 scaffold1, whole genome shotgun sequence	regional
+20_MR59-9	MR59-9	WGS	S59	Bacillus haynesii	Bacilli	99.41	93.7	NZ_MRBL01000001.1 Bacillus haynesii strain NRRL B-41327 Bacillus_sp_NRRL_B-41327_contig_1, whole genome shotgun sequence	cosmopolitan
+31_MR59-100	MR59-100	WGS	S59	Bacillus sp026790065	Bacilli	98.95	90.7	JALAMO010000001.1 Bacillus sp. N13C7 contig_0000001, whole genome shotgun sequence	cosmopolitan
+30_MR59-13	MR59-13	WGS	S59	Domibacillus sp.	Bacilli	100.00	100.0	NZ_MRBK01000001.1 Bacillus swezeyi strain NRRL B-41294 Bacillus_sp_NRRL_B_41294_contig_1, whole genome shotgun sequence	cosmopolitan
+05_MR59-14	MR59-14	WGS	S59	Metabacillus sp.	Bacilli	91.24	61.3	NZ_CAESCH010000001.1 Metabacillus schmidteae strain Marseille-P9898, whole genome shotgun sequence	regional
+06_MR59-15-hifiasm	MR59-15	WGS	S59	Metabacillus sp.	Bacilli	98.28	40.4	NZ_CP033043.1 Metabacillus litoralis strain Bac94 chromosome, complete genome	cosmopolitan
+07_MR59-16	MR59-16	WGS	S59	Metabacillus niabensis	Bacilli	97.32	83.9	NZ_JAUSTZ010000001.1 Metabacillus niabensis strain DSM 17723 Ga0480532_01, whole genome shotgun sequence	cosmopolitan
+08_MR59-19	MR59-19	WGS	S59	Enterobacter hormaechei_C	Gammaproteobacteria	99.37	93.1	NZ_CP017183.1 Enterobacter hormaechei subsp. xiangfangensis strain LMG27195 chromosome, complete genome	cosmopolitan
+09_MR59-20	MR59-20	WGS	S59	Enterococcus_D casseliflavus	Bacilli	99.42	100.0	NZ_BCPT01000001.1 Enterococcus casseliflavus NBRC 100478, whole genome shotgun sequence	cosmopolitan
+10_MR59-21	MR59-21	WGS	S59	Metabacillus halosaccharovorans	Bacilli	97.69	83.1	NZ_KV917371.1 Metabacillus halosaccharovorans strain DSM 25387 Scaffold1, whole genome shotgun sequence	cosmopolitan
+21_MR59-22	MR59-22	WGS	S59	Cytobacillus sp017303275	Bacilli	99.31	86.5	NZ_JAFKOJ010000010.1 Bacillus sp. NTK034 NODE_10_length_178706_cov_44.998651, whole genome shotgun sequence	cosmopolitan
+11_MR59-23	MR59-23	WGS	S59	Enterobacter hormaechei_C	Gammaproteobacteria	99.39	92.8	NZ_CP017183.1 Enterobacter hormaechei subsp. xiangfangensis strain LMG27195 chromosome, complete genome	cosmopolitan
+12_MR59-24	MR59-24	WGS	S59	Virgibacillus salarius	Bacilli	99.46	86.0	NZ_BAAACY010000001.1 Virgibacillus salarius strain JCM 12946 sequence001, whole genome shotgun sequence	cosmopolitan
+13_MR59-25	MR59-25	WGS	S59	Bisbaumannia pacifica	Gammaproteobacteria	98.31	90.1	NZ_BJUK01000001.1 Bisbaumannia pacifica strain NBRC 102220 sequence001, whole genome shotgun sequence	cosmopolitan
+17_MR59-26	MR59-26	WGS	S59	Enterococcus faecalis	Bacilli	98.91	86.4	NZ_CP118962.1 Enterococcus faecalis strain DSM 20478 chromosome, complete genome	cosmopolitan
+14_MR59-27	MR59-27	WGS	S59	Bisbaumannia pacifica	Gammaproteobacteria	98.31	90.2	NZ_BJUK01000001.1 Bisbaumannia pacifica strain NBRC 102220 sequence001, whole genome shotgun sequence	cosmopolitan
+15_MR59-28	MR59-28	WGS	S59	Bacillus_AB sp.	Bacilli	95.05	74.5	NZ_JAIVAP010000001.1 Bacillus infantis strain AcN21-1 AcN21-1_ctg0001, whole genome shotgun sequence	cosmopolitan
+16_MR59-29	MR59-29	WGS	S59	Psychrobacter sp003530515	Gammaproteobacteria	100.00	100.0	CAJHAA010000001.1 Psychrobacter immobilis isolate Psychrobacter immobilis NCIMB361 genome assembly, contig: ACJABJPO_1, whole genome shotgun sequence	cosmopolitan
+31_MR59-30	MR59-30	WGS	S59	Bacillus sp026790065	Bacilli	98.95	92.1	JALAMO010000001.1 Bacillus sp. N13C7 contig_0000001, whole genome shotgun sequence	cosmopolitan
+22_MR59-31	MR59-31	WGS	S59	Bacillus vallismortis	Bacilli	98.74	87.7	NZ_CP026362.1 Bacillus vallismortis strain DSM 11031 chromosome, complete genome	cosmopolitan
+18_MR59-34	MR59-34	WGS	S59	Paenibacillus_AE sp.	Bacilli	0.00	0.0		endemic
+19_MR59-35	MR59-35	WGS	S59	Paenibacillus_AE sp.	Bacilli	0.00	0.0		endemic
+20_MR59-37	MR59-37	WGS	S59	Bacillus safensis	Bacilli	96.36	90.9	NZ_ASJD01000001.1 Bacillus safensis FO-36b contig1, whole genome shotgun sequence	cosmopolitan
+21_MR59-38	MR59-38	WGS	S59	Salinivibrio proteolyticus	Gammaproteobacteria	96.14	88.0	NZ_MUFP01000001.1 Salinivibrio proteolyticus strain DSM 19052 scaffold1.1, whole genome shotgun sequence	cosmopolitan
+22_MR59-39	MR59-39	WGS	S59	Pseudomonas_E lundensis	Gammaproteobacteria	98.47	86.9	NZ_JYKY01000010.1 Pseudomonas lundensis strain DSM 6252 10_155534_28.7796, whole genome shotgun sequence	cosmopolitan
+23_MR59-40	MR59-40	WGS	S59	Bacillus_BS sp.	Bacilli	100.00	100.0	NZ_CP085442.1 Priestia megaterium strain KF18 chromosome, complete genome	cosmopolitan
+24_MR59-43	MR59-43	WGS	S59	Bacillus mojavensis	Bacilli	98.92	91.0	NZ_VKPU01000010.1 Bacillus mojavensis strain ATCC 51516 NODE_10_length_55201_cov_348.390545, whole genome shotgun sequence	cosmopolitan
+26_MR59-45	MR59-45	WGS	S59	Bacillus_AZ sp.	Bacilli	95.14	86.4	NZ_FOBW01000039.1 Mesobacillus persicus strain B48,IBRC-M 10115,DSM 25386,CECT 8001, whole genome shotgun sequence	cosmopolitan
+27_MR59-46	MR59-46	WGS	S59	Metabacillus crassostreae	Bacilli	98.82	16.5	NZ_JAAZWB010000001.1 Bacillus sp. RO1 1, whole genome shotgun sequence	regional
+28_MR59-47	MR59-47	WGS	S59	Bacillus vallismortis	Bacilli	98.95	91.3	NZ_CP026362.1 Bacillus vallismortis strain DSM 11031 chromosome, complete genome	cosmopolitan
+29_MR59-48	MR59-48	WGS	S59	Bacillus_BW pakistanensis	Bacilli	99.14	86.3	NZ_JAFBDZ010000001.1 Bacillus pakistanensis strain DSM 24834 Ga0454039_01, whole genome shotgun sequence	cosmopolitan
+30_MR59-49	MR59-49	WGS	S59	Bacillaceae_B bacterium	Bacilli	0.00	0.0		endemic
+32_MR59-51	MR59-51	WGS	S59	Sediminibacillus dalangtanensis	Bacilli	97.16	86.5	NZ_CP046956.1 Sediminibacillus dalangtanensis strain DP4-553-S chromosome, complete genome	cosmopolitan
+34_MR59-53	MR59-53	WGS	S59	Idiomarina sp034422975	Gammaproteobacteria	98.71	91.2	NZ_CP139873.1 Idiomarina sp. PL1-037 chromosome, complete genome	cosmopolitan
+35_MR59-54	MR59-54	WGS	S59	Salinivibrio kushneri	Gammaproteobacteria	98.31	91.5	NZ_CP040021.1 Salinivibrio kushneri strain AL184 chromosome 1, complete sequence	cosmopolitan
+36_MR59-55	MR59-55	WGS	S59	Salinivibrio kushneri	Gammaproteobacteria	99.41	100.0	NZ_CP040021.1 Salinivibrio kushneri strain AL184 chromosome 1, complete sequence	cosmopolitan
+37_MR59-56	MR59-56	WGS	S59	Salinivibrio kushneri	Gammaproteobacteria	98.10	90.1	NZ_CP040021.1 Salinivibrio kushneri strain AL184 chromosome 1, complete sequence	cosmopolitan
+38_MR59-57	MR59-57	WGS	S59	Vreelandella sp.	Gammaproteobacteria	95.33	75.1	NZ_LYXG01000001.1 Halomonas sp. G11 scaffold1, whole genome shotgun sequence	cosmopolitan
+39_MR59-58	MR59-58	WGS	S59	Halomonas caseinilytica	Gammaproteobacteria	99.37	90.8	NZ_BDEP01000001.1 Halomonas caseinilytica strain JCM 14802, whole genome shotgun sequence	cosmopolitan
+41_MR59-60	MR59-60	WGS	S59	Vreelandella sp.	Gammaproteobacteria	98.10	99.5	NZ_LYXG01000001.1 Halomonas sp. G11 scaffold1, whole genome shotgun sequence	cosmopolitan
+42_MR59-61	MR59-61	WGS	S59	Halomonadaceae bacterium	Gammaproteobacteria	0.00	0.0		endemic
+23_MR59-62	MR59-62	WGS	S59	Billgrantia azerbaijanica	Gammaproteobacteria	99.41	85.2	SBLD01000086.1 Billgrantia azerbaijanica strain TBZ202 NODE_100_length_605_cov_0.796190, whole genome shotgun sequence	cosmopolitan
+33_MR59-63-1	MR59-63	WGS	S59	Marinobacter xestospongiae	Gammaproteobacteria	96.71	80.0	NZ_JAKZAK010000001.1 Marinobacter xestospongiae strain JCM 17469 contig1, whole genome shotgun sequence	cosmopolitan
+43_MR59-64	MR59-64	WGS	S59	Bacillus paralicheniformis	Bacilli	98.98	93.1	NZ_LBMN02000001.1 Bacillus paralicheniformis strain KJ-16 contig_1, whole genome shotgun sequence	cosmopolitan
+44_MR59-65	MR59-65	WGS	S59	Bacillus sp026790065	Bacilli	98.91	91.2	JALAMO010000001.1 Bacillus sp. N13C7 contig_0000001, whole genome shotgun sequence	cosmopolitan
+45_MR59-66	MR59-66	WGS	S59	Cytobacillus pseudoceanisediminis	Bacilli	98.95	86.6	NZ_CP097349.1 Cytobacillus pseudoceanisediminis strain BNO1 chromosome, complete genome	cosmopolitan
+01_MR59-67_bin2_metaflye	MR59-67	WGS	S59	Metabacillus litoralis_B	Bacilli	98.61	83.1	NZ_CP033043.1 Metabacillus litoralis strain Bac94 chromosome, complete genome	cosmopolitan
+02_MR59-68	MR59-68	WGS	S59	Bacillus_I filamentosa	Bacilli	99.48	57.5	NZ_FXAJ01000031.1 Priestia filamentosa strain SGD-14, whole genome shotgun sequence	cosmopolitan
+03_MR59-69	MR59-69	WGS	S59	Bacillus_I filamentosa	Bacilli	99.41	94.1	NZ_FXAJ01000031.1 Priestia filamentosa strain SGD-14, whole genome shotgun sequence	cosmopolitan
+04_MR59-70	MR59-70	WGS	S59	Rossellomorea sp.	Bacilli	90.28	53.4	NZ_JABMCR010000001.1 Bacillus haikouensis strain CrR16 scf_15990_1, whole genome shotgun sequence	regional
+05_MR59-71	MR59-71	WGS	S59	Sediminibacillus_A sp.	Bacilli	85.81	33.3	NZ_LT732530.1 Sediminibacillus massiliensis isolate Aquibacillus massiliensis, whole genome shotgun sequence	regional
+06_MR59-72	MR59-72	WGS	S59	Virgibacillus salarius	Bacilli	99.47	86.6	NZ_BAAACY010000001.1 Virgibacillus salarius strain JCM 12946 sequence001, whole genome shotgun sequence	cosmopolitan
+08_MR59-74	MR59-74	WGS	S59	Idiomarina sp034422975	Gammaproteobacteria	98.71	91.2	NZ_CP139873.1 Idiomarina sp. PL1-037 chromosome, complete genome	cosmopolitan
+09_MR59-75	MR59-75	WGS	S59	Idiomarina sp034422975	Gammaproteobacteria	98.69	91.2	NZ_CP139873.1 Idiomarina sp. PL1-037 chromosome, complete genome	cosmopolitan
+10_MR59-76	MR59-76	WGS	S59	Idiomarina sp.	Gammaproteobacteria	95.38	69.0	NZ_PIQA01000001.1 Idiomarina piscisalsi strain TPS4-2 contig1, whole genome shotgun sequence	cosmopolitan
+29_MR59-77	MR59-77	WGS	S59	Idiomarina sp.	Gammaproteobacteria	95.54	69.9	NZ_PIQA01000001.1 Idiomarina piscisalsi strain TPS4-2 contig1, whole genome shotgun sequence	cosmopolitan
+13_MR59-80	MR59-80	WGS	S59	Salinivibrio kushneri	Gammaproteobacteria	98.33	91.6	NZ_CP040021.1 Salinivibrio kushneri strain AL184 chromosome 1, complete sequence	cosmopolitan
+14_MR59-81	MR59-81	WGS	S59	Salinivibrio kushneri	Gammaproteobacteria	98.36	91.3	NZ_CP040021.1 Salinivibrio kushneri strain AL184 chromosome 1, complete sequence	cosmopolitan
+15_MR59-82	MR59-82	WGS	S59	Salinivibrio kushneri	Gammaproteobacteria	98.66	94.9	NZ_CP040021.1 Salinivibrio kushneri strain AL184 chromosome 1, complete sequence	cosmopolitan
+16_MR59-83	MR59-83	WGS	S59	Salinivibrio proteolyticus	Gammaproteobacteria	96.14	88.0	NZ_MUFP01000001.1 Salinivibrio proteolyticus strain DSM 19052 scaffold1.1, whole genome shotgun sequence	cosmopolitan
+17_MR59-84	MR59-84	WGS	S59	Billgrantia gudaonensis	Gammaproteobacteria	99.28	88.9	NZ_FNES01000044.1 Billgrantia gudaonensis strain CGMCC 1.6133, whole genome shotgun sequence	cosmopolitan
+18_MR59-85	MR59-85	WGS	S59	Modicisalibacter sp.	Gammaproteobacteria	85.38	37.7	NZ_KB899989.1 Modicisalibacter luteus DSM 23508 F568DRAFT_scaffold00001.1, whole genome shotgun sequence	regional
+19_MR59-87	MR59-87	WGS	S59	Halomonas caseinilytica	Gammaproteobacteria	99.37	90.8	NZ_BDEP01000001.1 Halomonas caseinilytica strain JCM 14802, whole genome shotgun sequence	cosmopolitan
+21_MR59-89	MR59-89	WGS	S59	Bacillus sp026790065	Bacilli	98.86	91.3	JALAMO010000001.1 Bacillus sp. N13C7 contig_0000001, whole genome shotgun sequence	cosmopolitan
+23_MR59-91	MR59-91	WGS	S59	Bacillus_I filamentosa	Bacilli	99.47	56.9	NZ_FXAJ01000031.1 Priestia filamentosa strain SGD-14, whole genome shotgun sequence	cosmopolitan
+24_MR59-92	MR59-92	WGS	S59	Rossellomorea sp.	Bacilli	94.55	70.4	NZ_JABMCR010000001.1 Bacillus haikouensis strain CrR16 scf_15990_1, whole genome shotgun sequence	regional
+18_MR59-93	MR59-93	WGS	S59	Idiomarina sp034422975	Gammaproteobacteria	98.70	91.2	NZ_CP139873.1 Idiomarina sp. PL1-037 chromosome, complete genome	cosmopolitan
+25_MR59-94	MR59-94	WGS	S59	Salinivibrio kushneri	Gammaproteobacteria	98.16	87.3	NZ_CP040021.1 Salinivibrio kushneri strain AL184 chromosome 1, complete sequence	cosmopolitan
+27_MR59-96	MR59-96	WGS	S59	Vreelandella sp.	Gammaproteobacteria	95.33	75.1	NZ_LYXG01000001.1 Halomonas sp. G11 scaffold1, whole genome shotgun sequence	cosmopolitan
+28_MR59-97	MR59-97	WGS	S59	Bacillus sp026790065	Bacilli	98.88	90.7	JALAMO010000001.1 Bacillus sp. N13C7 contig_0000001, whole genome shotgun sequence	cosmopolitan
+30_MR59-99	MR59-99	WGS	S59	Halomonas caseinilytica	Gammaproteobacteria	99.37	90.8	NZ_BDEP01000001.1 Halomonas caseinilytica strain JCM 14802, whole genome shotgun sequence	cosmopolitan
+32_MR59-101	MR59-101	WGS	S59	Halomonas caseinilytica	Gammaproteobacteria	99.37	90.8	NZ_BDEP01000001.1 Halomonas caseinilytica strain JCM 14802, whole genome shotgun sequence	cosmopolitan
+33_MR59-102	MR59-102	WGS	S59	Bacillus sp026790065	Bacilli	98.97	91.2	JALAMO010000001.1 Bacillus sp. N13C7 contig_0000001, whole genome shotgun sequence	cosmopolitan
+34_MR59-103	MR59-103	WGS	S59	Halomonas caseinilytica	Gammaproteobacteria	99.37	90.8	NZ_BDEP01000001.1 Halomonas caseinilytica strain JCM 14802, whole genome shotgun sequence	cosmopolitan
+35_MR59-104	MR59-104	WGS	S59	Halomonas caseinilytica	Gammaproteobacteria	99.37	90.8	NZ_BDEP01000001.1 Halomonas caseinilytica strain JCM 14802, whole genome shotgun sequence	cosmopolitan
+36_MR59-105	MR59-105	WGS	S59	Halomonas caseinilytica	Gammaproteobacteria	99.37	90.8	NZ_BDEP01000001.1 Halomonas caseinilytica strain JCM 14802, whole genome shotgun sequence	cosmopolitan
+37_MR59-106	MR59-106	WGS	S59	Halomonas caseinilytica	Gammaproteobacteria	99.37	90.8	NZ_BDEP01000001.1 Halomonas caseinilytica strain JCM 14802, whole genome shotgun sequence	cosmopolitan
+38_MR59-107	MR59-107	WGS	S59	Halomonas caseinilytica	Gammaproteobacteria	99.37	90.8	NZ_BDEP01000001.1 Halomonas caseinilytica strain JCM 14802, whole genome shotgun sequence	cosmopolitan
+39_MR59-109	MR59-109	WGS	S59	Vreelandella sp.	Gammaproteobacteria	95.33	75.2	NZ_LYXG01000001.1 Halomonas sp. G11 scaffold1, whole genome shotgun sequence	cosmopolitan
+68_rh09	MR59-110	WGS	S59	Rossellomorea sp.	Bacilli	90.28	53.4	NZ_JABMCR010000001.1 Bacillus haikouensis strain CrR16 scf_15990_1, whole genome shotgun sequence	regional
+69_rh10	MR59-111	WGS	S59	Bacillus haynesii	Bacilli	99.42	95.7	NZ_MRBL01000001.1 Bacillus haynesii strain NRRL B-41327 Bacillus_sp_NRRL_B-41327_contig_1, whole genome shotgun sequence	cosmopolitan
+70_rh11	MR59-112	WGS	S59	Salinivibrio kushneri	Gammaproteobacteria	98.11	87.6	NZ_CP040021.1 Salinivibrio kushneri strain AL184 chromosome 1, complete sequence	cosmopolitan
+71_rh12	MR59-113	WGS	S59	Bacillus inaquosorum	Bacilli	98.36	93.0	NZ_AMXN01000001.1 Bacillus inaquosorum KCTC 13429 14.BSI.1_1, whole genome shotgun sequence	cosmopolitan
+75_rh16	MR59-116	WGS	S59	Virgibacillus salarius	Bacilli	99.46	86.0	NZ_BAAACY010000001.1 Virgibacillus salarius strain JCM 12946 sequence001, whole genome shotgun sequence	cosmopolitan
+40_MR60-1	MR60-1	WGS	S60	Pseudomonas_E rhodesiae	Gammaproteobacteria	97.89	86.4	NZ_VFEU01000010.1 Pseudomonas rhodesiae strain DSM 14020 10_202291_35.0929, whole genome shotgun sequence	cosmopolitan
+41_MR60-2	MR60-2	WGS	S60	Allorhizobium sp.	Alphaproteobacteria	86.84	45.0	NZ_MKIM01000001.1 Rhizobium oryziradicis strain N19 C291, whole genome shotgun sequence	regional
+42_MR60-3	MR60-3	WGS	S60	Arthrobacter_D sp.	Actinomycetes	86.20	36.1	AP018697.1 Arthrobacter sp. MN05-02 DNA, complete genome	regional
+43_MR60-3-2	MR60-3-2	WGS	S60	Arthrobacter_D sp.	Actinomycetes	86.20	36.1	AP018697.1 Arthrobacter sp. MN05-02 DNA, complete genome	regional
+44_MR60-4	MR60-4	WGS	S60	Pararheinheimera sp020217005	Gammaproteobacteria	97.85	78.9	NZ_JAIWOI010000218.1 MAG: Rheinheimera sp. isolate W122 contig-93_105.0, whole genome shotgun sequence	cosmopolitan
+45_MR60-5	MR60-5	WGS	S60	Bacillus subtilis	Bacilli	98.62	93.2	NC_000964.3 Bacillus subtilis subsp. subtilis str. 168 complete genome	cosmopolitan
+24_MR60-6	MR60-6	WGS	S60	Bacillus safensis	Bacilli	99.88	71.8	BSBG01000001.1 Bacillus safensis S-11 DNA, sequence001, whole genome shotgun sequence	cosmopolitan
+25_MR60-7	MR60-7	WGS	S60	Rheinheimera sp.	Gammaproteobacteria	82.86	16.3	NZ_LNQS01000001.1 Rheinheimera sp. EpRS3 NODE_1, whole genome shotgun sequence	regional
+46_MR60-8	MR60-8	WGS	S60	Bacillus paralicheniformis	Bacilli	97.11	88.0	NZ_LBMN02000001.1 Bacillus paralicheniformis strain KJ-16 contig_1, whole genome shotgun sequence	cosmopolitan
+01_MR60-9	MR60-9	WGS	S60	Bacillus_A cereus	Bacilli	99.15	100.0	NC_004722.1 Bacillus cereus ATCC 14579, complete sequence	cosmopolitan
+47_MR60-10	MR60-10	WGS	S60	Microbacterium sp003293595	Actinomycetes	98.35	92.2	NZ_CP022162.1 Microbacterium sp. PM5 chromosome	cosmopolitan
+48_MR60-12	MR60-12	WGS	S60	Bacillus spizizenii	Bacilli	96.84	89.5	NZ_VKQE01000010.1 Bacillus spizizenii ATCC 6633 = JCM 2499 strain ATCC 6633 ILM2_2018AF10_6633_contig_10_consensus, whole genome shotgun sequence	cosmopolitan
+02_MR60-13	MR60-13	WGS	S60	Bacillus haynesii	Bacilli	99.38	94.3	NZ_MRBL01000001.1 Bacillus haynesii strain NRRL B-41327 Bacillus_sp_NRRL_B-41327_contig_1, whole genome shotgun sequence	cosmopolitan
+03_MR60-14	MR60-14	WGS	S60	Paenibacillus_B aquistagni	Bacilli	99.03	89.2	NZ_FXAZ01000017.1 Paenibacillus aquistagni strain 11, whole genome shotgun sequence	cosmopolitan
+27_MR60-15	MR60-15	WGS	S60	Bacillus_A pacificus	Bacilli	97.14	82.5	NZ_MACD01000002.1 Bacillus pacificus strain EB422 contig10, whole genome shotgun sequence	cosmopolitan
+04_MR60-16	MR60-16	WGS	S60	Bisbaumannia pacifica	Gammaproteobacteria	95.93	78.9	NZ_BJUK01000001.1 Bisbaumannia pacifica strain NBRC 102220 sequence001, whole genome shotgun sequence	cosmopolitan
+28_MR60-17	MR60-17	WGS	S60	Bacillus safensis	Bacilli	96.25	87.3	NZ_ASJD01000001.1 Bacillus safensis FO-36b contig1, whole genome shotgun sequence	cosmopolitan
+05_MR60-18	MR60-18	WGS	S60	Planococcaceae bacterium	Bacilli	0.00	0.0		endemic
+07_MR60-20	MR60-20	WGS	S60	Streptomyces sp001865245	Actinomycetes	97.93	84.3	NZ_MKXB01000001.1 Streptomyces sp. CC53 NODE_102_length_12356_cov_129.049606, whole genome shotgun sequence	cosmopolitan
+08_MR60-21	MR60-21	WGS	S60	Pararheinheimera sp020217005	Gammaproteobacteria	97.75	77.6	NZ_JAIWOI010000218.1 MAG: Rheinheimera sp. isolate W122 contig-93_105.0, whole genome shotgun sequence	cosmopolitan
+09_MR60-22	MR60-22	WGS	S60	Bacillus sonorensis_A	Bacilli	99.15	91.1	NZ_CP120679.1 Bacillus sp. HSf4 chromosome, complete genome	cosmopolitan
+10_MR60-24	MR60-24	WGS	S60	Bacillus spizizenii	Bacilli	95.75	84.8	NZ_VKQE01000010.1 Bacillus spizizenii ATCC 6633 = JCM 2499 strain ATCC 6633 ILM2_2018AF10_6633_contig_10_consensus, whole genome shotgun sequence	cosmopolitan
+11_MR60-25	MR60-25	WGS	S60	Metabacillus litoralis_B	Bacilli	98.91	89.0	NZ_CP033043.1 Metabacillus litoralis strain Bac94 chromosome, complete genome	cosmopolitan
+12_MR60-26	MR60-26	WGS	S60	Brevibacillus parabrevis	Bacilli	99.61	97.8	NZ_RHHV01000001.1 Brevibacillus parabrevis strain NRRL NRS 605 contig_1, whole genome shotgun sequence	cosmopolitan
+13_MR60-27	MR60-27	WGS	S60	Rheinheimera sp.	Gammaproteobacteria	94.24	81.6	NZ_JAJAVQ010000001.1 Rheinheimera aquimaris strain KCTC 12840 Raq_1, whole genome shotgun sequence	regional
+14_MR60-28	MR60-28	WGS	S60	Allorhizobium sp.	Alphaproteobacteria	86.84	45.0	NZ_MKIM01000001.1 Rhizobium oryziradicis strain N19 C291, whole genome shotgun sequence	regional
+15_MR60-29	MR60-29	WGS	S60	Allorhizobium sp.	Alphaproteobacteria	87.17	44.6	NZ_JAGFPK010000001.1 Ciceribacter sp. L1K22 Scaffold_1, whole genome shotgun sequence	regional
+16_MR60-30	MR60-30	WGS	S60	Pseudomonas_E sp.	Gammaproteobacteria	90.65	48.1	CAMPIF010000001.1 MAG TPA_asm: Pseudomonas composti isolate SRR17254994_bin.6_metawrap_v1.3.0_MAG genome assembly, contig: ERZ12590854.95, whole genome shotgun sequence	regional
+61_rh02	MR60-31	WGS	S60	Bacillus safensis	Bacilli	100.00	76.3	BSBG01000001.1 Bacillus safensis S-11 DNA, sequence001, whole genome shotgun sequence	cosmopolitan
+62_rh03	MR60-32	WGS	S60	Bacillus spizizenii	Bacilli	96.84	89.5	NZ_VKQE01000010.1 Bacillus spizizenii ATCC 6633 = JCM 2499 strain ATCC 6633 ILM2_2018AF10_6633_contig_10_consensus, whole genome shotgun sequence	cosmopolitan
+63_rh04	MR60-33	WGS	S60	Bacillus spizizenii	Bacilli	96.96	88.4	NZ_VKQE01000010.1 Bacillus spizizenii ATCC 6633 = JCM 2499 strain ATCC 6633 ILM2_2018AF10_6633_contig_10_consensus, whole genome shotgun sequence	cosmopolitan
+66_rh07	MR60-35	WGS	S60	Rheinheimera sp.	Gammaproteobacteria	94.24	81.6	NZ_JAJAVQ010000001.1 Rheinheimera aquimaris strain KCTC 12840 Raq_1, whole genome shotgun sequence	regional
+67_rh08	MR60-36	WGS	S60	Pararheinheimera sp020217005	Gammaproteobacteria	97.75	77.6	NZ_JAIWOI010000218.1 MAG: Rheinheimera sp. isolate W122 contig-93_105.0, whole genome shotgun sequence	cosmopolitan
+METAMDBG-CONCOCT-59-WR1_11	EQ59_MAG01	MAG	S59	Vreelandella sp.	Gammaproteobacteria	98.34	100.0	NZ_LYXG01000001.1 Halomonas sp. G11 scaffold1, whole genome shotgun sequence	cosmopolitan
+METAMDBG-CONCOCT-59-WR1_13	EQ59_MAG02	MAG	S59	Idiomarina sp034422975	Gammaproteobacteria	98.76	91.2	NZ_CP139873.1 Idiomarina sp. PL1-037 chromosome, complete genome	cosmopolitan
+METAMDBG-MaxBin2-59-WR1.006_sub	EQ59_MAG03	MAG	S59	Salinivibrio kushneri	Gammaproteobacteria	98.69	96.3	NZ_CP040021.1 Salinivibrio kushneri strain AL184 chromosome 1, complete sequence	cosmopolitan
+METAMDBG-MetaBAT2-59-WR1.6	EQ59_MAG04	MAG	S59	Idiomarina sp.	Gammaproteobacteria	99.15	39.9	NZ_JPER01000001.1 Pseudidiomarina salinarum strain ISL-52 contig1, whole genome shotgun sequence	cosmopolitan
+FLYE-CONCOCT-59-WR2_2	EQ59_MAG05	MAG	S59	Idiomarina sp034422975	Gammaproteobacteria	98.70	91.2	NZ_CP139873.1 Idiomarina sp. PL1-037 chromosome, complete genome	cosmopolitan
+FLYE-MaxBin2-59-WR2.001	EQ59_MAG06	MAG	S59	Vreelandella sp.	Gammaproteobacteria	95.84	92.9	NZ_LYXG01000001.1 Halomonas sp. G11 scaffold1, whole genome shotgun sequence	cosmopolitan
+METAMDBG-CONCOCT-59-WR2_16	EQ59_MAG07	MAG	S59	CAJXMS01 sp.	Bacteroidia	97.20	69.1	JAVLBR010000055.1 MAG: Schleiferiaceae bacterium isolate Uz-K11-13 NODE_1019_length_12444_cov_7.736298, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MaxBin2-59-WR2.005_sub	EQ59_MAG08	MAG	S59	Roseinatronobacter sp.	Alphaproteobacteria	88.39	48.7	NZ_JAGSOU010000010.1 Actibacterium sp. MT2.3-13A NODE_10_length_151090_cov_164.018, whole genome shotgun sequence	regional
+METAMDBG-MetaBAT2-59-WR2.11_sub	EQ59_MAG09	MAG	S59	Salibaculum sp.	Alphaproteobacteria	98.78	99.2	NZ_MSIT01000001.1 Salibaculum halophilum strain WDS1C4 contig1, whole genome shotgun sequence	cosmopolitan
+FLYE-CONCOCT-59-MD1_38	EQ59_MAG10	MAG	S59	Maritalea sp.	Alphaproteobacteria	93.86	88.1	NZ_JAKGTI010000001.1 Maritalea mediterranea strain P4.10X NODE_1_length_1865467_cov_477.163639, whole genome shotgun sequence	regional
+FLYE-MaxBin2-59-MD1.001	EQ59_MAG11	MAG	S59	Saccharospirillum sp.	Gammaproteobacteria	95.63	79.3	NZ_BMXR01000001.1 Saccharospirillum salsuginis strain KCTC 22169 sequence01, whole genome shotgun sequence	cosmopolitan
+FLYE-MaxBin2-59-MD1.005	EQ59_MAG12	MAG	S59	Marinobacter sp036224885	Gammaproteobacteria	99.03	95.4	NZ_CP034142.1 Marinobacter sp. NP-4(2019) chromosome, complete genome	cosmopolitan
+FLYE-MaxBin2-59-MD1.008	EQ59_MAG13	MAG	S59	Wenzhouxiangella sp.	Gammaproteobacteria	97.68	27.8	CP053448.1 MAG: Pseudomonadota bacterium isolate PRO19 chromosome	regional
+FLYE-MaxBin2-59-MD1.009	EQ59_MAG14	MAG	S59	Wenzhouxiangella sp.	Gammaproteobacteria	98.69	43.4	CP053448.1 MAG: Pseudomonadota bacterium isolate PRO19 chromosome	cosmopolitan
+FLYE-MetaBAT2-59-MD1.2	EQ59_MAG15	MAG	S59	Marinobacter sp003994855	Gammaproteobacteria	99.15	95.1	NZ_CP034142.1 Marinobacter sp. NP-4(2019) chromosome, complete genome	cosmopolitan
+METAMDBG-MaxBin2-59-MD1.002	EQ59_MAG16	MAG	S59	Wenzhouxiangella sp.	Gammaproteobacteria	0.00	0.0		endemic
+METAMDBG-MaxBin2-59-MD1.003	EQ59_MAG17	MAG	S59	Lacimicrobium sp.	Gammaproteobacteria	98.27	33.0	NZ_CP034142.1 Marinobacter sp. NP-4(2019) chromosome, complete genome	cosmopolitan
+METAMDBG-MaxBin2-59-MD1.007	EQ59_MAG18	MAG	S59	JAWLFI01 sp.	Bacteroidia	97.39	66.3	NZ_CP034142.1 Marinobacter sp. NP-4(2019) chromosome, complete genome	cosmopolitan
+METAMDBG-MaxBin2-59-MD1.010	EQ59_MAG19	MAG	S59	DT-110 sp.	Bacteroidia	99.58	99.9	NZ_BJUK01000001.1 Bisbaumannia pacifica strain NBRC 102220 sequence001, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MaxBin2-59-MD1.016	EQ59_MAG20	MAG	S59	Salegentibacter sp.	Bacteroidia	95.34	70.0	CP051246.1 MAG: Salegentibacter sp. isolate oa5 chromosome	cosmopolitan
+METAMDBG-MaxBin2-59-MD1.019_sub	EQ59_MAG21	MAG	S59	Persicimonas sp.	Bradymonadia	98.18	100.0	NZ_BJUK01000001.1 Bisbaumannia pacifica strain NBRC 102220 sequence001, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MetaBAT2-59-MD1.16	EQ59_MAG22	MAG	S59	Rhodohalobacter sp.	Rhodothermia	93.46	84.1	NZ_JAKLWS010000100.1 Rhodohalobacter sulfatireducens strain WB101 scaffold_100_length=852, whole genome shotgun sequence	regional
+METAMDBG-MetaBAT2-59-MD1.22	EQ59_MAG23	MAG	S59	Roseovarius nitratireducens	Alphaproteobacteria	98.25	99.8	NZ_PDNI01000075.1 Roseovarius nitratireducens strain TFZ 185, whole genome shotgun sequence	cosmopolitan
+FLYE-MaxBin2-59-MD2.002_sub	EQ59_MAG24	MAG	S59	Marinobacter sp003994855	Gammaproteobacteria	100.00	100.0	NZ_CP034142.1 Marinobacter sp. NP-4(2019) chromosome, complete genome	cosmopolitan
+FLYE-MetaBAT2-59-MD2.6_sub	EQ59_MAG25	MAG	S59	Marinobacter sp036224885	Gammaproteobacteria	99.93	97.5	NZ_JAVVLT010000001.1 Marinobacter sp. OP 3.4 NODE_100_length_22860_cov_74.597325, whole genome shotgun sequence	cosmopolitan
+METAMDBG-CONCOCT-59-MD2_1	EQ59_MAG26	MAG	S59	Saccharospirillum sp.	Gammaproteobacteria	95.54	78.8	NZ_BMXR01000001.1 Saccharospirillum salsuginis strain KCTC 22169 sequence01, whole genome shotgun sequence	cosmopolitan
+METAMDBG-CONCOCT-59-MD2_5	EQ59_MAG27	MAG	S59	CAJXMS01 sp.	Bacteroidia	96.14	61.9	JAVLBR010000055.1 MAG: Schleiferiaceae bacterium isolate Uz-K11-13 NODE_1019_length_12444_cov_7.736298, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MaxBin2-59-MD2.004	EQ59_MAG28	MAG	S59	JAWLFI01 sp.	Bacteroidia	0.00	0.0		endemic
+FLYE-CONCOCT-59-SR1-70_33	EQ59_MAG29	MAG	S59	Modicisalibacter sp.	Gammaproteobacteria	89.83	60.9	NZ_KB899989.1 Modicisalibacter luteus DSM 23508 F568DRAFT_scaffold00001.1, whole genome shotgun sequence	regional
+FLYE-MaxBin2-59-SR1-70.001	EQ59_MAG30	MAG	S59	Cellvibrionaceae bacterium	Gammaproteobacteria	98.64	80.4	NZ_JAKRFI010000010.1 Halomonas sp. McH1-25 NODE_10_length_153279_cov_32.684653, whole genome shotgun sequence	cosmopolitan
+FLYE-MaxBin2-59-SR1-70.003_sub	EQ59_MAG31	MAG	S59	Cellvibrionaceae bacterium	Gammaproteobacteria	100.00	100.0	QXWW01000093.1 Lachnospiraceae bacterium strain X68 Scaffold104_1, whole genome shotgun sequence	cosmopolitan
+FLYE-MaxBin2-59-SR1-70.006_sub	EQ59_MAG32	MAG	S59	Modicisalibacter sp.	Gammaproteobacteria	99.29	23.8	NZ_JAKRFI010000010.1 Halomonas sp. McH1-25 NODE_10_length_153279_cov_32.684653, whole genome shotgun sequence	regional
+METAMDBG-MaxBin2-59-SR1-70.003	EQ59_MAG33	MAG	S59	Bacillus_BM sp.	Bacilli	98.98	85.8	JAUPFL010000001.1 Peribacillus frigoritolerans strain T7-IITJ 1, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MaxBin2-59-SR1-70.006	EQ59_MAG34	MAG	S59	Salirhabdus sp.	Bacilli	0.00	0.0		endemic
+METAMDBG-MaxBin2-59-SR1-70.008	EQ59_MAG35	MAG	S59	Salinimicrobium sp.	Bacteroidia	99.10	100.0	NZ_JAFKOJ010000010.1 Bacillus sp. NTK034 NODE_10_length_178706_cov_44.998651, whole genome shotgun sequence	cosmopolitan
+FLYE-MaxBin2-59-SR1-150.001	EQ59_MAG36	MAG	S59	Vreelandella sp.	Gammaproteobacteria	95.33	75.2	NZ_LYXG01000001.1 Halomonas sp. G11 scaffold1, whole genome shotgun sequence	cosmopolitan
+FLYE-MaxBin2-59-SR1-150.002	EQ59_MAG37	MAG	S59	Halobacillus aidingensis	Bacilli	98.56	84.6	NZ_FNIZ01000045.1 Halobacillus aidingensis strain CGMCC 1.3703, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MaxBin2-59-SR1-150.004	EQ59_MAG38	MAG	S59	Salinibacillus sp.	Bacilli	97.58	68.7	NZ_FNIZ01000045.1 Halobacillus aidingensis strain CGMCC 1.3703, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MaxBin2-59-SR1-150.007	EQ59_MAG39	MAG	S59	Bacillus_BM sp.	Bacilli	100.00	23.4	NZ_VTEX01000001.1 Rossellomorea aquimaris strain CH422a_13T scaffold1.1, whole genome shotgun sequence	regional
+METAMDBG-MetaBAT2-59-SR1-150.1	EQ59_MAG40	MAG	S59	Modicisalibacter sp.	Gammaproteobacteria	0.00	0.0		endemic
+FLYE-CONCOCT-60-WR1_0_sub	EQ60_MAG01	MAG	S60	Allorhizobium rosettiformans	Alphaproteobacteria	98.60	34.2	NZ_STGU01000001.1 Rhizobium rosettiformans W3 1, whole genome shotgun sequence	cosmopolitan
+FLYE-CONCOCT-60-WR1_8	EQ60_MAG02	MAG	S60	Pararheinheimera sp020217005	Gammaproteobacteria	97.85	78.9	NZ_JAIWOI010000218.1 MAG: Rheinheimera sp. isolate W122 contig-93_105.0, whole genome shotgun sequence	cosmopolitan
+METAMDBG-CONCOCT-60-WR1_4	EQ60_MAG03	MAG	S60	Allorhizobium sp.	Alphaproteobacteria	86.84	45.0	NZ_MKIM01000001.1 Rhizobium oryziradicis strain N19 C291, whole genome shotgun sequence	regional
+METAMDBG-MaxBin2-60-WR1.003	EQ60_MAG04	MAG	S60	Pannonibacter sp.	Alphaproteobacteria	94.92	86.2	NZ_PUDR01000001.1 Pannonibacter carbonis strain Q4.6 Scaffold1, whole genome shotgun sequence	regional
+FLYE-CONCOCT-60-MD1_26	EQ60_MAG05	MAG	S60	Pannonibacter sp.	Alphaproteobacteria	94.91	85.2	NZ_PUDR01000001.1 Pannonibacter carbonis strain Q4.6 Scaffold1, whole genome shotgun sequence	regional
+FLYE-CONCOCT-60-MD1_3	EQ60_MAG06	MAG	S60	Pararheinheimera sp020217005	Gammaproteobacteria	97.75	79.4	NZ_JAIWOI010000218.1 MAG: Rheinheimera sp. isolate W122 contig-93_105.0, whole genome shotgun sequence	cosmopolitan
+FLYE-MaxBin2-60-MD1.007	EQ60_MAG07	MAG	S60	Bacillus_A anthracis	Bacilli	98.38	87.2	NZ_CP007666.1 Bacillus anthracis str. Vollum chromosome, complete genome	cosmopolitan
+FLYE-MaxBin2-60-MD1.010	EQ60_MAG08	MAG	S60	Erythrobacter sp.	Alphaproteobacteria	86.44	41.0	JAPZRO010000009.1 MAG: Porphyrobacter sp. isolate LE19-196.1G c_000000000399, whole genome shotgun sequence	regional
+FLYE-MetaBAT2-60-MD1.26	EQ60_MAG09	MAG	S60	Sphingosinicella sp.	Alphaproteobacteria	96.99	23.0	NZ_CAXBBQ010000001.1 MAG: uncultured Sphingosinicella sp. isolate ERR2762155_binner12_Refined_2 ERZ3421563.7, whole genome shotgun sequence	regional
+METAMDBG-CONCOCT-60-MD1_28	EQ60_MAG10	MAG	S60	M1805 sp.	Rhodothermia	100.00	100.0	NZ_CP033043.1 Metabacillus litoralis strain Bac94 chromosome, complete genome	cosmopolitan
+METAMDBG-CONCOCT-60-MD1_30	EQ60_MAG11	MAG	S60	Salipiger marinus	Alphaproteobacteria	98.24	99.4	NZ_FNEJ01000111.1 Salipiger marinus strain DSM 26424, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MaxBin2-60-MD1.007	EQ60_MAG12	MAG	S60	Devosia indica	Alphaproteobacteria	98.60	83.8	NZ_PYVZ01000001.1 Devosia indica strain IO390501 scaffold1, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MaxBin2-60-MD1.008_sub	EQ60_MAG13	MAG	S60	Allorhizobium sp.	Alphaproteobacteria	87.04	45.4	NZ_JAGFPK010000001.1 Ciceribacter sp. L1K22 Scaffold_1, whole genome shotgun sequence	regional
+METAMDBG-MaxBin2-60-MD1.012	EQ60_MAG14	MAG	S60	Paracoccus sp002732665	Alphaproteobacteria	99.37	22.1	NZ_JANAVZ010000010.1 Paracoccus maritimus strain YLB-12 NODE_10_length_101144_cov_28.596706, whole genome shotgun sequence	regional
+METAMDBG-MaxBin2-60-MD1.017	EQ60_MAG15	MAG	S60	Asticcacaulis sp.	Alphaproteobacteria	99.25	56.8	NZ_CP004388.1 Thalassospira xiamenensis M-5 = DSM 17429 strain M-5 chromosome, complete genome	cosmopolitan
+METAMDBG-MetaBAT2-60-MD1.10	EQ60_MAG16	MAG	S60	JAHJQZ01 sp.	Alphaproteobacteria	96.85	97.3	DAIMJJ010000001.1 MAG TPA_asm: Rhizobium sp. isolate CTOTU7690 NODE_1215_length_53788_cov_6.902890, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MetaBAT2-60-MD1.17	EQ60_MAG17	MAG	S60	Pseudomonas_E sp.	Gammaproteobacteria	93.09	27.0	NZ_LT629797.1 Pseudomonas sihuiensis strain KCTC 32246 chromosome I	regional
+METAMDBG-MetaBAT2-60-MD1.18	EQ60_MAG18	MAG	S60	Rubrivivax sp.	Gammaproteobacteria	96.47	16.9	JANNFE010000036.1 MAG: Betaproteobacteria bacterium isolate OTE_75_metabat_331 OTE_75_k141_1002135, whole genome shotgun sequence	regional
+METAMDBG-MetaBAT2-60-MD1.20	EQ60_MAG19	MAG	S60	Hyphococcus sp.	Alphaproteobacteria	85.89	25.9	NZ_PJCH01000001.1 Marinicaulis flavus strain SY-3-19 1, whole genome shotgun sequence	regional
+METAMDBG-MetaBAT2-60-MD1.32	EQ60_MAG20	MAG	S60	Sphingomonas sp.	Alphaproteobacteria	86.34	16.7	NZ_JAAILI010000001.1 Sphingomonas sp. S2M10 S2M10_1, whole genome shotgun sequence	regional
+METAMDBG-MetaBAT2-60-MD1.40	EQ60_MAG21	MAG	S60	Microcella sp.	Actinomycetes	90.27	29.2	JBDKJR010000001.1 MAG: Actinomycetota bacterium isolate guil_2019_sw_WHONDRS-S19S_0049_B_bin.42 scaffold_2018072, whole genome shotgun sequence	regional
+METAMDBG-MetaBAT2-60-MD1.41	EQ60_MAG22	MAG	S60	Aquibium sp.	Alphaproteobacteria	96.82	24.2	NZ_CP061080.1 Aquibium microcysteis strain NIBR3 chromosome, complete genome	regional
+METAMDBG-MetaBAT2-60-MD1.5	EQ60_MAG23	MAG	S60	Roseovarius sp.	Alphaproteobacteria	89.63	62.0	NZ_JAGPVV010000020.1 MAG: Roseovarius sp. isolate Lab_640_Diesel_bin.19 k141_100448, whole genome shotgun sequence	regional
+METAMDBG-MetaBAT2-60-MD1.9	EQ60_MAG24	MAG	S60	SZUA-611 sp.	Alphaproteobacteria	95.57	73.2	JACXUS010000557.1 MAG: Sphingomonadales bacterium isolate AU13.004 scaffold_10100, whole genome shotgun sequence	cosmopolitan
+FLYE-CONCOCT-60-BF1_18	EQ60_MAG25	MAG	S60	Bodonicaedibacter sp.	Alphaproteobacteria	81.93	17.6	NZ_CP054719.1 Candidatus Bodocaedibacter vickermanii isolate Lake Konstanz chromosome, complete genome	regional
+FLYE-CONCOCT-60-BF1_28	EQ60_MAG26	MAG	S60	Rhodobacter sp.	Alphaproteobacteria	89.29	56.0	NZ_QJTK01000001.1 Rhodobacter viridis strain JA737 Ga0191652_101, whole genome shotgun sequence	regional
+FLYE-CONCOCT-60-BF1_37_sub	EQ60_MAG27	MAG	S60	Hydrogenophaga sp.	Gammaproteobacteria	85.13	12.8	PNMN01000001.1 MAG: Comamonadaceae bacterium isolate FW.011 FD_1000367_51682, whole genome shotgun sequence	regional
+FLYE-MaxBin2-60-BF1.002	EQ60_MAG28	MAG	S60	Hydrogenophaga sp.	Gammaproteobacteria	84.45	23.0	CALRYD010000001.1 MAG: Hydrogenophaga intermedia isolate JJ-MA1B5-281-4-mx-bin651 genome assembly, contig: JJ-MA1B5-281-C11, whole genome shotgun sequence	regional
+FLYE-MaxBin2-60-BF1.008	EQ60_MAG29	MAG	S60	Devosia indica	Alphaproteobacteria	98.92	90.2	NZ_PYVZ01000001.1 Devosia indica strain IO390501 scaffold1, whole genome shotgun sequence	cosmopolitan
+FLYE-MaxBin2-60-BF1.010	EQ60_MAG30	MAG	S60	Salipiger marinus	Alphaproteobacteria	98.07	100.0	NZ_FNEJ01000111.1 Salipiger marinus strain DSM 26424, whole genome shotgun sequence	cosmopolitan
+FLYE-MaxBin2-60-BF1.016	EQ60_MAG31	MAG	S60	Brevundimonas sp.	Alphaproteobacteria	94.20	66.5	NZ_JAABLQ010000001.1 Pannonibacter sp. XCT-53 XCT53_ctg001, whole genome shotgun sequence	regional
+FLYE-MaxBin2-60-BF1.023	EQ60_MAG32	MAG	S60	JBGSSR01 sp.	Alphaproteobacteria	86.75	21.2	JBGSOJ010000106.1 MAG: Sphingomonadaceae bacterium isolate JTS-AC277 k141_1027915, whole genome shotgun sequence	regional
+FLYE-MetaBAT2-60-BF1.11	EQ60_MAG33	MAG	S60	Thalassospira xiamenensis	Alphaproteobacteria	99.26	95.4	NZ_CP004388.1 Thalassospira xiamenensis M-5 = DSM 17429 strain M-5 chromosome, complete genome	cosmopolitan
+FLYE-MetaBAT2-60-BF1.9	EQ60_MAG34	MAG	S60	Oricola sp.	Alphaproteobacteria	86.33	31.6	PAKZ01000001.1 MAG: Ahrensia sp. isolate SAT55 281170, whole genome shotgun sequence	regional
+METAMDBG-CONCOCT-60-BF1_22_sub	EQ60_MAG35	MAG	S60	Pseudomonas_E rhodesiae	Gammaproteobacteria	100.00	21.3	NZ_UIDD01000018.1 Pseudomonas wadenswilerensis strain CCOS 864, whole genome shotgun sequence	regional
+METAMDBG-CONCOCT-60-BF1_43	EQ60_MAG36	MAG	S60	Microvenator sp.	Bradymonadia	96.45	97.4	NZ_CP042467.1 Microvenator marinus strain V1718 chromosome, complete genome	cosmopolitan
+METAMDBG-MaxBin2-60-BF1.001	EQ60_MAG37	MAG	S60	Pararheinheimera sp020217005	Gammaproteobacteria	98.84	57.5	NZ_JAIWOI010000218.1 MAG: Rheinheimera sp. isolate W122 contig-93_105.0, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MaxBin2-60-BF1.002	EQ60_MAG38	MAG	S60	Bacillus_A paranthracis	Bacilli	98.74	87.6	NZ_MACE01000002.1 Bacillus paranthracis strain Mn5 contig10, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MaxBin2-60-BF1.004	EQ60_MAG39	MAG	S60	Pannonibacter sp.	Alphaproteobacteria	95.17	91.2	NZ_PUDR01000001.1 Pannonibacter carbonis strain Q4.6 Scaffold1, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MaxBin2-60-BF1.006	EQ60_MAG40	MAG	S60	Allorhizobium sp.	Alphaproteobacteria	98.73	27.1	NZ_DNPN01000149.1 MAG: Rhizobium sp. isolate UBA8348 contig_103710, whole genome shotgun sequence	regional
+METAMDBG-MaxBin2-60-BF1.008	EQ60_MAG41	MAG	S60	UBA5536 sp.	Bacteroidia	93.93	44.8	NZ_JAPAAF010000100.1 Gaoshiqia sediminis strain A06 scaffold_100_length=1100, whole genome shotgun sequence	regional
+METAMDBG-MaxBin2-60-BF1.017	EQ60_MAG42	MAG	S60	Roseovarius sp.	Alphaproteobacteria	99.51	16.6	NZ_FNUZ01000012.1 Thalassococcus halodurans strain DSM 26915, whole genome shotgun sequence	regional
+METAMDBG-MaxBin2-60-BF1.018	EQ60_MAG43	MAG	S60	Rheinheimera sp.	Gammaproteobacteria	100.00	26.0	NZ_LR812090.1 Alteromonas macleodii isolate Alteromonas fortis chromosome ALFOR1	regional
+METAMDBG-MetaBAT2-60-BF1.13	EQ60_MAG44	MAG	S60	Rubrimonas sp.	Alphaproteobacteria	93.67	20.1	DAHWJK010000004.1 MAG TPA_asm: Thiobacillus sp. isolate clean1316 k141_100729, whole genome shotgun sequence	regional
+METAMDBG-MetaBAT2-60-BF1.14	EQ60_MAG45	MAG	S60	Stappia indica_A	Alphaproteobacteria	99.04	74.1	NZ_CP046908.1 Stappia indica strain PHM037 chromosome, complete genome	cosmopolitan
+METAMDBG-MetaBAT2-60-BF1.32	EQ60_MAG46	MAG	S60	Brevundimonas sp001796045	Alphaproteobacteria	97.64	94.5	MGLN01000001.1 MAG: Caulobacterales bacterium RIFOXYB1_FULL_67_16 rifoxyb1_full_scaffold_1029, whole genome shotgun sequence	cosmopolitan
+METAMDBG-MetaBAT2-60-BF1.39_sub	EQ60_MAG47	MAG	S60	Erythrobacter sp.	Alphaproteobacteria	98.86	58.6	NZ_PYVZ01000001.1 Devosia indica strain IO390501 scaffold1, whole genome shotgun sequence	cosmopolitan

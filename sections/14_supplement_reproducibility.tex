@@ -1,0 +1,50 @@
+\section*{Supplementary methods: analysis coverage and statistical verification}
+
+The catalogue contains 211 genomes. Model-based analyses cover 210 genomes, with 130 from Site 59 and 80 from Site 60. The assembly-to-model mapping identifies MR59-10 as the unmodeled isolate. Model-derived traits for that isolate require missing-value handling. The statistical diagnostic uses a separate input matrix with those values masked and its class label reconciled to the supplied GTDB metadata. All original inputs are preserved.
+
+The community resource-overlap summaries below were recounted from the archived SMETANA output tables. Three rows use subsets retained by the growth-screening procedure; the other scored rows use the available full group. The single-model group is excluded. Its member MR60-7 has a soil label but a source identifier 60-MR-BF1, so its habitat assignment remains unresolved. The analysis used a complete environment. Detailed exchange predictions used selected Site 60 subcommunities, including a maximum of ten biofilm models ranked by annotated traits. This selection defines the population represented by the exchange results.
+
+\begin{table}[H]
+\renewcommand{\thetable}{S5}
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Group & Available models & Scored models & Resource overlap \\
+\midrule
+Site 59 saltcrust soil & 12 & 12 & 0.786 \\
+Site 59 sediment & 61 & 60 & 0.752 \\
+Site 59 soil & 30 & 26 & 0.861 \\
+Site 59 surfacewater & 27 & 27 & 0.764 \\
+Site 60 biofilm & 45 & 41 & 0.773 \\
+Site 60 sediment & 25 & 25 & 0.763 \\
+Site 60 MR60-7 (habitat unresolved) & 1 & 0 & excluded \\
+Site 60 surfacewater & 9 & 9 & 0.777 \\
+\bottomrule
+\end{tabular}
+\caption{Coverage of archived community resource-overlap calculations.}
+\label{tab:communitycoverage}
+\end{table}
+
+The statistical verification retains the twelve-trait analysis family and reports adjustment across both the ten finite archived tests and all twelve planned tests. The machine-readable verification outputs include the input identifiers, file hashes, coverage checks and adjusted values. Statistical refitting uses a fixed random seed and records package versions, fitting warnings and failed fits separately.
+
+The coverage-aware diagnostic used 211 genomes for sequence-derived traits and 210 for model-derived traits. Eleven fits returned finite p-values, including a CBB fit with a linear-predictor boundary warning; the single-positive dsrAB trait was excluded by the minimum-count rule. The conjugation trait retained a coefficient of 1.398 and $p=0.01312$. Its adjusted value was $q=0.1575$ across all twelve planned tests and $q=0.1444$ across the eleven returned p-values. The boundary-affected CBB estimate remains a fitting diagnostic.
+
+
+\begin{table}[H]
+\renewcommand{\thetable}{S6}
+\centering
+\begin{tabular}{llrrr}
+\toprule
+Source & Output subset & Representatives & Median length & Below 100 aa \\
+\midrule
+Isolate & Unmatched & 60,415 & 218 & 13,350 \\
+Isolate & Structure-only match & 42,890 & 275 & 2,966 \\
+MAG & Unmatched & 161,602 & 237 & 23,215 \\
+MAG & Structure-only match & 306 & 199 & 38 \\
+\bottomrule
+\end{tabular}
+\caption{Lengths in archived representative-protein output subsets. Lengths are in amino acids. The header sets are unique within each file and disjoint between unmatched and structure-only subsets.}
+\label{tab:structuralqc}
+\end{table}
+
+The structural-hit summary lists 157,024 distinct isolate queries and 337 distinct MAG queries. All structure-only FASTA identifiers occur in the corresponding hit summary, and all unmatched identifiers fall outside it. The exported headers omit Prodigal partial-gene flags. Assessing gene completeness and the cause of the search asymmetry requires the original gene-call annotations, full query sets and prediction execution logs.

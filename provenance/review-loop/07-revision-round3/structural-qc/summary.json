@@ -1,0 +1,93 @@
+{
+  "summaries": [
+    {
+      "source": "iso",
+      "subset": "any_unmapped",
+      "path": "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/tn_iso_any_unmapped_top1.fasta",
+      "sha256": "317adbdc59c97a63ad6a6f396183ac0f8ef41b57f6b7e2d176250de9dd4d5170",
+      "records": 60415,
+      "unique_ids": 60415,
+      "duplicate_ids": 0,
+      "min_length": 20,
+      "median_length": 218,
+      "mean_length": 267.44583298849625,
+      "max_length": 12973,
+      "below_100_aa": 13350,
+      "partial_flags_in_headers": {}
+    },
+    {
+      "source": "iso",
+      "subset": "stru_only_mapped",
+      "path": "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/tn_iso_stru_only_mapped_top1.fasta",
+      "sha256": "aa0274d3e8ec9e460354f4fb20ab7e9d2cc03d482b7df0ae1840dd9405c56f95",
+      "records": 42890,
+      "unique_ids": 42890,
+      "duplicate_ids": 0,
+      "min_length": 30,
+      "median_length": 275.0,
+      "mean_length": 321.6340638843553,
+      "max_length": 5806,
+      "below_100_aa": 2966,
+      "partial_flags_in_headers": {}
+    },
+    {
+      "source": "mag",
+      "subset": "any_unmapped",
+      "path": "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/tn_mag_any_unmapped_top1.fasta",
+      "sha256": "e897b4b4668b35a1fcd1e3a3beb0759c3827cc1824fcd69a0e1f87d1519318ed",
+      "records": 161602,
+      "unique_ids": 161602,
+      "duplicate_ids": 0,
+      "min_length": 20,
+      "median_length": 237.0,
+      "mean_length": 290.0712181779928,
+      "max_length": 21706,
+      "below_100_aa": 23215,
+      "partial_flags_in_headers": {}
+    },
+    {
+      "source": "mag",
+      "subset": "stru_only_mapped",
+      "path": "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/tn_mag_stru_only_mapped_top1.fasta",
+      "sha256": "e0b436903f6eee4f3d032ac4ab2a0ee1eaaff315154be956fe5d2232985e151c",
+      "records": 306,
+      "unique_ids": 306,
+      "duplicate_ids": 0,
+      "min_length": 58,
+      "median_length": 199.0,
+      "mean_length": 251.36274509803923,
+      "max_length": 1166,
+      "below_100_aa": 38,
+      "partial_flags_in_headers": {}
+    }
+  ],
+  "overlap_unmapped_structure_only": {
+    "iso": 0,
+    "mag": 0
+  },
+  "mapping_checks": {
+    "iso": {
+      "path": "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/target_mapping_stats_top1_full.tsv",
+      "sha256": "ad8290acc7f2c7fe326f3a24baebc5095a97f2d618ab6cd1b997533f11dbab7f",
+      "target_rows": 105064,
+      "unique_targets": 105064,
+      "sum_unique_query_count": 157024,
+      "listed_query_occurrences": 157024,
+      "distinct_listed_queries": 157024,
+      "unmapped_ids_in_mapping_table": 0,
+      "structure_only_ids_absent_from_mapping_table": 0
+    },
+    "mag": {
+      "path": "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/magtarget_mapping_stats_top1_full.tsv",
+      "sha256": "40c31c83ae6e05bdf1e974efd90b471512cb929f20414b6b95a4fbd7b0bbb2db",
+      "target_rows": 337,
+      "unique_targets": 337,
+      "sum_unique_query_count": 337,
+      "listed_query_occurrences": 337,
+      "distinct_listed_queries": 337,
+      "unmapped_ids_in_mapping_table": 0,
+      "structure_only_ids_absent_from_mapping_table": 0
+    }
+  },
+  "limitations": "These are selected output subsets, not all query representatives. Length distributions cannot identify why queries failed or establish fragmentation. Missing partial flags do not establish complete genes. Raw amino-acid/3Di pairing, execution coverage and threshold sensitivity remain untested."
+}

@@ -1,0 +1,719 @@
+genus	category	query	gene	annotation	n_present	n_total	pct	core_or_accessory	n_S59	n_S60	genomes
+Salinivibrio	osmo_betaine	betABIT	sucC	Succinate--CoA ligase [ADP-forming] subunit beta	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	group_1028	Glycine betaine/proline/choline transporter	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	proU_opu	group_1028	Glycine betaine/proline/choline transporter	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	opuAB	Glycine betaine transport system permease protein OpuAB	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	proU_opu	opuAB	Glycine betaine transport system permease protein OpuAB	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	betI	HTH-type transcriptional regulator BetI	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	gcdB	Glutaconyl-CoA decarboxylase subunit beta	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	translesion	recA	recA	Protein RecA	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	translesion	lexA	lexA	LexA repressor	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	rpoC	DNA-directed RNA polymerase subunit beta'	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	rpoB	DNA-directed RNA polymerase subunit beta	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	atpD	ATP synthase subunit beta	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	glyS	Glycine--tRNA ligase beta subunit	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	group_1438	Glycine betaine transporter 2	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	proU_opu	group_1438	Glycine betaine transporter 2	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_antiport	nhaAB	nhaD	Na(+)/H(+) antiporter NhaD	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	pntB	NAD(P) transhydrogenase subunit beta	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	exoI	Beta-hexosaminidase	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_antiport	nhaAB	nhaR_2	Transcriptional activator protein NhaR	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_ectoine	ectC	ectC	L-ectoine synthase	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	trpB	Tryptophan synthase beta chain	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	translesion	imuAB	imuB	Protein ImuB	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	betA_3	Oxygen-dependent choline dehydrogenase	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	ihfB	Integration host factor subunit beta	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	nrdB	Ribonucleoside-diphosphate reductase 1 subunit beta	12	12	1.000	core	12	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	group_1077	Beta-barrel assembly-enhancing protease	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_ectoine	ectD	ectD	Ectoine dioxygenase	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_ectoine	ectB	ectB	Diaminobutyrate--2-oxoglutarate transaminase	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	metC_1	Cystathionine beta-lyase MetC	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	bepA_2	Beta-barrel assembly-enhancing protease	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	accD	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	hupB	DNA-binding protein HU-beta	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_antiport	nhaAB	nhaB	Na(+)/H(+) antiporter NhaB	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	group_2066	putative glycine betaine transporter	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	proU_opu	group_2066	putative glycine betaine transporter	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	pheT	Phenylalanine--tRNA ligase beta subunit	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	chrom_cond	mukBEF	mukB	Chromosome partition protein MukB	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	chrom_cond	mukBEF	mukF	Chromosome partition protein MukF	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	group_2420	Glycine betaine/proline/choline transporter	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	proU_opu	group_2420	Glycine betaine/proline/choline transporter	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	betA_2	Oxygen-dependent choline dehydrogenase	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	betB	NAD/NADP-dependent betaine aldehyde dehydrogenase	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	betL	Glycine betaine transporter BetL	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	proU_opu	betL	Glycine betaine transporter BetL	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	translesion	dinB_polIV	dinB	DNA polymerase IV	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	gmhB	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_antiport	nhaAB	nhaP	Na(+)/H(+) antiporter NhaP	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	nagZ	Beta-hexosaminidase	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_antiport	nhaAB	nhaR_1	Transcriptional activator protein NhaR	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_antiport	nhaAB	nhaA	Na(+)/H(+) antiporter NhaA	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	dnaN	Beta sliding clamp	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	bglA	6-phospho-beta-glucosidase BglA	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_ectoine	ectA	ectA	L-2,4-diaminobutyric acid acetyltransferase	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	ousW	Glycine betaine/choline transport system permease protein OusW	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	proU_opu	ousW	Glycine betaine/choline transport system permease protein OusW	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	bepA_3	Beta-barrel assembly-enhancing protease	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	cysI	Sulfite reductase [NADPH] hemoprotein beta-component	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	epmA	Elongation factor P--(R)-beta-lysine ligase	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	gbuA	Glycine betaine/carnitine transport ATP-binding protein GbuA	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	proU_opu	gbuA	Glycine betaine/carnitine transport ATP-binding protein GbuA	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_antiport	nhaAB	nhaC	Na(+)/H(+) antiporter NhaC	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	chrom_cond	mukBEF	mukE	Chromosome partition protein MukE	10	12	0.833	accessory	10	0	EQ59_MAG03;MR59-112;MR59-5;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	pseG	UDP-2,4-diacetamido-2,4,6-trideoxy-beta-L-altropyranose hydrolase	9	12	0.750	accessory	9	0	EQ59_MAG03;MR59-112;MR59-38;MR59-54;MR59-56;MR59-80;MR59-81;MR59-83;MR59-94
+Salinivibrio	osmo_betaine	betABIT	betA_1	Oxygen-dependent choline dehydrogenase	9	12	0.750	accessory	9	0	EQ59_MAG03;MR59-112;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	narH	Respiratory nitrate reductase 1 beta chain	9	12	0.750	accessory	9	0	EQ59_MAG03;MR59-112;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	osmo_betaine	betABIT	metC_2	Cystathionine beta-lyase	9	12	0.750	accessory	9	0	EQ59_MAG03;MR59-112;MR59-38;MR59-5;MR59-55;MR59-56;MR59-82;MR59-83;MR59-94
+Salinivibrio	bgc_sidero	siderophore	iutA	Ferric aerobactin receptor	8	12	0.667	accessory	8	0	EQ59_MAG03;MR59-54;MR59-55;MR59-56;MR59-80;MR59-81;MR59-82;MR59-94
+Salinivibrio	bgc_nrps_pks	nrps_pks	dhbF	Dimodular nonribosomal peptide synthase	3	12	0.250	accessory	3	0	EQ59_MAG03;MR59-112;MR59-56
+Salinivibrio	osmo_betaine	proU_opu	proX	Prolyl-tRNA editing protein ProX	3	12	0.250	accessory	3	0	MR59-55;MR59-82;MR59-94
+Salinivibrio	bgc_sidero	siderophore	yfhA	putative siderophore transport system permease protein YfhA	3	12	0.250	accessory	3	0	EQ59_MAG03;MR59-112;MR59-56
+Salinivibrio	bgc_sidero	siderophore	yfiZ	putative siderophore transport system permease protein YfiZ	3	12	0.250	accessory	3	0	EQ59_MAG03;MR59-112;MR59-56
+Salinivibrio	bgc_sidero	siderophore	yfiY	putative siderophore-binding lipoprotein YfiY	3	12	0.250	accessory	3	0	EQ59_MAG03;MR59-112;MR59-56
+Salinivibrio	bgc_sidero	siderophore	iucC	Aerobactin synthase	3	12	0.250	accessory	3	0	MR59-5;MR59-55;MR59-82
+Salinivibrio	osmo_betaine	betABIT	pseC	UDP-4-amino-4,6-dideoxy-N-acetyl-beta-L-altrosamine transaminase	2	12	0.167	accessory	2	0	EQ59_MAG03;MR59-56
+Salinivibrio	osmo_antiport	nhaAB	group_3873	Na(+)/H(+) antiporter NhaA	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_3983	Sulfite reductase [NADPH] hemoprotein beta-component	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_4015	Elongation factor P--(R)-beta-lysine ligase	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_4136	Beta sliding clamp	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_ectoine	ectD	group_4225	Ectoine dioxygenase	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_4631	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	translesion	dinB_polIV	group_4660	DNA polymerase IV	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_4681	Beta-barrel assembly-enhancing protease	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_antiport	nhaAB	group_4724	Na(+)/H(+) antiporter NhaC	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_4766	NAD/NADP-dependent betaine aldehyde dehydrogenase	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_4767	Oxygen-dependent choline dehydrogenase	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	proU_opu	group_4985	Prolyl-tRNA editing protein ProX	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_5053	Phenylalanine--tRNA ligase beta subunit	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	chrom_cond	mukBEF	group_5179	Chromosome partition protein MukB	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	chrom_cond	mukBEF	group_5180	Chromosome partition protein MukE	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	chrom_cond	mukBEF	group_5181	Chromosome partition protein MukF	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_5309	putative glycine betaine transporter	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	proU_opu	group_5309	putative glycine betaine transporter	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_antiport	nhaAB	group_5483	Na(+)/H(+) antiporter NhaB	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_5508	DNA-binding protein HU-beta	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_5520	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_5576	Beta-barrel assembly-enhancing protease	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_5594	Glycine betaine transporter BetL	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	proU_opu	group_5594	Glycine betaine transporter BetL	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	bgc_sidero	siderophore	group_5711	Aerobactin synthase	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	bgc_sidero	siderophore	group_5712	Ferric aerobactin receptor	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_5747	Beta-hexosaminidase	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_5844	6-phospho-beta-glucosidase BglA	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_ectoine	ectB	group_5876	Diaminobutyrate--2-oxoglutarate transaminase	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_ectoine	ectA	group_5877	L-2,4-diaminobutyric acid acetyltransferase	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_5884	Cystathionine beta-lyase MetC	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_5886	Glycine betaine/carnitine transport ATP-binding protein GbuA	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	proU_opu	group_5886	Glycine betaine/carnitine transport ATP-binding protein GbuA	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	group_5887	Glycine betaine/choline transport system permease protein OusW	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	proU_opu	group_5887	Glycine betaine/choline transport system permease protein OusW	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	bepA_1	Beta-barrel assembly-enhancing protease	2	12	0.167	accessory	2	0	MR59-38;MR59-83
+Salinivibrio	osmo_betaine	betABIT	betI_1	HTH-type transcriptional regulator BetI	2	12	0.167	accessory	2	0	MR59-5;MR59-94
+Salinivibrio	osmo_betaine	betABIT	group_6950	UDP-2,4-diacetamido-2,4,6-trideoxy-beta-L-altropyranose hydrolase	2	12	0.167	accessory	2	0	MR59-55;MR59-82
+Salinivibrio	osmo_betaine	betABIT	wbbD	UDP-Gal:alpha-D-GlcNAc-diphosphoundecaprenol beta-1,3-galactosyltransferase	2	12	0.167	accessory	2	0	MR59-55;MR59-82
+Salinivibrio	bgc_sidero	siderophore	group_3481	Ferric aerobactin receptor	1	12	0.083	accessory	1	0	MR59-112
+Salinivibrio	bgc_sidero	siderophore	entE	Enterobactin synthase component E	1	12	0.083	accessory	1	0	MR59-112
+Salinivibrio	bgc_sidero	siderophore	entB	Enterobactin synthase component B	1	12	0.083	accessory	1	0	MR59-112
+Salinivibrio	bgc_nrps_pks	nrps_pks	group_3523	Dimodular nonribosomal peptide synthase	1	12	0.083	accessory	1	0	MR59-112
+Salinivibrio	osmo_betaine	betABIT	cysI_2	Sulfite reductase [NADPH] hemoprotein beta-component	1	12	0.083	accessory	1	0	EQ59_MAG03
+Salinivibrio	bgc_sidero	siderophore	entS	Enterobactin exporter EntS	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	osmo_betaine	betABIT	group_6272	UDP-2,4-diacetamido-2,4,6-trideoxy-beta-L-altropyranose hydrolase	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	osmo_betaine	betABIT	wbjC	UDP-2-acetamido-2,6-beta-L-arabino-hexul-4-ose reductase	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	osmo_betaine	betABIT	betL_1	Glycine betaine transporter BetL	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	osmo_betaine	proU_opu	betL_1	Glycine betaine transporter BetL	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	osmo_betaine	betABIT	gbsA	Betaine aldehyde dehydrogenase	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	osmo_betaine	betABIT	betL_2	Glycine betaine transporter BetL	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	osmo_betaine	proU_opu	betL_2	Glycine betaine transporter BetL	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	osmo_betaine	proU_opu	group_6351	Prolyl-tRNA editing protein ProX	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	osmo_betaine	betABIT	group_6420	Glycine betaine transporter 2	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	osmo_betaine	proU_opu	group_6420	Glycine betaine transporter 2	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	bgc_sidero	siderophore	group_6494	Ferric aerobactin receptor	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	osmo_betaine	betABIT	bglB	Thermostable beta-glucosidase B	1	12	0.083	accessory	1	0	MR59-5
+Salinivibrio	translesion	lexA	lexA_1	LexA repressor	1	12	0.083	accessory	1	0	MR59-94
+Halomonas	osmo_betaine	betABIT	narY	Respiratory nitrate reductase 2 beta chain	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	pntB	NAD(P) transhydrogenase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	group_1107	Glycine betaine transporter 2	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	group_1107	Glycine betaine transporter 2	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	nhaAB	nhaP2_1	K(+)/H(+) antiporter NhaP2	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	accD	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_nrps_pks	nrps_pks	pks5	Mycocerosic acid synthase-like polyketide synthase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	etfB	Electron transfer flavoprotein subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bepA_3	Beta-barrel assembly-enhancing protease	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bepA_2	Beta-barrel assembly-enhancing protease	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bepA_4	Beta-barrel assembly-enhancing protease	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	ihfB	Integration host factor subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	iutA_1	Ferric aerobactin receptor	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	opuE_3	Osmoregulated proline transporter OpuE	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	nhaAB	nhaC	Na(+)/H(+) antiporter NhaC	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	dnaN	Beta sliding clamp	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	rpoB	DNA-directed RNA polymerase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	group_1401	Beta-ketodecanoyl-[acyl-carrier-protein] synthase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_nrps_pks	nrps_pks	ppsC_2	Phthiocerol synthesis polyketide synthase type I PpsC	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	ligE	Beta-etherase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_ectoine	ectA	ectA	L-2,4-diaminobutyric acid acetyltransferase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	translesion	lexA	lexA_3	LexA repressor	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	pheT	Phenylalanine--tRNA ligase beta subunit	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	yehZ	Glycine betaine-binding protein YehZ	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpA_2	Na(+)/H(+) antiporter subunit A	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	opuE_1	Osmoregulated proline transporter OpuE	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	xynB	Beta-xylosidase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	trpB	Tryptophan synthase beta chain	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	translesion	lexA	lexA_2	LexA repressor	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betB	NAD/NADP-dependent betaine aldehyde dehydrogenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	pcaH	Protocatechuate 3,4-dioxygenase beta chain	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	oadB	Oxaloacetate decarboxylase beta chain	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	sucC	Succinate--CoA ligase [ADP-forming] subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	translesion	umuC	umuC	Protein UmuC	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	opuE_2	Osmoregulated proline transporter OpuE	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	group_1796	Glycine betaine/proline/choline transporter	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	group_1796	Glycine betaine/proline/choline transporter	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yfiY	putative siderophore-binding lipoprotein YfiY	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	gbsA_2	Betaine aldehyde dehydrogenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betT_1	High-affinity choline transport protein	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	pcaF	Beta-ketoadipyl-CoA thiolase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpF_1	Na(+)/H(+) antiporter subunit F	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bdhA_2	D-beta-hydroxybutyrate dehydrogenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	nagZ	Beta-hexosaminidase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	xynZ	Endo-1,4-beta-xylanase Z	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	group_2233	2-oxoisovalerate dehydrogenase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	gbsA_1	Betaine aldehyde dehydrogenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	iutA_2	Ferric aerobactin receptor	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mnhE1_2	Na(+)/H(+) antiporter subunit E1	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	fabY	Beta-ketoacyl-[acyl-carrier-protein] synthase FabY	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betT_2	High-affinity choline transport protein	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpA_1	Na(+)/H(+) antiporter subunit A	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betI_1	HTH-type transcriptional regulator BetI	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	yehX	Glycine betaine uptake system ATP-binding protein YehX	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_ectoine	ectD	ectD	Ectoine dioxygenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	nrdF	Ribonucleoside-diphosphate reductase 2 subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	opuE_4	Osmoregulated proline transporter OpuE	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	nhaAB	nhaP2_2	K(+)/H(+) antiporter NhaP2	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betI_2	HTH-type transcriptional regulator BetI	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_nrps_pks	nrps_pks	ppsC_1	Phthiocerol synthesis polyketide synthase type I PpsC	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	nhaAB	nhaD_2	Na(+)/H(+) antiporter NhaD	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	nhaAB	nhaD_1	Na(+)/H(+) antiporter NhaD	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	epmA	Elongation factor P--(R)-beta-lysine ligase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpC	Na(+)/H(+) antiporter subunit C	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	patB	Cystathionine beta-lyase PatB	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	translesion	lexA	lexA_1	LexA repressor	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	group_2912	Glycine betaine/proline/choline transporter	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	group_2912	Glycine betaine/proline/choline transporter	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	yehY	Glycine betaine uptake system permease protein YehY	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yfiZ_2	putative siderophore transport system permease protein YfiZ	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpD_1	Na(+)/H(+) antiporter subunit D	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	blaP	Beta-lactamase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yfiZ_1	putative siderophore transport system permease protein YfiZ	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpF_2	Na(+)/H(+) antiporter subunit F	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_ectoine	ectB	ectB	Diaminobutyrate--2-oxoglutarate transaminase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	opuAA	Glycine betaine transport ATP-binding protein OpuAA	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	opuAA	Glycine betaine transport ATP-binding protein OpuAA	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpG_1	Na(+)/H(+) antiporter subunit G	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpB	Na(+)/H(+) antiporter subunit B	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yfhA_1	putative siderophore transport system permease protein YfhA	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yusV_1	putative siderophore transport system ATP-binding protein YusV	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bepA_5	Beta-barrel assembly-enhancing protease	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpG_2	Na(+)/H(+) antiporter subunit G	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	gmhB	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	ampC	Beta-lactamase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	atpD	ATP synthase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	rpoC	DNA-directed RNA polymerase subunit beta'	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mrpD_2	Na(+)/H(+) antiporter subunit D	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bauA	Beta-alanine--pyruvate aminotransferase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	opuAB	Glycine betaine transport system permease protein OpuAB	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	opuAB	Glycine betaine transport system permease protein OpuAB	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	ureB	Urease subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	yehW	Glycine betaine uptake system permease protein YehW	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	translesion	recA	recA	Protein RecA	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mnhC1	Na(+)/H(+) antiporter subunit C1	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bdhA_1	D-beta-hydroxybutyrate dehydrogenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yfhA_2	putative siderophore transport system permease protein YfhA	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	nrdB	Ribonucleoside-diphosphate reductase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	bgc_sidero	siderophore	yusV_2	putative siderophore transport system ATP-binding protein YusV	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	soxB	Sarcosine oxidase subunit beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betL	Glycine betaine transporter BetL	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	proU_opu	betL	Glycine betaine transporter BetL	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	hupB	DNA-binding protein HU-beta	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	betA	Oxygen-dependent choline dehydrogenase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	glyS	Glycine--tRNA ligase beta subunit	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_betaine	betABIT	bepA_1	Beta-barrel assembly-enhancing protease	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	translesion	dinB_polIV	dinB	DNA polymerase IV	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_antiport	mnh_mrp_sha	mnhE1_1	Na(+)/H(+) antiporter subunit E1	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Halomonas	osmo_ectoine	ectC	ectC	L-ectoine synthase	9	9	1.000	core	9	0	MR59-101;MR59-103;MR59-104;MR59-105;MR59-106;MR59-107;MR59-58;MR59-87;MR59-99
+Vreelandella	osmo_betaine	betABIT	oadB	Oxaloacetate decarboxylase beta chain	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yfiZ_1	putative siderophore transport system permease protein YfiZ	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	glyS	Glycine--tRNA ligase beta subunit	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	ectP	Ectoine/glycine betaine/proline transporter EctP	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	ectP	Ectoine/glycine betaine/proline transporter EctP	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	icaC	putative poly-beta-1,6-N-acetyl-D-glucosamine export protein	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	betT	High-affinity choline transport protein	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	hupB	DNA-binding protein HU-beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_1264	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_ectoine	ectD	ectD	Ectoine dioxygenase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpD_1	Na(+)/H(+) antiporter subunit D	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	patB	Cystathionine beta-lyase PatB	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yfhA_1	putative siderophore transport system permease protein YfhA	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	lexA	lexA_3	LexA repressor	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	ureB1	Urease subunit beta 1	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	rpoC	DNA-directed RNA polymerase subunit beta'	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	betB	NAD/NADP-dependent betaine aldehyde dehydrogenase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	umuD	umuD_2	Protein UmuD	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	yehW	Glycine betaine uptake system permease protein YehW	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bepA_7	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bdhA	D-beta-hydroxybutyrate dehydrogenase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_ectoine	ectB	ectB	Diaminobutyrate--2-oxoglutarate transaminase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yfhA_2	putative siderophore transport system permease protein YfhA	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_1840	2-oxoisovalerate dehydrogenase subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	pntB	NAD(P) transhydrogenase subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	opuAA	Glycine betaine transport ATP-binding protein OpuAA	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	opuAA	Glycine betaine transport ATP-binding protein OpuAA	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yfiZ_2	putative siderophore transport system permease protein YfiZ	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_2079	Glycine betaine transporter 2	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	group_2079	Glycine betaine transporter 2	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	ligE	Beta-etherase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_2130	beta-carotene 15,15'-dioxygenase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_terpene	terpene	crtI	Phytoene desaturase (lycopene-forming)	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	blh	Beta-lactamase hydrolase-like protein	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	umuD	umuD_1	Protein UmuD	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	umuC	umuC_3	Protein UmuC	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yusV	putative siderophore transport system ATP-binding protein YusV	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	fepC	Ferric enterobactin transport ATP-binding protein FepC	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yfiY_2	putative siderophore-binding lipoprotein YfiY	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpA_2	Na(+)/H(+) antiporter subunit A	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	nrdF2	Ribonucleoside-diphosphate reductase subunit beta nrdF2	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bepA_4	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	narY	Respiratory nitrate reductase 2 beta chain	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	betI	HTH-type transcriptional regulator BetI	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpG	Na(+)/H(+) antiporter subunit G	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	epmA	Elongation factor P--(R)-beta-lysine ligase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bepA_3	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	pcaF	Beta-ketoadipyl-CoA thiolase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bauA	Beta-alanine--pyruvate aminotransferase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	soxB	Sarcosine oxidase subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	trpB_2	Tryptophan synthase beta chain	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	lexA	lexA_2	LexA repressor	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	accD	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	ihfB	Integration host factor subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_ectoine	ectC	ectC	L-ectoine synthase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	nagZ	Beta-hexosaminidase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	sucC	Succinate--CoA ligase [ADP-forming] subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpD_2	Na(+)/H(+) antiporter subunit D	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	nhaAB	nhaP2	K(+)/H(+) antiporter NhaP2	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	nhaAB	nhaD_1	Na(+)/H(+) antiporter NhaD	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpE	Na(+)/H(+) antiporter subunit E	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpB	Na(+)/H(+) antiporter subunit B	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	atpD	ATP synthase subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	xynB	Beta-xylosidase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bepA_5	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	yehX	Glycine betaine uptake system ATP-binding protein YehX	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_3455	Glycine betaine/proline/choline transporter	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	group_3455	Glycine betaine/proline/choline transporter	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	opuAB	Glycine betaine transport system permease protein OpuAB	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	opuAB	Glycine betaine transport system permease protein OpuAB	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	umuC	umuC_1	Protein UmuC	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	gmhB	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	opuE	Osmoregulated proline transporter OpuE	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpF_1	Na(+)/H(+) antiporter subunit F	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_terpene	terpene	crtB	15-cis-phytoene synthase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	recA	recA	Protein RecA	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_3878	Glycine betaine transporter 1	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	group_3878	Glycine betaine transporter 1	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	pcaH	Protocatechuate 3,4-dioxygenase beta chain	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	etfB	Electron transfer flavoprotein subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpA_1	Na(+)/H(+) antiporter subunit A	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bepA_2	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	pheT	Phenylalanine--tRNA ligase beta subunit	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_ectoine	ectA	ectA	L-2,4-diaminobutyric acid acetyltransferase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	fabY	Beta-ketoacyl-[acyl-carrier-protein] synthase FabY	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	dnaN	Beta sliding clamp	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	umuC	umuC_2	Protein UmuC	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mnhC1	Na(+)/H(+) antiporter subunit C1	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_486	Beta-ketodecanoyl-[acyl-carrier-protein] synthase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_522	Glycine betaine/proline/choline transporter	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	group_522	Glycine betaine/proline/choline transporter	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	yehZ	Glycine betaine-binding protein YehZ	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpC	Na(+)/H(+) antiporter subunit C	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mnhE1	Na(+)/H(+) antiporter subunit E1	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yfiY_1	putative siderophore-binding lipoprotein YfiY	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	betL	Glycine betaine transporter BetL	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	betL	Glycine betaine transporter BetL	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	nhaAB	nhaD_2	Na(+)/H(+) antiporter NhaD	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpF_2	Na(+)/H(+) antiporter subunit F	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	dinB_polIV	dinB	DNA polymerase IV	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	gbsA	Betaine aldehyde dehydrogenase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bepA_6	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	betA	Oxygen-dependent choline dehydrogenase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	ampC	Beta-lactamase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	iutA	Ferric aerobactin receptor	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	rpoB	DNA-directed RNA polymerase subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	yehY	Glycine betaine uptake system permease protein YehY	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	trpB_1	Tryptophan synthase beta chain	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	lexA	lexA_1	LexA repressor	7	8	0.875	accessory	7	0	EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	lexA	lexA_4	LexA repressor	2	8	0.250	accessory	2	0	EQ59_MAG36;MR59-3
+Vreelandella	osmo_betaine	betABIT	smtB	Succinyl-CoA--L-malate CoA-transferase beta subunit	2	8	0.250	accessory	2	0	EQ59_MAG01;EQ59_MAG06
+Vreelandella	translesion	lexA	group_101	LexA repressor	1	8	0.125	accessory	1	0	EQ59_MAG01
+Vreelandella	osmo_betaine	betABIT	group_157	Beta-barrel assembly-enhancing protease	1	8	0.125	accessory	1	0	EQ59_MAG06
+Vreelandella	osmo_betaine	betABIT	pcaF_2	Beta-ketoadipyl-CoA thiolase	1	8	0.125	accessory	1	0	EQ59_MAG06
+Vreelandella	osmo_betaine	betABIT	group_240	Glycine betaine transporter 2	1	8	0.125	accessory	1	0	EQ59_MAG06
+Vreelandella	osmo_betaine	proU_opu	group_240	Glycine betaine transporter 2	1	8	0.125	accessory	1	0	EQ59_MAG06
+Vreelandella	osmo_betaine	betABIT	etfB_2	Electron transfer flavoprotein subunit beta	1	8	0.125	accessory	1	0	EQ59_MAG06
+Vreelandella	osmo_betaine	betABIT	bepA_8	Beta-barrel assembly-enhancing protease	1	8	0.125	accessory	1	0	EQ59_MAG36
+Idiomarina	osmo_betaine	proU_opu	opuE_2	Osmoregulated proline transporter OpuE	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	group_298	2-oxoisovalerate dehydrogenase subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	sucC	Succinate--CoA ligase [ADP-forming] subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	nrdB	Ribonucleoside-diphosphate reductase 1 subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	ihfB	Integration host factor subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_antiport	nhaAB	nhaP2	K(+)/H(+) antiporter NhaP2	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	rpoC	DNA-directed RNA polymerase subunit beta'	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	rpoB	DNA-directed RNA polymerase subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	atpD	ATP synthase subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	trpB	Tryptophan synthase beta chain	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	metC	Cystathionine beta-lyase	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	etfB	Electron transfer flavoprotein subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	hupB	DNA-binding protein HU-beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	gcdB	Glutaconyl-CoA decarboxylase subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	bepA_1	Beta-barrel assembly-enhancing protease	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	proU_opu	opuE_1	Osmoregulated proline transporter OpuE	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	bepA_2	Beta-barrel assembly-enhancing protease	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	group_1247	Glycine betaine/proline/choline transporter	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	proU_opu	group_1247	Glycine betaine/proline/choline transporter	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	pheT	Phenylalanine--tRNA ligase beta subunit	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	bgc_nrps_pks	nrps_pks	ppsC	Phthiocerol synthesis polyketide synthase type I PpsC	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	nagZ	Beta-hexosaminidase	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	group_1703	Beta-barrel assembly-enhancing protease	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	accD	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	nhaAB	nhaR	Transcriptional activator protein NhaR	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	translesion	lexA	lexA	LexA repressor	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	translesion	dinB_polIV	dinB	DNA polymerase IV	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	nhaAB	nhaD	Na(+)/H(+) antiporter NhaD	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	glyS	Glycine--tRNA ligase beta subunit	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	dnaN	Beta sliding clamp	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	group_2622	Glycine betaine transporter	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	proU_opu	group_2622	Glycine betaine transporter	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	group_2725	Glycine betaine transporter 2	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	proU_opu	group_2725	Glycine betaine transporter 2	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	epmA	Elongation factor P--(R)-beta-lysine ligase	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	blh	Beta-lactamase hydrolase-like protein	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	nhaAB	nhaP	K(+)/H(+) antiporter NhaP	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	mnh_mrp_sha	mrpG	Na(+)/H(+) antiporter subunit G	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	mnh_mrp_sha	mrpF	Na(+)/H(+) antiporter subunit F	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	mnh_mrp_sha	mnhE1	Na(+)/H(+) antiporter subunit E1	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	mnh_mrp_sha	mrpD	Na(+)/H(+) antiporter subunit D	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	mnh_mrp_sha	mnhC1	Na(+)/H(+) antiporter subunit C1	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	mnh_mrp_sha	mrpA	Na(+)/H(+) antiporter subunit A	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	betI	HTH-type transcriptional regulator BetI	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	betB	NAD/NADP-dependent betaine aldehyde dehydrogenase	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	betA	Oxygen-dependent choline dehydrogenase	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	translesion	recA	recA	Protein RecA	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	mccA	O-acetylserine dependent cystathionine beta-synthase	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	nhaAB	group_3447	Na(+)/H(+) antiporter NhaD	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	narY	Respiratory nitrate reductase 2 beta chain	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	translesion	dinB_polIV	group_3820	DNA polymerase IV	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	translesion	lexA	group_3854	LexA repressor	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_4222	O-acetylserine dependent cystathionine beta-synthase	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	translesion	recA	group_43	Protein RecA	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_4389	Beta-barrel assembly-enhancing protease	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	proU_opu	group_4432	Osmoregulated proline transporter OpuE	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_4769	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_4794	Beta-barrel assembly-enhancing protease	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_4850	Beta-hexosaminidase	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	bgc_nrps_pks	nrps_pks	group_4899	Phthiocerol synthesis polyketide synthase type I PpsC	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_5028	Beta sliding clamp	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_5121	Glycine betaine transporter	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	proU_opu	group_5121	Glycine betaine transporter	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_591	Phenylalanine--tRNA ligase beta subunit	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_767	Glycine betaine/proline/choline transporter	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	proU_opu	group_767	Glycine betaine/proline/choline transporter	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_919	Glycine--tRNA ligase beta subunit	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_927	Elongation factor P--(R)-beta-lysine ligase	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	pseG	UDP-2,4-diacetamido-2,4,6-trideoxy-beta-L-altropyranose hydrolase	2	10	0.200	accessory	2	0	MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	pseH	UDP-4-amino-4,6-dideoxy-N-acetyl-beta-L-altrosamine N-acetyltransferase	2	10	0.200	accessory	2	0	MR59-76;MR59-77
+Idiomarina	translesion	imuAB	imuB	Protein ImuB	2	10	0.200	accessory	2	0	MR59-76;MR59-77
+Idiomarina	translesion	lexA	lexA_2	LexA repressor	1	10	0.100	accessory	1	0	MR59-77
+Idiomarina	translesion	lexA	lexA_3	LexA repressor	1	10	0.100	accessory	1	0	MR59-77
+Idiomarina	bgc_sidero	siderophore	group_282	Ferric aerobactin receptor	1	10	0.100	accessory	1	0	MR59-76
+Idiomarina	translesion	recA	recA_1	Protein RecA	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	pcaF	Beta-ketoadipyl-CoA thiolase	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	bgc_sidero	siderophore	fpvA	Ferripyoverdine receptor	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	group_3764	Oxygen-dependent choline dehydrogenase	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	group_3765	NAD/NADP-dependent betaine aldehyde dehydrogenase	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	group_3766	HTH-type transcriptional regulator BetI	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	translesion	recA	recA_3	Protein RecA	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	nagZ_1	Beta-hexosaminidase	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	bglB	Beta-glucosidase B	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	group_5075	Glycine betaine transporter 2	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	proU_opu	group_5075	Glycine betaine transporter 2	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	group_5271	Beta-barrel assembly-enhancing protease	1	10	0.100	accessory	1	0	MR59-76
+Idiomarina	osmo_betaine	betABIT	group_5615	HTH-type transcriptional regulator BetI	1	10	0.100	accessory	1	0	MR59-76
+Marinobacter	osmo_betaine	betABIT	atpD1	ATP synthase subunit beta	5	5	1.000	core	5	0	EQ59_MAG12;EQ59_MAG15;EQ59_MAG24;EQ59_MAG25;MR59-63
+Marinobacter	osmo_betaine	betABIT	hupB	DNA-binding protein HU-beta	5	5	1.000	core	5	0	EQ59_MAG12;EQ59_MAG15;EQ59_MAG24;EQ59_MAG25;MR59-63
+Marinobacter	osmo_betaine	betABIT	narH	Respiratory nitrate reductase 1 beta chain	4	5	0.800	accessory	4	0	EQ59_MAG12;EQ59_MAG15;EQ59_MAG24;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	ihfB	Integration host factor subunit beta	3	5	0.600	accessory	3	0	EQ59_MAG12;EQ59_MAG25;MR59-63
+Marinobacter	osmo_betaine	betABIT	etfB_2	Electron transfer flavoprotein subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	aruG	Arginine N-succinyltransferase subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	epmA_2	Elongation factor P--(R)-beta-lysine ligase	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	soxB	Sarcosine oxidase subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_1549	N-acetylglucosaminyldiphosphoundecaprenol N-acetyl-beta-D-mannosaminyltransferase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	bgc_sidero	siderophore	yfiZ_2	putative siderophore transport system permease protein YfiZ	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	bgc_sidero	siderophore	yusV_1	putative siderophore transport system ATP-binding protein YusV	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	bgc_terpene	terpene	group_1618	Apocarotenoid-15,15'-oxygenase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	bdhA_2	D-beta-hydroxybutyrate dehydrogenase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	betA_1	hypothetical protein	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_antiport	mnh_mrp_sha	mrpE	Na(+)/H(+) antiporter subunit E	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	bepA_5	Beta-barrel assembly-enhancing protease	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG24
+Marinobacter	bgc_sidero	siderophore	fepD	Ferric enterobactin transport system permease protein FepD	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	nrdB	Ribonucleoside-diphosphate reductase subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG15
+Marinobacter	osmo_betaine	betABIT	glyS_2	Glycine--tRNA ligase beta subunit	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_antiport	nhaAB	nhaP2_2	K(+)/H(+) antiporter NhaP2	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_ectoine	ectB	ectB	Diaminobutyrate--2-oxoglutarate transaminase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	nagZ	Beta-hexosaminidase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	ectP	Ectoine/glycine betaine/proline transporter EctP	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	proU_opu	ectP	Ectoine/glycine betaine/proline transporter EctP	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_1919	Propionyl-CoA carboxylase beta chain	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	ectP_1	Ectoine/glycine betaine/proline transporter EctP	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG24
+Marinobacter	osmo_betaine	proU_opu	ectP_1	Ectoine/glycine betaine/proline transporter EctP	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	betI_3	HTH-type transcriptional regulator BetI	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_antiport	nhaAB	group_2072	Na(+)/H(+) antiporter NhaB	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	bgc_sidero	siderophore	yfhA_1	putative siderophore transport system permease protein YfhA	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG25
+Marinobacter	osmo_ectoine	ectD	ectD	Ectoine dioxygenase	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG25
+Marinobacter	osmo_antiport	nhaAB	nhaP2_1	hypothetical protein	2	5	0.400	accessory	2	0	EQ59_MAG15;MR59-63
+Marinobacter	osmo_betaine	betABIT	pheT	Phenylalanine--tRNA ligase beta subunit	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_antiport	mnh_mrp_sha	mrpG	Na(+)/H(+) antiporter subunit G	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	pdhB	Pyruvate dehydrogenase E1 component subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	translesion	recA	recA	Protein RecA	2	5	0.400	accessory	2	0	EQ59_MAG15;MR59-63
+Marinobacter	bgc_nrps_pks	nrps_pks	ppsC_1	Phthiocerol synthesis polyketide synthase type I PpsC	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	gbuA_2	Glycine betaine/carnitine transport ATP-binding protein GbuA	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	proU_opu	gbuA_2	Glycine betaine/carnitine transport ATP-binding protein GbuA	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_antiport	nhaAB	nhaD	Na(+)/H(+) antiporter NhaD	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	group_2724	Tryptophan synthase beta chain	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	bepA_4	Beta-barrel assembly-enhancing protease	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	translesion	dinB_polIV	group_2957	DNA polymerase IV	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	pntB	NAD(P) transhydrogenase subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	gumK	UDP-glucuronate:glycolipid 2-beta-glucuronosyltransferase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	translesion	recA	group_3127	Protein RecA	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	group_3329	Beta-barrel assembly-enhancing protease	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	blaP	Beta-lactamase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	group_3488	Beta-lactamase hydrolase-like protein	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	etfB	Electron transfer flavoprotein subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	bgc_sidero	siderophore	yfiY_1	putative siderophore-binding lipoprotein YfiY	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_ectoine	ectD	group_3580	Ectoine dioxygenase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_antiport	nhaAB	nhaR	Transcriptional activator protein NhaR	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	translesion	imuAB	group_3812	Protein ImuB	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	oadB	Oxaloacetate decarboxylase beta chain	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	rpoB	DNA-directed RNA polymerase subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	bepA_1	Beta-barrel assembly-enhancing protease	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	proU_opu	opuE	Osmoregulated proline transporter OpuE	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	translesion	lexA	lexA	LexA repressor	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	betI_1	HTH-type transcriptional regulator BetI	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	ureB1	Urease subunit beta 1	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_antiport	mnh_mrp_sha	mrpA	Na(+)/H(+) antiporter subunit A	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_antiport	mnh_mrp_sha	mrpF	Na(+)/H(+) antiporter subunit F	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	group_4432	Arginine N-succinyltransferase subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	bgc_sidero	siderophore	yfiY_2	putative siderophore-binding lipoprotein YfiY	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	bgc_sidero	siderophore	yfhA_3	putative siderophore transport system permease protein YfhA	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	bgc_sidero	siderophore	yusV_2	putative siderophore transport system ATP-binding protein YusV	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	ousV	Glycine betaine/choline transport system ATP-binding protein OusV	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	proU_opu	ousV	Glycine betaine/choline transport system ATP-binding protein OusV	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	group_4966	Glycine betaine/choline transport system permease protein OusW	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	proU_opu	group_4966	Glycine betaine/choline transport system permease protein OusW	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	ousX	Glycine betaine-binding periplasmic protein OusX	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	betI	HTH-type transcriptional regulator BetI	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	betB_1	NAD/NADP-dependent betaine aldehyde dehydrogenase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	group_5000	Oxygen-dependent choline dehydrogenase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_antiport	nhaAB	nhaB	Na(+)/H(+) antiporter NhaB	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_ectoine	ectD	ectD_2	Ectoine dioxygenase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	yehW	Glycine betaine uptake system permease protein YehW	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	yehX	Glycine betaine uptake system ATP-binding protein YehX	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	yehY	Glycine betaine uptake system permease protein YehY	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	yehZ	Glycine betaine-binding protein YehZ	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_ectoine	ectC	ectC	L-ectoine synthase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_ectoine	ectA	ectA	L-2,4-diaminobutyric acid acetyltransferase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	bepA_6	Beta-barrel assembly-enhancing protease	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_antiport	nhaAB	group_5741	Na(+)/H(+) antiporter NhaD	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_6061	Cystathionine beta-lyase PatB	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	pntB_2	NAD(P) transhydrogenase subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	betA	Oxygen-dependent choline dehydrogenase	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	betB_2	NAD/NADP-dependent betaine aldehyde dehydrogenase	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	pccB	Propionyl-CoA carboxylase beta chain	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	bgc_sidero	siderophore	yfiZ_1	putative siderophore transport system permease protein YfiZ	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG25
+Marinobacter	bgc_sidero	siderophore	group_6190	putative siderophore transport system ATP-binding protein YusV	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	dnaN	Beta sliding clamp	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	glyS_1	Glycine--tRNA ligase beta subunit	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG25
+Marinobacter	osmo_ectoine	ectC	ectC_1	L-ectoine synthase	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	bdhA	D-beta-hydroxybutyrate dehydrogenase	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG25
+Marinobacter	osmo_ectoine	ectA	group_6339	L-2,4-diaminobutyric acid acetyltransferase	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_ectoine	ectB	group_6340	Diaminobutyrate--2-oxoglutarate transaminase	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	acoB	Acetoin:2,6-dichlorophenolindophenol oxidoreductase subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_antiport	mnh_mrp_sha	mrpD	Na(+)/H(+) antiporter subunit D	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_antiport	mnh_mrp_sha	mnhC1	Na(+)/H(+) antiporter subunit C1	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_7026	Beta-barrel assembly-enhancing protease	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	epmA	Elongation factor P--(R)-beta-lysine ligase	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	translesion	lexA	group_7275	LexA repressor	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_7311	2-oxoisovalerate dehydrogenase subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_antiport	nhaAB	nhaP2	K(+)/H(+) antiporter NhaP2	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	rpoC	DNA-directed RNA polymerase subunit beta'	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	bgc_sidero	siderophore	group_760	Ferric aerobactin receptor	2	5	0.400	accessory	2	0	EQ59_MAG12;EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	bepA_2	Beta-barrel assembly-enhancing protease	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	translesion	dinB_polIV	dinB	DNA polymerase IV	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_7997	Glycine betaine transporter 1	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	proU_opu	group_7997	Glycine betaine transporter 1	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	bepA_3	Beta-barrel assembly-enhancing protease	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	translesion	imuAB	imuB	Protein ImuB	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	ihfB_1	Integration host factor subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_8184	Beta-barrel assembly-enhancing protease	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	ousW	Glycine betaine/choline transport system permease protein OusW	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	proU_opu	ousW	Glycine betaine/choline transport system permease protein OusW	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	sucC	Succinate--CoA ligase [ADP-forming] subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	pntB_1	NAD(P) transhydrogenase subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	betI_2	HTH-type transcriptional regulator BetI	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	blh	Beta-lactamase hydrolase-like protein	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	accD	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	trpB	Tryptophan synthase beta chain	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_9177	Oxaloacetate decarboxylase beta chain	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_999	Electron transfer flavoprotein subunit beta	2	5	0.400	accessory	2	0	EQ59_MAG15;EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_1001	Electron transfer flavoprotein subunit beta	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	atpD_2	ATP synthase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	atpB_1	ATP synthase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	bla	Beta-lactamase OXA-2	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_10199	Beta-barrel assembly-enhancing protease	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	translesion	dinB_polIV	group_10232	DNA polymerase IV	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	iutA_2	Ferric aerobactin receptor	1	5	0.200	accessory	1	0	EQ59_MAG25
+Marinobacter	bgc_sidero	siderophore	group_1047	Ferric aerobactin receptor	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	translesion	lexA	lexA_1	LexA repressor	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	translesion	lexA	lexA_3	LexA repressor	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_10601	Phenylalanine--tRNA ligase beta subunit	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	pseC	UDP-4-amino-4,6-dideoxy-N-acetyl-beta-L-altrosamine transaminase	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	group_10755	putative siderophore transport system ATP-binding protein YusV	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_10821	Beta-barrel assembly-enhancing protease	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_10895	Oxaloacetate decarboxylase beta chain	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_10920	Beta-barrel assembly-enhancing protease	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	dprE1	Decaprenylphosphoryl-beta-D-ribose oxidase	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	translesion	imuAB	group_10953	Protein ImuB	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_11103	Succinate--CoA ligase [ADP-forming] subunit beta	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	fepB	Ferrienterobactin-binding periplasmic protein	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	group_11166	putative siderophore transport system permease protein YfiZ	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	fepG	Ferric enterobactin transport system permease protein FepG	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	fepC_1	Ferric enterobactin transport ATP-binding protein FepC	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	fpvA_1	Ferripyoverdine receptor	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_11197	Beta-barrel assembly-enhancing protease	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_11281	Beta-barrel assembly-enhancing protease	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_11307	Beta-ketodecanoyl-[acyl-carrier-protein] synthase	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	trpB_1	Tryptophan synthase beta chain	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_11342	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_11415	Beta-lactamase hydrolase-like protein	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_11511	2-oxoisovalerate dehydrogenase subunit beta	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_11531	HTH-type transcriptional regulator BetI	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	group_11554	Ferric aerobactin receptor	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	proU_opu	group_11564	Osmoregulated proline transporter OpuE	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_antiport	nhaAB	nhaA	Na(+)/H(+) antiporter NhaA	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	epmA_1	Elongation factor P--(R)-beta-lysine ligase	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_11763	Beta-barrel assembly-enhancing protease	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	translesion	lexA	lexA_2	LexA repressor	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_11949	Glycine betaine transporter 1	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	proU_opu	group_11949	Glycine betaine transporter 1	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_11997	Elongation factor P--(R)-beta-lysine ligase	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_12019	Propionyl-CoA carboxylase beta chain	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	trpB_2	Tryptophan synthase beta chain	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_12256	Glycine betaine transporter 2	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	proU_opu	group_12256	Glycine betaine transporter 2	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	fpvA_2	Ferripyoverdine receptor	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_antiport	nhaAB	nhaC	Na(+)/H(+) antiporter NhaC	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_12508	Glycine betaine uptake system permease protein YehW	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_12509	Glycine betaine uptake system ATP-binding protein YehX	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_12511	Glycine betaine-binding protein YehZ	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_12586	Respiratory nitrate reductase 1 beta chain	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_12612	HTH-type transcriptional regulator BetI	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_12776	Arginine N-succinyltransferase subunit beta	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	fepC_2	Ferric enterobactin transport ATP-binding protein FepC	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	group_12962	putative siderophore transport system permease protein YfiZ	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	group_12963	putative siderophore transport system permease protein YfhA	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	group_12964	putative siderophore transport system ATP-binding protein YusV	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	yfiY	putative siderophore-binding lipoprotein YfiY	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	fpvA_3	Ferripyoverdine receptor	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_13317	Glycine betaine/choline transport system ATP-binding protein OusV	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	proU_opu	group_13317	Glycine betaine/choline transport system ATP-binding protein OusV	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_13318	Glycine betaine/choline transport system permease protein OusW	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	proU_opu	group_13318	Glycine betaine/choline transport system permease protein OusW	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_13319	Glycine betaine-binding periplasmic protein OusX	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	group_13347	putative siderophore transport system permease protein YfhA	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_13416	Cystathionine beta-lyase PatB	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_13486	Oxygen-dependent choline dehydrogenase	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	betB	NAD/NADP-dependent betaine aldehyde dehydrogenase	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_13547	Ribonucleoside-diphosphate reductase subunit beta	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_antiport	nhaAB	group_13553	Na(+)/H(+) antiporter NhaB	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_ectoine	ectD	group_13578	Ectoine dioxygenase	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_13589	Beta sliding clamp	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_13596	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	glyS	Glycine--tRNA ligase beta subunit	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_ectoine	ectC	group_13648	L-ectoine synthase	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_13664	D-beta-hydroxybutyrate dehydrogenase	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_ectoine	ectA	group_13777	L-2,4-diaminobutyric acid acetyltransferase	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_ectoine	ectB	group_13778	Diaminobutyrate--2-oxoglutarate transaminase	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_14107	DNA-directed RNA polymerase subunit beta	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	group_14108	DNA-directed RNA polymerase subunit beta'	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	bgc_sidero	siderophore	group_14142	Ferric aerobactin receptor	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_antiport	nhaAB	group_14184	Na(+)/H(+) antiporter NhaD	1	5	0.200	accessory	1	0	MR59-63
+Marinobacter	osmo_betaine	betABIT	betB_3	NAD/NADP-dependent betaine aldehyde dehydrogenase	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	osmo_betaine	betABIT	group_1437	Sarcosine oxidase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_164	Isoquinoline 1-oxidoreductase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	pheT_2	Phenylalanine--tRNA ligase beta subunit	1	5	0.200	accessory	1	0	EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	group_2642	DNA-directed RNA polymerase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	group_2643	DNA-directed RNA polymerase subunit beta'	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	group_277	NAD/NADP-dependent betaine aldehyde dehydrogenase	1	5	0.200	accessory	1	0	EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	group_3040	Pyruvate dehydrogenase E1 component subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	group_3157	Glycine betaine transporter 1	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	proU_opu	group_3157	Glycine betaine transporter 1	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	group_3431	Beta-ketodecanoyl-[acyl-carrier-protein] synthase	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	group_3452	Tryptophan synthase beta chain	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	group_3454	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	bgc_sidero	siderophore	group_3549	putative siderophore transport system permease protein YfhA	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	group_3640	Succinate--CoA ligase [ADP-forming] subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	group_3757	Beta-barrel assembly-enhancing protease	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	rpoB_4	DNA-directed RNA polymerase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	rpoB_3	DNA-directed RNA polymerase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	ectP_2	Ectoine/glycine betaine/proline transporter EctP	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	proU_opu	ectP_2	Ectoine/glycine betaine/proline transporter EctP	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	ptlF	1-deoxy-11-beta-hydroxypentalenate dehydrogenase	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	group_5111	Beta sliding clamp	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	group_5222	D-beta-hydroxybutyrate dehydrogenase	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	bgc_nrps_pks	nrps_pks	ppsC	Phthiocerol synthesis polyketide synthase type I PpsC	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	osmo_betaine	betABIT	group_5363	Beta-ketoadipyl-CoA thiolase	1	5	0.200	accessory	1	0	EQ59_MAG12
+Marinobacter	bgc_sidero	siderophore	group_5781	putative siderophore transport system ATP-binding protein YusV	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	bgc_sidero	siderophore	group_5783	putative siderophore-binding lipoprotein YfiY	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	bgc_nrps_pks	nrps_pks	dhbF	Dimodular nonribosomal peptide synthase	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	osmo_betaine	betABIT	group_6223	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	bgc_sidero	siderophore	group_6299	putative siderophore transport system permease protein YfhA	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	bgc_sidero	siderophore	group_6300	putative siderophore transport system permease protein YfiZ	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	bgc_sidero	siderophore	group_6301	putative siderophore-binding lipoprotein YfiY	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	bgc_sidero	siderophore	group_6302	putative siderophore transport system ATP-binding protein YusV	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	bgc_sidero	siderophore	group_6304	Ferric aerobactin receptor	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	osmo_betaine	betABIT	hoxH	NAD-reducing hydrogenase HoxS subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	osmo_betaine	betABIT	group_720	Elongation factor P--(R)-beta-lysine ligase	1	5	0.200	accessory	1	0	EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	group_7993	Phenylalanine--tRNA ligase beta subunit	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	osmo_betaine	betABIT	group_818	Cystathionine beta-lyase PatB	1	5	0.200	accessory	1	0	EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	group_8405	Glycine betaine/proline/choline/ectoine transporter	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	osmo_betaine	proU_opu	group_8405	Glycine betaine/proline/choline/ectoine transporter	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	bgc_nrps_pks	nrps_pks	ppsC_2	Phthiocerol synthesis polyketide synthase type I PpsC	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	osmo_betaine	betABIT	group_8579	Beta-ketodecanoyl-[acyl-carrier-protein] synthase	1	5	0.200	accessory	1	0	EQ59_MAG15
+Marinobacter	osmo_betaine	betABIT	group_8607	Beta-barrel assembly-enhancing protease	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_8748	Beta-barrel assembly-enhancing protease	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	bgc_nrps_pks	nrps_pks	pksN	Polyketide synthase PksN	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	bgc_nrps_pks	nrps_pks	ppsE	Phthiocerol/phenolphthiocerol synthesis polyketide synthase type I PpsE	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	bfmBAB	2-oxoisovalerate dehydrogenase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	pseG	UDP-2,4-diacetamido-2,4,6-trideoxy-beta-L-altropyranose hydrolase	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_9117	putative glycine betaine transporter	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	proU_opu	group_9117	putative glycine betaine transporter	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	citE	Citrate lyase subunit beta-like protein	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_9382	Glycine betaine transporter 1	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	proU_opu	group_9382	Glycine betaine transporter 1	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_9495	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	rpoB_1	DNA-directed RNA polymerase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	rpoB_2	DNA-directed RNA polymerase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	betI_4	HTH-type transcriptional regulator BetI	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_9573	Ribonucleoside-diphosphate reductase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_antiport	nhaAB	nhaB_1	Na(+)/H(+) antiporter NhaB	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	group_9588	ATP synthase subunit beta	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_antiport	mnh_mrp_sha	mnhE1	Na(+)/H(+) antiporter subunit E1	1	5	0.200	accessory	1	0	EQ59_MAG24
+Marinobacter	osmo_betaine	betABIT	gmhB	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase	1	5	0.200	accessory	1	0	EQ59_MAG25
+Marinobacter	bgc_sidero	siderophore	yfhA_2	putative siderophore transport system permease protein YfhA	1	5	0.200	accessory	1	0	EQ59_MAG25
+Marinobacter	osmo_betaine	betABIT	group_9932	Beta-ketodecanoyl-[acyl-carrier-protein] synthase	1	5	0.200	accessory	1	0	EQ59_MAG25

@@ -1,0 +1,130 @@
+genome	key	source	site	target_gene	gene_id	contig_id	contig_class	contig_len	circular	topology	annotation_accessions	annotation_description	match_evidence
+MR59-9	20_MR59-9	WGS	S59	soxA	contig_1_2784	contig_1	chromosome	4409109	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR59-9	20_MR59-9	WGS	S59	rbcS	contig_1_4212	contig_1	chromosome	4409109	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-13	30_MR59-13	WGS	S59	rbcS	contig_5_883	contig_5	chromosome	1051050	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-13	30_MR59-13	WGS	S59	rbcS	contig_7_2397	contig_7	chromosome	3355391	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-14	05_MR59-14	WGS	S59	soxA	contig_1_2822	contig_1	chromosome	5223792	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR59-16	07_MR59-16	WGS	S59	soxA	contig_3_3820	contig_3	chromosome	5324020	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR59-24	12_MR59-24	WGS	S59	soxA	contig_1_1797	contig_1	chromosome	4718053	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR59-45	26_MR59-45	WGS	S59	rbcS	contig_2_203	contig_2	chromosome	5140128	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-45	26_MR59-45	WGS	S59	soxA	contig_2_2068	contig_2	chromosome	5140128	NA	NA	PF09098;TIGR04484;K03889;COG2857	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR59-45	26_MR59-45	WGS	S59	soxA	contig_2_3349	contig_2	chromosome	5140128	NA	NA	PF09098;TIGR04484;K03889;COG2857	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR59-62	23_MR59-62	WGS	S59	rbcS	contig_1_3205	contig_1	chromosome	4701863	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-62	23_MR59-62	WGS	S59	soxY	contig_1_3741	contig_1	chromosome	4701863	NA	NA	PF13501;PF08770;K17226;TIGR04557;COG5501	quinoprotein dehydrogenase-associated SoxYZ-like carrier	KO
+MR59-63	33_MR59-63-1	WGS	S59	soxA	contig_1_4026	contig_1	chromosome	5023914	NA	NA	PF09086;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR59-63	33_MR59-63-1	WGS	S59	soxY	contig_1_4471	contig_1	chromosome	5023914	NA	NA	PF13501;PF08770;K17226;TIGR04557;COG5501	quinoprotein dehydrogenase-associated SoxYZ-like carrier	KO
+MR59-64	43_MR59-64	WGS	S59	soxA	contig_1_155	contig_1	chromosome	4360661	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR59-64	43_MR59-64	WGS	S59	rbcS	contig_1_1494	contig_1	chromosome	4360661	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-72	06_MR59-72	WGS	S59	soxA	contig_1_2544	contig_1	chromosome	4698191	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR59-84	17_MR59-84	WGS	S59	rbcL	contig_1_1144	contig_1	chromosome	4071855	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+MR59-84	17_MR59-84	WGS	S59	rbcS	contig_1_1805	contig_1	chromosome	4071855	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-85	18_MR59-85	WGS	S59	rbcL	contig_1_1985	contig_1	chromosome	3894159	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+MR59-111	69_rh10	WGS	S59	rbcS	contig_3_232	contig_3	chromosome	4334947	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-111	69_rh10	WGS	S59	soxA	contig_3_1575	contig_3	chromosome	4334947	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR59-116	75_rh16	WGS	S59	soxA	contig_1_1801	contig_1	chromosome	4718047	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR60-1	40_MR60-1	WGS	S60	rbcS	contig_1_2019	contig_1	chromosome	5978360	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR60-1	40_MR60-1	WGS	S60	soxY	contig_1_3959	contig_1	chromosome	5978360	NA	NA	PF13501;PF08770;K17226;TIGR04557;COG5501	quinoprotein dehydrogenase-associated SoxYZ-like carrier	KO
+MR60-2	41_MR60-2	WGS	S60	rbcL	contig_3_86	contig_3	plasmid	233985	no	No terminal repeats	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+MR60-8	46_MR60-8	WGS	S60	rbcS	contig_3_349	contig_3	chromosome	4397041	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR60-8	46_MR60-8	WGS	S60	soxA	contig_3_3279	contig_3	chromosome	4397041	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR60-13	02_MR60-13	WGS	S60	rbcS	contig_1_417	contig_1	chromosome	4390695	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR60-13	02_MR60-13	WGS	S60	soxA	contig_1_1812	contig_1	chromosome	4390695	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR60-22	09_MR60-22	WGS	S60	soxA	contig_1_1656	contig_1	chromosome	4508959	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR60-25	11_MR60-25	WGS	S60	soxA	contig_1_2621	contig_1	chromosome	5357018	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+MR60-28	14_MR60-28	WGS	S60	rbcL	contig_1_89	contig_1	plasmid	233987	no	No terminal repeats	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+MR60-30	16_MR60-30	WGS	S60	soxY	contig_1_1092	contig_1	chromosome	4956436	NA	NA	PF13501;PF08770;K17226;TIGR04557;COG5501	quinoprotein dehydrogenase-associated SoxYZ-like carrier	KO
+EQ59_MAG15	FLYE-MetaBAT2-59-MD1.2	MAG	S59	soxA	contig_215_891	contig_215	chromosome	1161718	NA	NA	PF09086;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+EQ59_MAG17	METAMDBG-MaxBin2-59-MD1.003	MAG	S59	soxA	ctg11979_3172	ctg11979	chromosome	4480584	NA	NA	PF09086;TIGR04484;COG2993;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+EQ59_MAG21	METAMDBG-MaxBin2-59-MD1.019_sub	MAG	S59	rbcS	ctg9476_2	ctg9476	chromosome	8711	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ59_MAG23	METAMDBG-MetaBAT2-59-MD1.22	MAG	S59	soxY	ctg10871_1	ctg10871	chromosome	20859	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ59_MAG23	METAMDBG-MetaBAT2-59-MD1.22	MAG	S59	soxA	ctg10871_3	ctg10871	chromosome	20859	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ59_MAG29	FLYE-CONCOCT-59-SR1-70_33	MAG	S59	rbcL	contig_214_1040	contig_214	chromosome	2077189	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ59_MAG32	FLYE-MaxBin2-59-SR1-70.006_sub	MAG	S59	rbcL	contig_111_210	contig_111	chromosome	277741	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ59_MAG34	METAMDBG-MaxBin2-59-SR1-70.006	MAG	S59	soxA	ctg5975_2208	ctg5975	chromosome	3886991	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+EQ59_MAG34	METAMDBG-MaxBin2-59-SR1-70.006	MAG	S59	soxA	ctg5975_3061	ctg5975	chromosome	3886991	NA	NA	PF09098;TIGR04484;K03889;COG2857	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+EQ59_MAG38	METAMDBG-MaxBin2-59-SR1-150.004	MAG	S59	soxA	ctg2041_9	ctg2041	chromosome	302894	NA	NA	PF09098;TIGR04484;K03889;COG2857	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description
+EQ59_MAG38	METAMDBG-MaxBin2-59-SR1-150.004	MAG	S59	rbcS	ctg2032_30	ctg2032	chromosome	90395	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ59_MAG40	METAMDBG-MetaBAT2-59-SR1-150.1	MAG	S59	rbcL	ctg2047_191	ctg2047	chromosome	3882157	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG01	FLYE-CONCOCT-60-WR1_0_sub	MAG	S60	soxY	contig_32_29	contig_32	chromosome	35855	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG01	FLYE-CONCOCT-60-WR1_0_sub	MAG	S60	soxZ	contig_32_30	contig_32	chromosome	35855	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG01	FLYE-CONCOCT-60-WR1_0_sub	MAG	S60	soxA	contig_32_31	contig_32	chromosome	35855	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG03	METAMDBG-CONCOCT-60-WR1_4	MAG	S60	rbcL	ctg1401_137	ctg1401	plasmid	233984	no	No terminal repeats	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG04	METAMDBG-MaxBin2-60-WR1.003	MAG	S60	soxY	ctg1410_864	ctg1410	chromosome	4474270	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG04	METAMDBG-MaxBin2-60-WR1.003	MAG	S60	soxZ	ctg1410_865	ctg1410	chromosome	4474270	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG04	METAMDBG-MaxBin2-60-WR1.003	MAG	S60	soxA	ctg1410_866	ctg1410	chromosome	4474270	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG05	FLYE-CONCOCT-60-MD1_26	MAG	S60	soxY	contig_54_533	contig_54	chromosome	4528125	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG05	FLYE-CONCOCT-60-MD1_26	MAG	S60	soxZ	contig_54_534	contig_54	chromosome	4528125	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG05	FLYE-CONCOCT-60-MD1_26	MAG	S60	soxA	contig_54_535	contig_54	chromosome	4528125	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG11	METAMDBG-CONCOCT-60-MD1_30	MAG	S60	soxA	ctg4291_1315	ctg4291	chromosome	2275910	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG11	METAMDBG-CONCOCT-60-MD1_30	MAG	S60	soxZ	ctg4291_1316	ctg4291	chromosome	2275910	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG11	METAMDBG-CONCOCT-60-MD1_30	MAG	S60	soxY	ctg4291_1317	ctg4291	chromosome	2275910	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG14	METAMDBG-MaxBin2-60-MD1.012	MAG	S60	soxY	ctg4121_53	ctg4121	chromosome	69935	NA	NA	PF13501;PF08770;K17226;TIGR04557;COG5501	quinoprotein dehydrogenase-associated SoxYZ-like carrier	KO
+EQ60_MAG17	METAMDBG-MetaBAT2-60-MD1.17	MAG	S60	soxY	ctg4247_103	ctg4247	chromosome	190730	NA	NA	PF13501;PF08770;K17226;TIGR04557;COG5501	quinoprotein dehydrogenase-associated SoxYZ-like carrier	KO
+EQ60_MAG18	METAMDBG-MetaBAT2-60-MD1.18	MAG	S60	soxY	ctg4032_7	ctg4032	chromosome	52756	NA	NA	PF13501;PF08770;K17226;TIGR04557;COG5501	quinoprotein dehydrogenase-associated SoxYZ-like carrier	KO
+EQ60_MAG18	METAMDBG-MetaBAT2-60-MD1.18	MAG	S60	nifK	ctg3480_21	ctg3480	chromosome	20316	NA	NA	PF00148;K02592;TIGR01286;COG2710	nitrogenase molybdenum-iron protein beta chain	TIGRFAM+description
+EQ60_MAG18	METAMDBG-MetaBAT2-60-MD1.18	MAG	S60	nifD	ctg3480_22	ctg3480	chromosome	20316	NA	NA	PF00148;K02586;TIGR01861;COG2710	nitrogenase iron-iron protein, alpha chain	KO
+EQ60_MAG18	METAMDBG-MetaBAT2-60-MD1.18	MAG	S60	soxA	ctg4252_190	ctg4252	chromosome	201699	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG18	METAMDBG-MetaBAT2-60-MD1.18	MAG	S60	soxZ	ctg4252_191	ctg4252	chromosome	201699	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG18	METAMDBG-MetaBAT2-60-MD1.18	MAG	S60	soxY	ctg4252_192	ctg4252	chromosome	201699	NA	NA	PF13501;TIGR04488;COG5501;K17226	thiosulfate oxidation carrier protein SoxY	KO
+EQ60_MAG18	METAMDBG-MetaBAT2-60-MD1.18	MAG	S60	rbcL	ctg4195_66	ctg4195	chromosome	124530	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG18	METAMDBG-MetaBAT2-60-MD1.18	MAG	S60	rbcS	ctg4195_68	ctg4195	chromosome	124530	NA	NA	PF00101;COG4451	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ60_MAG18	METAMDBG-MetaBAT2-60-MD1.18	MAG	S60	nifK	ctg3904_40	ctg3904	chromosome	41621	NA	NA	PF00148;K02592;TIGR01286;COG2710	nitrogenase molybdenum-iron protein beta chain	TIGRFAM+description
+EQ60_MAG18	METAMDBG-MetaBAT2-60-MD1.18	MAG	S60	nifD	ctg3904_41	ctg3904	chromosome	41621	NA	NA	PF00148;K02586;TIGR01861;COG2710	nitrogenase iron-iron protein, alpha chain	KO
+EQ60_MAG22	METAMDBG-MetaBAT2-60-MD1.41	MAG	S60	soxA	ctg3941_13	ctg3941	chromosome	40503	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG22	METAMDBG-MetaBAT2-60-MD1.41	MAG	S60	soxZ	ctg3941_14	ctg3941	chromosome	40503	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG22	METAMDBG-MetaBAT2-60-MD1.41	MAG	S60	soxY	ctg3941_15	ctg3941	chromosome	40503	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG23	METAMDBG-MetaBAT2-60-MD1.5	MAG	S60	soxY	ctg4294_3531	ctg4294	chromosome	3699097	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG23	METAMDBG-MetaBAT2-60-MD1.5	MAG	S60	soxZ	ctg4294_3532	ctg4294	chromosome	3699097	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG23	METAMDBG-MetaBAT2-60-MD1.5	MAG	S60	soxA	ctg4294_3533	ctg4294	chromosome	3699097	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG24	METAMDBG-MetaBAT2-60-MD1.9	MAG	S60	rbcS	ctg4293_1485	ctg4293	chromosome	3673968	NA	NA	PF00101;COG4451	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ60_MAG24	METAMDBG-MetaBAT2-60-MD1.9	MAG	S60	rbcL	ctg4293_1486	ctg4293	chromosome	3673968	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG24	METAMDBG-MetaBAT2-60-MD1.9	MAG	S60	soxA	ctg4293_1901	ctg4293	chromosome	3673968	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG24	METAMDBG-MetaBAT2-60-MD1.9	MAG	S60	soxZ	ctg4293_1902	ctg4293	chromosome	3673968	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG24	METAMDBG-MetaBAT2-60-MD1.9	MAG	S60	soxY	ctg4293_1903	ctg4293	chromosome	3673968	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG26	FLYE-CONCOCT-60-BF1_28	MAG	S60	rbcL	contig_1254_90	contig_1254	chromosome	148855	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG26	FLYE-CONCOCT-60-BF1_28	MAG	S60	soxA	contig_1500_122	contig_1500	chromosome	164515	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG26	FLYE-CONCOCT-60-BF1_28	MAG	S60	soxZ	contig_1500_123	contig_1500	chromosome	164515	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG26	FLYE-CONCOCT-60-BF1_28	MAG	S60	soxY	contig_1500_124	contig_1500	chromosome	164515	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG26	FLYE-CONCOCT-60-BF1_28	MAG	S60	rbcL	contig_1686_86	contig_1686	chromosome	241468	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG26	FLYE-CONCOCT-60-BF1_28	MAG	S60	rbcS	contig_1686_87	contig_1686	chromosome	241468	NA	NA	PF00101;COG4451	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	nifD	contig_573_257	contig_573	chromosome	4095730	NA	NA	PF00148;K02586;TIGR01861;COG2710	nitrogenase iron-iron protein, alpha chain	KO
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	nifK	contig_573_258	contig_573	chromosome	4095730	NA	NA	PF00148;K02592;TIGR01286;COG2710	nitrogenase molybdenum-iron protein beta chain	TIGRFAM+description
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	nifD	contig_573_264	contig_573	chromosome	4095730	NA	NA	PF00148;K02586;TIGR01861;COG2710	nitrogenase iron-iron protein, alpha chain	KO
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	nifK	contig_573_265	contig_573	chromosome	4095730	NA	NA	PF00148;K02592;TIGR01286;COG2710	nitrogenase molybdenum-iron protein beta chain	TIGRFAM+description
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	rbcL	contig_573_502	contig_573	chromosome	4095730	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	soxY	contig_573_522	contig_573	chromosome	4095730	NA	NA	PF13501;TIGR04488;COG5501;K17226	thiosulfate oxidation carrier protein SoxY	KO
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	soxZ	contig_573_523	contig_573	chromosome	4095730	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	soxA	contig_573_524	contig_573	chromosome	4095730	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	rbcS	contig_573_2364	contig_573	chromosome	4095730	NA	NA	PF00101;COG4451	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	rbcL	contig_573_2365	contig_573	chromosome	4095730	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG28	FLYE-MaxBin2-60-BF1.002	MAG	S60	rbcL	contig_574_517	contig_574	chromosome	3885110	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG28	FLYE-MaxBin2-60-BF1.002	MAG	S60	rbcS	contig_574_518	contig_574	chromosome	3885110	NA	NA	PF00101;COG4451	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ60_MAG28	FLYE-MaxBin2-60-BF1.002	MAG	S60	soxY	contig_574_559	contig_574	chromosome	3885110	NA	NA	PF13501;TIGR04488;COG5501;K17226	thiosulfate oxidation carrier protein SoxY	KO
+EQ60_MAG28	FLYE-MaxBin2-60-BF1.002	MAG	S60	soxZ	contig_574_560	contig_574	chromosome	3885110	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG28	FLYE-MaxBin2-60-BF1.002	MAG	S60	soxA	contig_574_561	contig_574	chromosome	3885110	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG28	FLYE-MaxBin2-60-BF1.002	MAG	S60	soxY	contig_574_1734	contig_574	chromosome	3885110	NA	NA	PF13501;PF08770;K17226;TIGR04557;COG5501	quinoprotein dehydrogenase-associated SoxYZ-like carrier	KO
+EQ60_MAG28	FLYE-MaxBin2-60-BF1.002	MAG	S60	nifK	contig_574_2691	contig_574	chromosome	3885110	NA	NA	PF00148;K02592;TIGR01286;COG2710	nitrogenase molybdenum-iron protein beta chain	TIGRFAM+description
+EQ60_MAG28	FLYE-MaxBin2-60-BF1.002	MAG	S60	nifD	contig_574_2692	contig_574	chromosome	3885110	NA	NA	PF00148;K02586;TIGR01861;COG2710	nitrogenase iron-iron protein, alpha chain	KO
+EQ60_MAG28	FLYE-MaxBin2-60-BF1.002	MAG	S60	nifK	contig_574_2698	contig_574	chromosome	3885110	NA	NA	PF00148;K02592;TIGR01286;COG2710	nitrogenase molybdenum-iron protein beta chain	TIGRFAM+description
+EQ60_MAG28	FLYE-MaxBin2-60-BF1.002	MAG	S60	nifD	contig_574_2699	contig_574	chromosome	3885110	NA	NA	PF00148;K02586;TIGR01861;COG2710	nitrogenase iron-iron protein, alpha chain	KO
+EQ60_MAG30	FLYE-MaxBin2-60-BF1.010	MAG	S60	soxY	contig_545_2835	contig_545	chromosome	3473788	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG30	FLYE-MaxBin2-60-BF1.010	MAG	S60	soxZ	contig_545_2836	contig_545	chromosome	3473788	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG30	FLYE-MaxBin2-60-BF1.010	MAG	S60	soxA	contig_545_2837	contig_545	chromosome	3473788	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG35	METAMDBG-CONCOCT-60-BF1_22_sub	MAG	S60	soxY	ctg7767_9	ctg7767	plasmid	14612	no	No terminal repeats	PF13501;PF08770;K17226;TIGR04557;COG5501	quinoprotein dehydrogenase-associated SoxYZ-like carrier	KO
+EQ60_MAG36	METAMDBG-CONCOCT-60-BF1_43	MAG	S60	soxB	ctg9553_1301	ctg9553	chromosome	1695874	NA	NA	PF13435;PF13277;PF09699;PF20402;TIGR04486;COG0737;K11751	thiosulfohydrolase SoxB	TIGRFAM+description
+EQ60_MAG39	METAMDBG-MaxBin2-60-BF1.004	MAG	S60	soxY	ctg9552_1106	ctg9552	chromosome	1521673	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG39	METAMDBG-MaxBin2-60-BF1.004	MAG	S60	soxZ	ctg9552_1107	ctg9552	chromosome	1521673	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG39	METAMDBG-MaxBin2-60-BF1.004	MAG	S60	soxA	ctg9552_1108	ctg9552	chromosome	1521673	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG40	METAMDBG-MaxBin2-60-BF1.006	MAG	S60	rbcL	ctg8311_15	ctg8311	plasmid	20720	no	No terminal repeats	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG42	METAMDBG-MaxBin2-60-BF1.017	MAG	S60	soxY	ctg9110_38	ctg9110	chromosome	45679	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG42	METAMDBG-MaxBin2-60-BF1.017	MAG	S60	soxZ	ctg9110_39	ctg9110	chromosome	45679	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG42	METAMDBG-MaxBin2-60-BF1.017	MAG	S60	soxA	ctg9110_40	ctg9110	chromosome	45679	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG44	METAMDBG-MetaBAT2-60-BF1.13	MAG	S60	rbcL	ctg8958_18	ctg8958	chromosome	32512	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG44	METAMDBG-MetaBAT2-60-BF1.13	MAG	S60	soxA	ctg8877_34	ctg8877	chromosome	35296	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+EQ60_MAG44	METAMDBG-MetaBAT2-60-BF1.13	MAG	S60	soxZ	ctg8877_35	ctg8877	chromosome	35296	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG44	METAMDBG-MetaBAT2-60-BF1.13	MAG	S60	soxY	ctg8877_36	ctg8877	chromosome	35296	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG45	METAMDBG-MetaBAT2-60-BF1.14	MAG	S60	rbcL	ctg7077_9	ctg7077	chromosome	10030	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG45	METAMDBG-MetaBAT2-60-BF1.14	MAG	S60	soxY	ctg9431_45	ctg9431	chromosome	88134	NA	NA	PF13501;TIGR04487;COG5501;K17226	SoxY-related AACIE arm protein	KO
+EQ60_MAG45	METAMDBG-MetaBAT2-60-BF1.14	MAG	S60	soxZ	ctg9431_46	ctg9431	chromosome	88134	NA	NA	PF08770;K17227;TIGR04490	thiosulfate oxidation carrier complex protein SoxZ	KO
+EQ60_MAG45	METAMDBG-MetaBAT2-60-BF1.14	MAG	S60	soxA	ctg9431_47	ctg9431	chromosome	88134	NA	NA	PF03150;K17222;TIGR04484;COG3258	sulfur oxidation c-type cytochrome SoxA	KO
+MR59-67	01_MR59-67_bin2_metaflye	WGS	S59	soxA	contig_3_1853	contig_3	chromosome	5489829	NA	NA	PF09098;PF09086;TIGR04484;COG2857;K03889	sulfur oxidation c-type cytochrome SoxA	TIGRFAM+description

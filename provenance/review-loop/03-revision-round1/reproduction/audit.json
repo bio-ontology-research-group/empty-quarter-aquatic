@@ -1,0 +1,80 @@
+{
+  "catalogue_genomes": 211,
+  "model_coverage": {
+    "S59": {
+      "catalogue": 131,
+      "with_model": 130
+    },
+    "S60": {
+      "catalogue": 80,
+      "with_model": 80
+    }
+  },
+  "model_missing_but_binary_traits_encoded": [
+    {
+      "catalog_key": "37_MR59-10_bin1",
+      "genome": "MR59-10",
+      "encoded_traits": {
+        "cysteate": "0",
+        "sox_thiosulf": "1",
+        "nif_nitrogenase": "0",
+        "rubisco_cbb": "0",
+        "hyd_nife": "0"
+      }
+    }
+  ],
+  "class_mismatches": [
+    {
+      "catalog_key": "37_MR59-10_bin1",
+      "crosswalk_class": "Bacilli",
+      "metadata_class": "Actinomycetes"
+    }
+  ],
+  "multiplicity": {
+    "planned": 12,
+    "finite": 10,
+    "BH_finite": {
+      "taurine_dox": 1.0,
+      "cysteate": 1.0,
+      "nif_nitrogenase": 1.0,
+      "ectoine": 1.0,
+      "sox_thiosulf": 1.0,
+      "nir_denit": 1.0,
+      "kdp_potassium": 1.0,
+      "hyd_nife": 1.0,
+      "umuC_tls": 0.9199999999999999,
+      "t4ss_conj": 0.131
+    },
+    "BH_planned_sensitivity": {
+      "taurine_dox": 1.0,
+      "cysteate": 1.0,
+      "nif_nitrogenase": 1.0,
+      "ectoine": 1.0,
+      "sox_thiosulf": 1.0,
+      "nir_denit": 1.0,
+      "kdp_potassium": 1.0,
+      "hyd_nife": 1.0,
+      "umuC_tls": 1.0,
+      "t4ss_conj": 0.1572
+    }
+  },
+  "inputs": {
+    "crosswalk": {
+      "path": "analyses-ibex/crosswalk.tsv",
+      "sha256": "a559d8c7205b2ab85d4592256fac50185568b4d84d4a63314a52ed4bc48ecdd8"
+    },
+    "traits": {
+      "path": "analyses-ibex/12_phylo_trait/trait_table.tsv",
+      "sha256": "89dac42ae009ae49c7a54cf415a9d3ea4ca48ac7d491f1a56648229f0be48f9d"
+    },
+    "statistics": {
+      "path": "analyses-ibex/12_phylo_trait/stats_results.tsv",
+      "sha256": "518c9d94afdd372a4abe81c6cf3ede7da8b8b6350f8a7a84cbbe99bdb6d46a01"
+    },
+    "metadata": {
+      "path": "provenance/evidence/genome-metadata.tsv",
+      "sha256": "3eee2fdebb6a128024ea4e3d51195cfd72761ebda49262961ee1f7ffa1f986b5"
+    }
+  },
+  "limitations": "Checks archived snapshots and rounded p-values only. Missing model-derived measurements require upstream reconciliation; no biological absence is inferred from a missing model. No model fitting or upstream processing is reproduced."
+}

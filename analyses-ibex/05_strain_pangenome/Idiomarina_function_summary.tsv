@@ -1,0 +1,88 @@
+genus	category	query	gene	annotation	n_present	n_total	pct	core_or_accessory	n_S59	n_S60	genomes
+Idiomarina	osmo_betaine	proU_opu	opuE_2	Osmoregulated proline transporter OpuE	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	group_298	2-oxoisovalerate dehydrogenase subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	sucC	Succinate--CoA ligase [ADP-forming] subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	nrdB	Ribonucleoside-diphosphate reductase 1 subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	ihfB	Integration host factor subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_antiport	nhaAB	nhaP2	K(+)/H(+) antiporter NhaP2	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	rpoC	DNA-directed RNA polymerase subunit beta'	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	rpoB	DNA-directed RNA polymerase subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	atpD	ATP synthase subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	trpB	Tryptophan synthase beta chain	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	metC	Cystathionine beta-lyase	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	etfB	Electron transfer flavoprotein subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	hupB	DNA-binding protein HU-beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	gcdB	Glutaconyl-CoA decarboxylase subunit beta	10	10	1.000	core	10	0	EQ59_MAG02;EQ59_MAG04;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-76;MR59-77;MR59-93
+Idiomarina	osmo_betaine	betABIT	bepA_1	Beta-barrel assembly-enhancing protease	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	proU_opu	opuE_1	Osmoregulated proline transporter OpuE	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	bepA_2	Beta-barrel assembly-enhancing protease	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	group_1247	Glycine betaine/proline/choline transporter	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	proU_opu	group_1247	Glycine betaine/proline/choline transporter	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	pheT	Phenylalanine--tRNA ligase beta subunit	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	bgc_nrps_pks	nrps_pks	ppsC	Phthiocerol synthesis polyketide synthase type I PpsC	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	nagZ	Beta-hexosaminidase	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	group_1703	Beta-barrel assembly-enhancing protease	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	accD	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	nhaAB	nhaR	Transcriptional activator protein NhaR	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	translesion	lexA	lexA	LexA repressor	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	translesion	dinB_polIV	dinB	DNA polymerase IV	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	nhaAB	nhaD	Na(+)/H(+) antiporter NhaD	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	glyS	Glycine--tRNA ligase beta subunit	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	dnaN	Beta sliding clamp	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	group_2622	Glycine betaine transporter	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	proU_opu	group_2622	Glycine betaine transporter	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	group_2725	Glycine betaine transporter 2	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	proU_opu	group_2725	Glycine betaine transporter 2	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	epmA	Elongation factor P--(R)-beta-lysine ligase	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	blh	Beta-lactamase hydrolase-like protein	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	nhaAB	nhaP	K(+)/H(+) antiporter NhaP	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	mnh_mrp_sha	mrpG	Na(+)/H(+) antiporter subunit G	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	mnh_mrp_sha	mrpF	Na(+)/H(+) antiporter subunit F	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	mnh_mrp_sha	mnhE1	Na(+)/H(+) antiporter subunit E1	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	mnh_mrp_sha	mrpD	Na(+)/H(+) antiporter subunit D	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	mnh_mrp_sha	mnhC1	Na(+)/H(+) antiporter subunit C1	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	mnh_mrp_sha	mrpA	Na(+)/H(+) antiporter subunit A	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	betI	HTH-type transcriptional regulator BetI	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	betB	NAD/NADP-dependent betaine aldehyde dehydrogenase	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	betA	Oxygen-dependent choline dehydrogenase	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	translesion	recA	recA	Protein RecA	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_betaine	betABIT	mccA	O-acetylserine dependent cystathionine beta-synthase	7	10	0.700	accessory	7	0	EQ59_MAG02;EQ59_MAG05;MR59-4;MR59-53;MR59-74;MR59-75;MR59-93
+Idiomarina	osmo_antiport	nhaAB	group_3447	Na(+)/H(+) antiporter NhaD	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	narY	Respiratory nitrate reductase 2 beta chain	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	translesion	dinB_polIV	group_3820	DNA polymerase IV	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	translesion	lexA	group_3854	LexA repressor	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_4222	O-acetylserine dependent cystathionine beta-synthase	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	translesion	recA	group_43	Protein RecA	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_4389	Beta-barrel assembly-enhancing protease	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	proU_opu	group_4432	Osmoregulated proline transporter OpuE	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_4769	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_4794	Beta-barrel assembly-enhancing protease	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_4850	Beta-hexosaminidase	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	bgc_nrps_pks	nrps_pks	group_4899	Phthiocerol synthesis polyketide synthase type I PpsC	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_5028	Beta sliding clamp	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_5121	Glycine betaine transporter	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	proU_opu	group_5121	Glycine betaine transporter	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_591	Phenylalanine--tRNA ligase beta subunit	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_767	Glycine betaine/proline/choline transporter	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	proU_opu	group_767	Glycine betaine/proline/choline transporter	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_919	Glycine--tRNA ligase beta subunit	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	group_927	Elongation factor P--(R)-beta-lysine ligase	3	10	0.300	accessory	3	0	EQ59_MAG04;MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	pseG	UDP-2,4-diacetamido-2,4,6-trideoxy-beta-L-altropyranose hydrolase	2	10	0.200	accessory	2	0	MR59-76;MR59-77
+Idiomarina	osmo_betaine	betABIT	pseH	UDP-4-amino-4,6-dideoxy-N-acetyl-beta-L-altrosamine N-acetyltransferase	2	10	0.200	accessory	2	0	MR59-76;MR59-77
+Idiomarina	translesion	imuAB	imuB	Protein ImuB	2	10	0.200	accessory	2	0	MR59-76;MR59-77
+Idiomarina	translesion	lexA	lexA_2	LexA repressor	1	10	0.100	accessory	1	0	MR59-77
+Idiomarina	translesion	lexA	lexA_3	LexA repressor	1	10	0.100	accessory	1	0	MR59-77
+Idiomarina	bgc_sidero	siderophore	group_282	Ferric aerobactin receptor	1	10	0.100	accessory	1	0	MR59-76
+Idiomarina	translesion	recA	recA_1	Protein RecA	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	pcaF	Beta-ketoadipyl-CoA thiolase	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	bgc_sidero	siderophore	fpvA	Ferripyoverdine receptor	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	group_3764	Oxygen-dependent choline dehydrogenase	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	group_3765	NAD/NADP-dependent betaine aldehyde dehydrogenase	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	group_3766	HTH-type transcriptional regulator BetI	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	translesion	recA	recA_3	Protein RecA	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	nagZ_1	Beta-hexosaminidase	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	bglB	Beta-glucosidase B	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	group_5075	Glycine betaine transporter 2	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	proU_opu	group_5075	Glycine betaine transporter 2	1	10	0.100	accessory	1	0	EQ59_MAG04
+Idiomarina	osmo_betaine	betABIT	group_5271	Beta-barrel assembly-enhancing protease	1	10	0.100	accessory	1	0	MR59-76
+Idiomarina	osmo_betaine	betABIT	group_5615	HTH-type transcriptional regulator BetI	1	10	0.100	accessory	1	0	MR59-76

@@ -1,0 +1,37 @@
+genome	key	source	site	target_gene	gene_id	contig_id	contig_class	contig_len	circular	topology	annotation_accessions	annotation_description	match_evidence
+MR59-9	20_MR59-9	WGS	S59	rbcS	contig_1_4212	contig_1	chromosome	4409109	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-13	30_MR59-13	WGS	S59	rbcS	contig_5_883	contig_5	chromosome	1051050	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-13	30_MR59-13	WGS	S59	rbcS	contig_7_2397	contig_7	chromosome	3355391	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-45	26_MR59-45	WGS	S59	rbcS	contig_2_203	contig_2	chromosome	5140128	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-62	23_MR59-62	WGS	S59	rbcS	contig_1_3205	contig_1	chromosome	4701863	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-64	43_MR59-64	WGS	S59	rbcS	contig_1_1494	contig_1	chromosome	4360661	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-84	17_MR59-84	WGS	S59	rbcL	contig_1_1144	contig_1	chromosome	4071855	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+MR59-84	17_MR59-84	WGS	S59	rbcS	contig_1_1805	contig_1	chromosome	4071855	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR59-85	18_MR59-85	WGS	S59	rbcL	contig_1_1985	contig_1	chromosome	3894159	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+MR59-111	69_rh10	WGS	S59	rbcS	contig_3_232	contig_3	chromosome	4334947	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR60-1	40_MR60-1	WGS	S60	rbcS	contig_1_2019	contig_1	chromosome	5978360	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR60-2	41_MR60-2	WGS	S60	rbcL	contig_3_86	contig_3	plasmid	233985	no	No terminal repeats	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+MR60-8	46_MR60-8	WGS	S60	rbcS	contig_3_349	contig_3	chromosome	4397041	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR60-13	02_MR60-13	WGS	S60	rbcS	contig_1_417	contig_1	chromosome	4390695	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+MR60-28	14_MR60-28	WGS	S60	rbcL	contig_1_89	contig_1	plasmid	233987	no	No terminal repeats	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ59_MAG21	METAMDBG-MaxBin2-59-MD1.019_sub	MAG	S59	rbcS	ctg9476_2	ctg9476	chromosome	8711	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ59_MAG29	FLYE-CONCOCT-59-SR1-70_33	MAG	S59	rbcL	contig_214_1040	contig_214	chromosome	2077189	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ59_MAG32	FLYE-MaxBin2-59-SR1-70.006_sub	MAG	S59	rbcL	contig_111_210	contig_111	chromosome	277741	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ59_MAG38	METAMDBG-MaxBin2-59-SR1-150.004	MAG	S59	rbcS	ctg2032_30	ctg2032	chromosome	90395	NA	NA	PF00101;PF14602;K08698;COG4451;TIGR02287	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ59_MAG40	METAMDBG-MetaBAT2-59-SR1-150.1	MAG	S59	rbcL	ctg2047_191	ctg2047	chromosome	3882157	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG03	METAMDBG-CONCOCT-60-WR1_4	MAG	S60	rbcL	ctg1401_137	ctg1401	plasmid	233984	no	No terminal repeats	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG18	METAMDBG-MetaBAT2-60-MD1.18	MAG	S60	rbcL	ctg4195_66	ctg4195	chromosome	124530	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG18	METAMDBG-MetaBAT2-60-MD1.18	MAG	S60	rbcS	ctg4195_68	ctg4195	chromosome	124530	NA	NA	PF00101;COG4451	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ60_MAG24	METAMDBG-MetaBAT2-60-MD1.9	MAG	S60	rbcS	ctg4293_1485	ctg4293	chromosome	3673968	NA	NA	PF00101;COG4451	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ60_MAG24	METAMDBG-MetaBAT2-60-MD1.9	MAG	S60	rbcL	ctg4293_1486	ctg4293	chromosome	3673968	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG26	FLYE-CONCOCT-60-BF1_28	MAG	S60	rbcL	contig_1254_90	contig_1254	chromosome	148855	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG26	FLYE-CONCOCT-60-BF1_28	MAG	S60	rbcL	contig_1686_86	contig_1686	chromosome	241468	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG26	FLYE-CONCOCT-60-BF1_28	MAG	S60	rbcS	contig_1686_87	contig_1686	chromosome	241468	NA	NA	PF00101;COG4451	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	rbcL	contig_573_502	contig_573	chromosome	4095730	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	rbcS	contig_573_2364	contig_573	chromosome	4095730	NA	NA	PF00101;COG4451	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ60_MAG27	FLYE-CONCOCT-60-BF1_37_sub	MAG	S60	rbcL	contig_573_2365	contig_573	chromosome	4095730	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG28	FLYE-MaxBin2-60-BF1.002	MAG	S60	rbcL	contig_574_517	contig_574	chromosome	3885110	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG28	FLYE-MaxBin2-60-BF1.002	MAG	S60	rbcS	contig_574_518	contig_574	chromosome	3885110	NA	NA	PF00101;COG4451	Ribulose bisphosphate carboxylase small subunit	Pfam+description
+EQ60_MAG40	METAMDBG-MaxBin2-60-BF1.006	MAG	S60	rbcL	ctg8311_15	ctg8311	plasmid	20720	no	No terminal repeats	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG44	METAMDBG-MetaBAT2-60-BF1.13	MAG	S60	rbcL	ctg8958_18	ctg8958	chromosome	32512	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO
+EQ60_MAG45	METAMDBG-MetaBAT2-60-BF1.14	MAG	S60	rbcL	ctg7077_9	ctg7077	chromosome	10030	NA	NA	PF02788;TIGR03326;COG1850;K08965	Ribulose bisphosphate carboxylase large chain, N-terminal domain	KO

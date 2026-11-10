@@ -1,0 +1,55 @@
+KO	category	gene	description
+K06718	ectoine_biosynth	ectA	L-2,4-diaminobutyrate acetyltransferase (EctA)
+K00836	ectoine_biosynth	ectB	diaminobutyrate-2-oxoglutarate transaminase (EctB)
+K06720	ectoine_biosynth	ectC	ectoine synthase (EctC)
+K10674	ectoine_biosynth	ectD	ectoine hydroxylase (EctD)
+K06014	ectoine_transport	ehuA	ectoine/hydroxyectoine ABC transporter ATP-binding (EhuA/UehA)
+K00544	glycine_betaine_biosynth	betA	choline dehydrogenase (BetA)
+K00130	glycine_betaine_biosynth	betB	betaine-aldehyde dehydrogenase (BetB)
+K00499	glycine_betaine_biosynth	gbsA	glycine/sarcosine/betaine pathway aldehyde dehydrogenase
+K03568	glycine_betaine_biosynth	gsmt	glycine sarcosine N-methyltransferase
+K05521	glycine_betaine_transport	betS	betaine/carnitine/choline BCCT transporter
+K02000	gb_proline_abc	proV	glycine betaine/proline ABC transporter ATP-binding (ProV/OpuAA)
+K02001	gb_proline_abc	proW	glycine betaine/proline ABC transporter permease (ProW)
+K02002	gb_proline_abc	proX	glycine betaine/proline ABC substrate-binding (ProX/OpuAC)
+K05845	gb_proline_abc	opuC	osmoprotectant transport ABC (OpuC/OpuB substrate-binding)
+K05846	gb_proline_abc	opuBD	osmoprotectant transport ABC permease (OpuBD)
+K05847	gb_proline_abc	opuA_atp	osmoprotectant transport ABC ATP-binding (OpuA)
+K02168	glycine_betaine_biosynth	betI	choline ABC / Bet regulon
+K11069	gb_proline_abc	potD	spermidine/putrescine-like / compatible solute ABC binding
+K03451	choline_transport	betT	choline BCCT transporter (BetT)
+K02567	trehalose_biosynth	otsA	trehalose-6-phosphate synthase (OtsA)
+K01087	trehalose_biosynth	otsB	trehalose-6-phosphatase (OtsB)
+K03719	regulator	lrp	leucine-responsive / osmo regulator
+K03313	na_h_antiport	nhaB	Na+/H+ antiporter NhaB
+K03315	na_h_antiport	nhaC	Na+/H+ antiporter NhaC
+K03316	na_h_antiport	nhaA	Na+/H+ antiporter NhaA
+K07300	na_h_antiport	nhaD	Na+/H+ antiporter NhaD
+K05802	na_h_antiport	chaA	Ca2+/Na+:H+ antiporter ChaA
+K05559	mrp_antiport	mnhA	multicomponent Na+/H+ antiporter MnhA/MrpA
+K05560	mrp_antiport	mnhB	multicomponent Na+/H+ antiporter MnhB/MrpB
+K05561	mrp_antiport	mnhC	multicomponent Na+/H+ antiporter MnhC/MrpC
+K05562	mrp_antiport	mnhD	multicomponent Na+/H+ antiporter MnhD/MrpD
+K05563	mrp_antiport	mnhE	multicomponent Na+/H+ antiporter MnhE/MrpE
+K05564	mrp_antiport	mnhF	multicomponent Na+/H+ antiporter MnhF/MrpF
+K05565	mrp_antiport	mnhG	multicomponent Na+/H+ antiporter MnhG/MrpG
+K03455	na_h_antiport	nhaP	monovalent cation/H+ antiporter (NhaP/CPA1)
+K11105	mrp_antiport	mrpA2	Na+/H+ antiporter subunit
+K03499	k_uptake	trkA	Trk K+ uptake NAD-binding (TrkA)
+K03498	k_uptake	trkH	Trk K+ uptake permease (TrkH)
+K03549	k_uptake	kup	low-affinity K+ uptake (Kup/TrkD)
+K10716	k_uptake	ktrA	Ktr K+ uptake regulator (KtrA)
+K10715	k_uptake	ktrB	Ktr K+ uptake permease (KtrB)
+K01546	k_uptake	kdpA	K+-transporting ATPase A (KdpA)
+K01547	k_uptake	kdpB	K+-transporting ATPase B (KdpB)
+K01548	k_uptake	kdpC	K+-transporting ATPase C (KdpC)
+K07646	k_uptake	kdpD	K+ sensor histidine kinase (KdpD)
+K07667	k_uptake	kdpE	K+ response regulator (KdpE)
+K09699	k_efflux	kefB	glutathione-regulated K+ efflux (KefB)
+K11747	k_efflux	kefC	glutathione-regulated K+ efflux (KefC)
+K05802	cation_antiport	chaA2	cation/H+ antiporter
+K16012	glycerol_osmo	glpF	glycerol uptake facilitator (aquaglyceroporin)
+K00864	glycerol_osmo	glpK	glycerol kinase (GlpK)
+K00057	glycerol_osmo	gpsA	glycerol-3-P dehydrogenase (compatible-solute glycerol)
+K06217	stress	mscS	small-conductance mechanosensitive channel (MscS)
+K03282	stress	mscL	large-conductance mechanosensitive channel (MscL)

@@ -1,0 +1,119 @@
+genus	category	query	gene	annotation	n_present	n_total	pct	core_or_accessory	n_S59	n_S60	genomes
+Vreelandella	osmo_betaine	betABIT	oadB	Oxaloacetate decarboxylase beta chain	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yfiZ_1	putative siderophore transport system permease protein YfiZ	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	glyS	Glycine--tRNA ligase beta subunit	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	ectP	Ectoine/glycine betaine/proline transporter EctP	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	ectP	Ectoine/glycine betaine/proline transporter EctP	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	icaC	putative poly-beta-1,6-N-acetyl-D-glucosamine export protein	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	betT	High-affinity choline transport protein	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	hupB	DNA-binding protein HU-beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_1264	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_ectoine	ectD	ectD	Ectoine dioxygenase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpD_1	Na(+)/H(+) antiporter subunit D	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	patB	Cystathionine beta-lyase PatB	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yfhA_1	putative siderophore transport system permease protein YfhA	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	lexA	lexA_3	LexA repressor	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	ureB1	Urease subunit beta 1	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	rpoC	DNA-directed RNA polymerase subunit beta'	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	betB	NAD/NADP-dependent betaine aldehyde dehydrogenase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	umuD	umuD_2	Protein UmuD	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	yehW	Glycine betaine uptake system permease protein YehW	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bepA_7	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bdhA	D-beta-hydroxybutyrate dehydrogenase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_ectoine	ectB	ectB	Diaminobutyrate--2-oxoglutarate transaminase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yfhA_2	putative siderophore transport system permease protein YfhA	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_1840	2-oxoisovalerate dehydrogenase subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	pntB	NAD(P) transhydrogenase subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	opuAA	Glycine betaine transport ATP-binding protein OpuAA	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	opuAA	Glycine betaine transport ATP-binding protein OpuAA	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yfiZ_2	putative siderophore transport system permease protein YfiZ	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_2079	Glycine betaine transporter 2	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	group_2079	Glycine betaine transporter 2	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	ligE	Beta-etherase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_2130	beta-carotene 15,15'-dioxygenase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_terpene	terpene	crtI	Phytoene desaturase (lycopene-forming)	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	blh	Beta-lactamase hydrolase-like protein	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	umuD	umuD_1	Protein UmuD	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	umuC	umuC_3	Protein UmuC	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yusV	putative siderophore transport system ATP-binding protein YusV	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	fepC	Ferric enterobactin transport ATP-binding protein FepC	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yfiY_2	putative siderophore-binding lipoprotein YfiY	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpA_2	Na(+)/H(+) antiporter subunit A	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	nrdF2	Ribonucleoside-diphosphate reductase subunit beta nrdF2	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bepA_4	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	narY	Respiratory nitrate reductase 2 beta chain	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	betI	HTH-type transcriptional regulator BetI	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpG	Na(+)/H(+) antiporter subunit G	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	epmA	Elongation factor P--(R)-beta-lysine ligase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bepA_3	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	pcaF	Beta-ketoadipyl-CoA thiolase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bauA	Beta-alanine--pyruvate aminotransferase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	soxB	Sarcosine oxidase subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	trpB_2	Tryptophan synthase beta chain	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	lexA	lexA_2	LexA repressor	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	accD	Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	ihfB	Integration host factor subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_ectoine	ectC	ectC	L-ectoine synthase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	nagZ	Beta-hexosaminidase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	sucC	Succinate--CoA ligase [ADP-forming] subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpD_2	Na(+)/H(+) antiporter subunit D	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	nhaAB	nhaP2	K(+)/H(+) antiporter NhaP2	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	nhaAB	nhaD_1	Na(+)/H(+) antiporter NhaD	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpE	Na(+)/H(+) antiporter subunit E	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpB	Na(+)/H(+) antiporter subunit B	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	atpD	ATP synthase subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	xynB	Beta-xylosidase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bepA_5	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	yehX	Glycine betaine uptake system ATP-binding protein YehX	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_3455	Glycine betaine/proline/choline transporter	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	group_3455	Glycine betaine/proline/choline transporter	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	opuAB	Glycine betaine transport system permease protein OpuAB	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	opuAB	Glycine betaine transport system permease protein OpuAB	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	umuC	umuC_1	Protein UmuC	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	gmhB	D-glycero-beta-D-manno-heptose-1,7-bisphosphate 7-phosphatase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	opuE	Osmoregulated proline transporter OpuE	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpF_1	Na(+)/H(+) antiporter subunit F	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_terpene	terpene	crtB	15-cis-phytoene synthase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	recA	recA	Protein RecA	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_3878	Glycine betaine transporter 1	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	group_3878	Glycine betaine transporter 1	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	pcaH	Protocatechuate 3,4-dioxygenase beta chain	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	etfB	Electron transfer flavoprotein subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpA_1	Na(+)/H(+) antiporter subunit A	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bepA_2	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	pheT	Phenylalanine--tRNA ligase beta subunit	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_ectoine	ectA	ectA	L-2,4-diaminobutyric acid acetyltransferase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	fabY	Beta-ketoacyl-[acyl-carrier-protein] synthase FabY	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	dnaN	Beta sliding clamp	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	umuC	umuC_2	Protein UmuC	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mnhC1	Na(+)/H(+) antiporter subunit C1	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_486	Beta-ketodecanoyl-[acyl-carrier-protein] synthase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	group_522	Glycine betaine/proline/choline transporter	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	group_522	Glycine betaine/proline/choline transporter	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	yehZ	Glycine betaine-binding protein YehZ	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpC	Na(+)/H(+) antiporter subunit C	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mnhE1	Na(+)/H(+) antiporter subunit E1	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	yfiY_1	putative siderophore-binding lipoprotein YfiY	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	betL	Glycine betaine transporter BetL	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	proU_opu	betL	Glycine betaine transporter BetL	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	nhaAB	nhaD_2	Na(+)/H(+) antiporter NhaD	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_antiport	mnh_mrp_sha	mrpF_2	Na(+)/H(+) antiporter subunit F	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	dinB_polIV	dinB	DNA polymerase IV	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	gbsA	Betaine aldehyde dehydrogenase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	bepA_6	Beta-barrel assembly-enhancing protease	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	betA	Oxygen-dependent choline dehydrogenase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	ampC	Beta-lactamase	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	bgc_sidero	siderophore	iutA	Ferric aerobactin receptor	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	rpoB	DNA-directed RNA polymerase subunit beta	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	yehY	Glycine betaine uptake system permease protein YehY	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	osmo_betaine	betABIT	trpB_1	Tryptophan synthase beta chain	8	8	1.000	core	8	0	EQ59_MAG01;EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	lexA	lexA_1	LexA repressor	7	8	0.875	accessory	7	0	EQ59_MAG06;EQ59_MAG36;MR59-109;MR59-3;MR59-57;MR59-60;MR59-96
+Vreelandella	translesion	lexA	lexA_4	LexA repressor	2	8	0.250	accessory	2	0	EQ59_MAG36;MR59-3
+Vreelandella	osmo_betaine	betABIT	smtB	Succinyl-CoA--L-malate CoA-transferase beta subunit	2	8	0.250	accessory	2	0	EQ59_MAG01;EQ59_MAG06
+Vreelandella	translesion	lexA	group_101	LexA repressor	1	8	0.125	accessory	1	0	EQ59_MAG01
+Vreelandella	osmo_betaine	betABIT	group_157	Beta-barrel assembly-enhancing protease	1	8	0.125	accessory	1	0	EQ59_MAG06
+Vreelandella	osmo_betaine	betABIT	pcaF_2	Beta-ketoadipyl-CoA thiolase	1	8	0.125	accessory	1	0	EQ59_MAG06
+Vreelandella	osmo_betaine	betABIT	group_240	Glycine betaine transporter 2	1	8	0.125	accessory	1	0	EQ59_MAG06
+Vreelandella	osmo_betaine	proU_opu	group_240	Glycine betaine transporter 2	1	8	0.125	accessory	1	0	EQ59_MAG06
+Vreelandella	osmo_betaine	betABIT	etfB_2	Electron transfer flavoprotein subunit beta	1	8	0.125	accessory	1	0	EQ59_MAG06
+Vreelandella	osmo_betaine	betABIT	bepA_8	Beta-barrel assembly-enhancing protease	1	8	0.125	accessory	1	0	EQ59_MAG36

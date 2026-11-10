@@ -1,0 +1,5 @@
+A: oxygenic_PS_genomes=0/211; anoxygenic_RC_genomes=10/211; cyanobacteria_genomes=0/211
+B: has_rbcL=11; has_prkB=0; has_BOTH_rbcL+prkB=0; crosswalk_cbb_competent=6; overlap(both & cbb_competent)=0; both_set=[]; cbb_cw=['14_MR60-28', '41_MR60-2', 'FLYE-CONCOCT-60-BF1_28', 'METAMDBG-CONCOCT-60-WR1_4', 'METAMDBG-MaxBin2-60-BF1.006', 'METAMDBG-MetaBAT2-60-MD1.9']
+D: S59 K+uptake 131/131 (1.000); S59 ectoine/betaine 110/131 (0.840); S59 BOTH 110/131 (0.840)
+E: S59 n=131 mean=0.916 med=1; S60 n=80 mean=2.750 med=2.0; MWU_p=1.1453079817869138e-08; Bacilli S59(n=51,mean=1.41,med=1) vs S60(n=19,mean=1.58,med=2) p=0.4354925226328028; Gammaproteo S59(n=65,mean=0.51,med=0) vs S60(n=18,mean=2.50,med=1.0) p=3.4552638164431215e-05
+C: WGS n=122 medGC=46.86 medLenMb=4.196 medContigs=1.0; MAG n=87 medGC=59.57 medLenMb=3.958 medContigs=19.0; GC MWU WGSvsMAG p=3.0743008028188967e-07; medGC S59=49.86 S60=59.84

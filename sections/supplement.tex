@@ -1,0 +1,517 @@
+
+\subsection*{Text S1. Constraint-based flux-balance analysis of organosulfur scavenging, carbon fixation, nitrogen fixation, and sulfur oxidation}
+
+Genome-scale metabolic models were reconstructed for $210$ assemblies in the aquatic catalog ($130$ from Site~59 and $80$ from Site~60; isolate \texttt{MR59-10} was excluded due to a manifest identifier collision) using \texttt{gapsmith} v0.1.0 against the gapseq reference database of SEED reactions and MetaCyc pathways cross-referenced with MNXref \citep{zimmermann2021gapseq}. For each genome, \texttt{gapsmith} detected candidate pathways and enzymatic reactions by DIAMOND v2.1.24 homology searches of the Prodigal-predicted proteome against the curated reaction sequence database, assembled a draft stoichiometric matrix, inferred a minimal growth medium from the detected pathways, and performed parsimonious flux-balance gap-filling to support biomass synthesis.
+
+Flux-balance and flux-variability analyses were performed using \texttt{cobrapy} v0.31.1 with the GLPK linear programming solver \citep{ebrahim2013cobrapy}. To test whether an assembly could catabolize a specific environmental organosulfur substrate, the gap-filled model was evaluated on its inferred growth medium while holding biomass flux at $\ge 10\%$ of its unconstrained maximum so that every admissible flux state represented a viable, growing cell. Each candidate organosulfur compound (taurine, cysteate, isethionate, sulfolactate, dimethylsulfoniopropionate, dimethyl sulfide, sulfoquinovose, and short-chain alkanesulfonates) was supplied alongside an intracellular sink reaction. A compound was scored as functionally scavengeable when at least one SEED degradation reaction backed by a direct gene-level homology hit (excluding transporters and non-homologous gap-filled reactions) achieved a flux-variability maximum $>10^{-6}~\mathrm{mmol~gDW^{-1}~h^{-1}}$ under the biomass constraint. Under this viability-constrained test, overall organosulfur catabolism occurred in $108/130$ ($83.1\%$) Site~59 models and $67/80$ ($83.8\%$) Site~60 models; sulfoquinovose ($26$--$40\%$ by gene presence) and dimethylsulfoniopropionate ($4$--$10\%$) pathways carried zero feasible flux due to incomplete downstream steps, whereas cysteate (3-sulfo-L-alanine) degradation was supported by both gene homology and feasible flux in $29.2\%$ of Site~59 models versus $7.5\%$ of Site~60 models (Bacilli: $34\%$ versus $11\%$; Gammaproteobacteria: $32\%$ versus $6\%$).
+
+Autotrophic carbon fixation, diazotrophy, and inorganic sulfur oxidation were evaluated using viability-constrained loopless flux-balance tests ($\ge 10\%$ maximum biomass flux). Calvin--Benson--Bassham ($\mathrm{CBB}$) carbon fixation required retention of both Form~I or Form~II ribulose-1,5-bisphosphate carboxylase/oxygenase (RuBisCO; \textit{rbcL} or \textit{cbbM}) and phosphoribulokinase (\textit{prkB}) in the model together with nonzero loopless carboxylase flux; although permissive sequence-homology hits to RuBisCO-like proteins occurred in $80$ genomes and geNomad/Pfam \texttt{PF02788} domains occurred in $16$ genomes ($18$ copies), only $6$ modeled genomes (all from Site~60: \textit{Allorhizobium} \texttt{MR60-2}, \texttt{MR60-28}, \texttt{EQ60\_MAG03}, and \texttt{EQ60\_MAG40}, \textit{SZUA-611} \texttt{EQ60\_MAG24}, and \textit{Rhodobacter} \texttt{EQ60\_MAG26}) encoded both enzymes and supported loopless $\mathrm{CBB}$ flux. Nitrogen fixation required a gene-supported nitrogenase reaction carrying loopless ammonium-producing flux from $\mathrm{N_{2}}$; although nitrogenase-family reductase homologs occurred in $134$ genomes, loopless nitrogenase flux was confined to $3$ Site~60 assemblies (\textit{Hydrogenophaga} \texttt{EQ60\_MAG27} and \texttt{EQ60\_MAG28}, where a gene-supported $\mathrm{[NiFe]}$-hydrogenase carried coupled $\mathrm{H_{2}}$-recycling flux, and \textit{Rubrivivax} \texttt{EQ60\_MAG18}). Inorganic sulfur oxidation required a gene-supported sulfide:quinone oxidoreductase or Sox thiosulfate-oxidizing reaction carrying loopless flux with sulfide or thiosulfate supplied, which occurred in $19/80$ ($23.8\%$) Site~60 models and $15/130$ ($11.5\%$) Site~59 models.
+
+\subsection*{Text S2. Sequence- and structure-based annotation of protein families}
+
+To quantify unannotated coding diversity across the cultivated genomes and test whether structural-alphabet homology matches proteins that lack curated sequence-database hits, we clustered the predicted proteomes of the $124$ isolate assemblies and $87$ enrichment MAGs at $90\%$ sequence identity into $243{,}591$ and $255{,}763$ non-redundant protein-family representatives and queried every representative against curated UniProtKB/Swiss-Prot by sequence homology and, for the isolate catalog, against the much broader AlphaFold~DB (\texttt{AFDB50}) by ProstT5 3Di structural alignment in Foldseek (Fig.~S10a; Table~S14) \citep{ref63,ref64,abdallah2025microbial,ghaly2025ecofolddb}.
+
+
+In the isolate catalog ($243{,}591$ families), sequence searches against UniProtKB/Swiss-Prot annotated $140{,}286$ representatives ($57.6\%$) and Foldseek alignment against AFDB50 matched $157{,}024$ ($64.5\%$ across $105{,}064$ AFDB50 target structures); $42{,}890$ families ($17.6\%$ of the catalog, or $41.5\%$ of the $103{,}305$ Swiss-Prot-unannotated families) matched an AFDB50 target structure without a Swiss-Prot sequence hit (a difference that combines fold-level sensitivity beyond sequence similarity with the broader taxonomic scope of AFDB50 relative to curated Swiss-Prot), and $60{,}415$ ($24.8\%$) had no match in either search (Fig.~S10b). In the MAG catalog ($255{,}763$ families), sequence homology annotated $93{,}855$ representatives ($36.7\%$) and left $161{,}908$ ($63.3\%$) without a sequence hit; the structural search covered $933$ MAG query proteins, so structure-based rates are reported for the isolate catalog only (Fig.~S10b; Materials and Methods; Table~S14). Across both catalogs, the unannotated representatives are predominantly full-length open reading frames, with median lengths of $218$ amino acids in isolates ($77.9\% \ge 100~\mathrm{aa}$) and $237$ amino acids in MAGs ($85.6\% \ge 100~\mathrm{aa}$), and $93.1\%$ of the $42{,}890$ structure-matched isolate families are $\ge 100~\mathrm{aa}$ (median $275~\mathrm{aa}$; Fig.~S10c; Table~S14).
+
+To nominate uncharacterized protein families for experimental characterization, we examined the genomic neighborhoods of $393$ unannotated protein clusters across the Prokka-annotated isolate genomes and linked them to reaction gaps in the paired genome-scale metabolic models \citep{ref66}. Fifty-seven families recurred across at least three genomes, and $15$ of these lay within ten genes ($\le 10$ genes on the same contig) of a metabolic pathway gap in the same host genomes, $11$ of them adjacent to sulfur-carrier or sulfur-assimilation loci. The top-ranked candidate, family \texttt{NPF0086}, recurred across $12$ Site~59 halophilic isolate genomes, in each case four genes upstream of the sulfurtransferase/sulfur-carrier accessory gene \textit{fdhD} within a conserved formate-dehydrogenase and $\mathrm{NADP}$-reducing hydrogenase neighborhood, making it a direct target for reverse genetics in the cultured isolate collection.
+
+Open reading frames were predicted across the $124$ WGS isolate genomes and $87$ enrichment MAG assemblies using \texttt{Prodigal} v2.6.3 \citep{ref33} and clustered into non-redundant protein families using \texttt{MMseqs2} v13.4 \citep{ref34} (Set-Cover mode at a minimum sequence identity of $90\%$ and bidirectional alignment coverage of $80\%$), yielding $243{,}591$ non-redundant WGS protein-family representatives and $255{,}763$ non-redundant MAG protein-family representatives.
+
+Each protein-family representative was subjected to sequence- and structure-based functional annotation. Sequence-level homology searches were performed against curated UniProtKB/Swiss-Prot and supplemented by \texttt{Bakta} \citep{schwengers2021bakta} and KOfam/Pfam domain annotations. Structure-level annotation was performed by translating amino-acid sequences into 3Di structural-alphabet states with \texttt{ProstT5} \citep{ref36,lin2023esmfold,ref35} and querying them with \texttt{Foldseek} v10.941cd33 \citep{ref36} against the AlphaFold Database clustered at $50\%$ sequence identity (\texttt{AFDB50}), retaining structural matches with $>60\%$ sequence-to-structure identity and $>80\%$ query coverage. In the isolate catalog ($243{,}591$ families), the complete Foldseek alignment table ($105{,}064$ AFDB50 target rows covering $157{,}024$ query families) partitioned representatives into four quadrants: \texttt{Both} ($114{,}134$), \texttt{Sequence only} ($26{,}152$), \texttt{Structure only} ($42{,}890$), and \texttt{Neither} ($60{,}415$). In the MAG catalog ($255{,}763$ families), sequence homology matched $93{,}855$ ($36.7\%$) and left $161{,}908$ ($63.3\%$) unmatched, and the Foldseek search covered $933$ MAG query proteins from $66$ MAGs ($337$ top-ranked target rows after filtering; Table~S14); structure-based rates are therefore reported for the isolate catalog only. Representative amino-acid length distributions and the proportion of sequences shorter than $100$ amino acids were quantified across the structure-matched and unannotated FASTA repertoires. Finally, to nominate candidate functions among recurring unannotated isolate proteins, unannotated WGS proteins were clustered with \texttt{MCL} (inflation $I = 2.0$, yielding $393$ multi-member unannotated protein families, labeled \texttt{NPF}), and families recurring across at least three genomes ($n = 57$) were scanned for conserved genomic co-localization ($\le 10$ genes on the same contig) with metabolic pathway gaps in the paired genome-scale metabolic models.
+
+\clearpage
+\subsection*{Supplementary Figures}
+
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{S\arabic{figure}}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.68\textheight,keepaspectratio]{figures/clean/figS2_chemistry.png}
+\caption{\textbf{Environmental chemistry of surface-water and solid-phase samples across the hypersaline ponds (Site~59) and sulfidic oasis (Site~60).} \textbf{a}, Physicochemical parameters of surface-water samples, including pH, alkalinity (as $\mathrm{CaCO_{3}}$), turbidity, and electrical conductivity. \textbf{b}, Dissolved chemical composition of surface waters showing major ions/elements (left) and dissolved carbon and nitrogen pools (right: total nitrogen, TN; total carbon, TC; inorganic carbon, IC; total organic carbon, TOC). \textbf{c}, Solid-phase elemental composition of sediments, shoreline soil, and salt crust measured by wavelength-dispersive X-ray fluorescence (WDXRF, $\mathrm{g~kg^{-1}}$), displayed as bubble plots for major (left) and trace (right) elements.}
+\label{fig:S1}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.58\textheight,keepaspectratio]{figures/clean/figS3_alphadiv_unifrac.png}
+\caption{\textbf{Alpha-diversity indices and unweighted UniFrac ordination of environmental 16S rRNA amplicon communities.} \textbf{a}, Alpha-diversity metrics (ASV richness, Chao1, Shannon, and Simpson indices) across the eight environmental samples from Site~59 and Site~60. \textbf{b}, Non-metric multidimensional scaling (NMDS) ordination of unweighted UniFrac distances across the six submerged water and sediment samples with fitted environmental vectors (\texttt{envfit}).}
+\label{fig:S2}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.55\textheight,keepaspectratio]{figures/clean/figS1_workflow.png}
+\caption{\textbf{Integrated cultivation and sequencing workflow across the two Rub' al-Khali aquatic systems.} Schematic overview comparing direct environmental 16S rRNA V3--V4 amplicon sequencing (ES), single-colony isolation on agar media followed by Sanger 16S rRNA identification and whole-genome sequencing (IC / WGS), and environment-mimicking low-nutrient liquid enrichment cultivation followed by Oxford Nanopore shotgun metagenomics and genome binning (EC / MAGs).}
+\label{fig:S3}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.62\textheight,keepaspectratio]{figures/clean/figS4_sample_venn.png}
+\caption{\textbf{Sample-resolved Venn diagrams of genus-level overlap among environmental amplicon sequencing (ES), single-colony isolation (IC), and low-nutrient enrichment cultivation (EC) across individual Site~59 and Site~60 microhabitats.}}
+\label{fig:S4}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.48\textheight,keepaspectratio]{figures/clean/figS5_endemicity.pdf}
+\caption{\textbf{Global reference similarity of the desert aquatic genome catalog against GTDB release~226.} \textbf{a}, Distribution of best-hit fastANI identity ($\%$) across $210$ evaluated assemblies against $143{,}614$ GTDB R226 species representatives, stratified by site and colored by Cosmopolitan ($\mathrm{ANI}\ge 95\%$, aligned fraction $\ge 30\%$; $n=150$, $71.4\%$), Regional ($80\%\le\mathrm{ANI}<95\%$; $n=51$, $24.3\%$), and Unmatched ($<80\%$ ANI detection threshold; $n=9$, $4.3\%$) categories. \textbf{b}, Proportions of Cosmopolitan, Regional, and Unmatched assemblies stratified by sampling site (Site~59 versus Site~60) and genome recovery source (Isolate WGS versus Enrichment MAGs).}
+\label{fig:S5}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.65\textheight,keepaspectratio]{figures/clean/figS6_genus_bgc.pdf}
+\caption{\textbf{Genus-level distribution of antiSMASH biosynthetic gene cluster (BGC) categories across the 25 most abundant bacterial genera in the 211-genome catalog.} Heatmap cells display the mean number of BGC regions per genome for each BGC category within each genus; right-hand bars show the total mean BGCs per genome, colored by site provenance (Site~59 only, Site~60 only, or shared).}
+\label{fig:S6}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.68\textheight,keepaspectratio]{figures/clean/figS7_bgc_fine.png}
+\caption{\textbf{Fine-grained 19-category biosynthetic gene cluster (BGC) profiles across the 211-genome catalog.} \textbf{a}, Treemap of $1{,}538$ BGC regions classified into 19 fine-grained categories. \textbf{b}, Class-resolved bubble and pie chart showing mean BGC regions per genome (bubble area), fraction of regions matching a curated MIBiG reference cluster (colored pie wedges), and mean total BGCs per genome (right gray bars). \textbf{c}, Site-resolved heatmap of mean BGC regions per genome across taxonomic classes in Site~59 and Site~60.}
+\label{fig:S7}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\textbf{a}\par\smallskip
+\includegraphics[width=0.72\linewidth,height=0.34\textheight,keepaspectratio]{figures/clean/figS8a_subsystem_pcoa.png}\par\medskip
+\textbf{b}\par\smallskip
+\includegraphics[width=0.95\linewidth,height=0.36\textheight,keepaspectratio]{analyses-ibex/figures/FigB_mobilome_contrast.pdf}
+\caption{\textbf{BV-BRC subsystem ordination and anti-phage defense repertoire comparison between Site~59 and Site~60.} \textbf{a}, Principal coordinates analysis (PCoA) of binary BV-BRC subsystem presence--absence profiles across the $211$ catalog genomes, colored by microhabitat and shaped by site (PERMANOVA microhabitat $R^{2}=0.096$, $P=0.001$; site $R^{2}=0.025$, $P=0.001$). \textbf{b}, Comparison of DefenseFinder anti-phage defense system density (systems per $\mathrm{Mb}$) and CRISPRCasTyper typed CRISPR-Cas prevalence between Site~59 ($n=131$) and Site~60 ($n=80$) across all genomes, single-colony isolates only, and class-stratified isolate subsets, together with the top 14 defense system families by share of site total.}
+\label{fig:S8}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.68\textheight,keepaspectratio]{figures/clean/figS9_genus_sulfur.png}
+\caption{\textbf{Genus-level prevalence of sulfur-related BV-BRC subsystems across the Site~59 and Site~60 genome catalogs.} Dot size indicates the number of genomes encoding each subsystem within each genus, and color scale indicates within-genus prevalence.}
+\label{fig:S9}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.52\textheight,keepaspectratio]{figures/clean/fig10_dark_matter.pdf}
+\caption{\textbf{Dual sequence and structure annotation of protein families across the isolate WGS and enrichment MAG catalogs.} \textbf{a}, Two-branch annotation workflow combining sequence homology search against UniProtKB/Swiss-Prot with ProstT5 3Di structural-state translation and Foldseek alignment against AFDB50. \textbf{b}, Proportions and counts of non-redundant protein-family representatives ($90\%$ sequence identity) matched by both sequence and AFDB50 structure, AFDB50 structure only, sequence only, or neither modality across the Isolate WGS catalog ($243{,}591$ families) and sequence homology across the Enrichment MAG catalog ($255{,}763$ families, sequence search only). \textbf{c}, Percentage of protein-family representatives with length $\ge 100$ versus $<100$ amino acids and median amino-acid length across structure-matched and unannotated subsets.}
+\label{fig:S10}
+\end{figure}
+
+\clearpage
+\subsection*{Supplementary Tables}
+
+\setcounter{table}{0}
+\renewcommand{\thetable}{S\arabic{table}}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Metadata and field parameters for the eight environmental samples collected from Site~59 and Site~60 in the Rub' al-Khali.} Coordinates, collection timestamps, microhabitat classifications, barometric pressure, air temperature, and relative humidity recorded during the March~2023 expedition.}
+\label{tab:S1}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllllrrr}
+\toprule
+Sample ID & Site & Habitat & Coordinates & Sampling time & Sample type & Pressure & Air temp & Humidity \\
+ & & & & (2023-03-20) & & ($\mathrm{hPa}$) & ($^{\circ}\mathrm{C}$) & ($\%$) \\
+\midrule
+\texttt{59-MR-WR1} & Site~59 & Pond~1 & $20.6563^{\circ}\,\mathrm{N}$, $54.6359^{\circ}\,\mathrm{E}$ & 12:04 & Surface water & 986 & 37.1 & 43.1 \\
+\texttt{59-MR-WR2} & Site~59 & Pond~2 & $20.6563^{\circ}\,\mathrm{N}$, $54.6359^{\circ}\,\mathrm{E}$ & 12:04 & Surface water & 986 & 37.1 & 43.1 \\
+\texttt{59-MR-MD1} & Site~59 & Pond~1 & $20.6563^{\circ}\,\mathrm{N}$, $54.6359^{\circ}\,\mathrm{E}$ & 12:04 & Sediment & 986 & 37.1 & 43.1 \\
+\texttt{59-MR-MD2} & Site~59 & Pond~2 & $20.6563^{\circ}\,\mathrm{N}$, $54.6359^{\circ}\,\mathrm{E}$ & 12:04 & Sediment & 986 & 37.1 & 43.1 \\
+\texttt{59-MR-SR1} & Site~59 & Pond~1 & $20.6563^{\circ}\,\mathrm{N}$, $54.6359^{\circ}\,\mathrm{E}$ & 12:04 & Shoreline soil & 986 & 37.1 & 43.1 \\
+\texttt{60-MR-WR1} & Site~60 & Oasis & $20.7064^{\circ}\,\mathrm{N}$, $54.7321^{\circ}\,\mathrm{E}$ & 12:49 & Surface water & 986 & 37.1 & 34.5 \\
+\texttt{60-MR-MD2} & Site~60 & Oasis & $20.7064^{\circ}\,\mathrm{N}$, $54.7321^{\circ}\,\mathrm{E}$ & 12:49 & Sediment & 986 & 37.1 & 34.5 \\
+\texttt{60-MR-BF1} & Site~60 & Oasis & $20.7064^{\circ}\,\mathrm{N}$, $54.7321^{\circ}\,\mathrm{E}$ & 12:49 & Biofilm & 986 & 37.1 & 34.5 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{\textbf{Physicochemical parameters and dissolved chemical composition of surface-water samples from Site~59 and Site~60.} Dashes indicate concentrations below the analytical detection limit.}
+\label{tab:S2}
+\begin{tabular}{llrrr}
+\toprule
+Parameter & Unit & \texttt{59-MR-WR1} & \texttt{59-MR-WR2} & \texttt{60-MR-WR1} \\
+\midrule
+Water temperature & $^{\circ}\mathrm{C}$ & 31.5 & 31.5 & 52.0 \\
+Conductivity & $\mathrm{mS~cm^{-1}}$ & 216.20 & 231.40 & 10.65 \\
+pH & -- & 7.92 & 8.01 & 7.68 \\
+Turbidity & NTU & 110.52 & 102.26 & 0.63 \\
+Alkalinity & $\mathrm{mg~L^{-1}}$ ($\mathrm{CaCO_{3}}$) & 186.41 & 177.57 & 108.75 \\
+$\mathrm{Ca}$ & $\mathrm{mg~L^{-1}}$ & 1,371.85 & 1,241.72 & 1,066.40 \\
+$\mathrm{K}$ & $\mathrm{mg~L^{-1}}$ & 2,344.70 & 2,762.86 & 101.42 \\
+$\mathrm{Mg}$ & $\mathrm{mg~L^{-1}}$ & 2,818.13 & 3,249.28 & 165.25 \\
+$\mathrm{Na}$ & $\mathrm{mg~L^{-1}}$ & 71,044.90 & 79,896.20 & 1,548.88 \\
+$\mathrm{Cl^{-}}$ & $\mathrm{mg~L^{-1}}$ & 103,722.00 & 121,069.00 & 2,221.43 \\
+$\mathrm{SO_{4}^{2-}}$ & $\mathrm{mg~L^{-1}}$ & 11,074.60 & 11,923.90 & 2,228.98 \\
+$\mathrm{PO_{4}^{3-}}$ & $\mathrm{mg~L^{-1}}$ & -- & -- & 0.03 \\
+$\mathrm{F^{-}}$ & $\mathrm{mg~L^{-1}}$ & 0.47 & 0.34 & 3.96 \\
+$\mathrm{NO_{3}^{-}}$ & $\mathrm{mg~L^{-1}}$ & 0.93 & 0.18 & -- \\
+$\mathrm{NO_{2}^{-}}$ & $\mathrm{mg~L^{-1}}$ & 3.71 & 7.65 & -- \\
+Ammonia & $\mathrm{mg~L^{-1}}$ & 5.33 & 6.12 & 4.85 \\
+$\mathrm{Sr}$ & $\mathrm{mg~L^{-1}}$ & 10.19 & 10.93 & 19.88 \\
+$\mathrm{Si}$ & $\mathrm{mg~L^{-1}}$ & 9.34 & 7.93 & 11.11 \\
+$\mathrm{B}$ & $\mathrm{mg~L^{-1}}$ & 8.82 & 11.73 & 2.36 \\
+$\mathrm{Li}$ & $\mathrm{mg~L^{-1}}$ & 1.12 & 1.21 & 0.07 \\
+$\mathrm{Rb}$ & $\mathrm{mg~L^{-1}}$ & 1.43 & 2.05 & -- \\
+$\mathrm{Mo}$ & $\mathrm{mg~L^{-1}}$ & 0.14 & 0.13 & -- \\
+$\mathrm{Ba}$ & $\mathrm{mg~L^{-1}}$ & 0.04 & 0.04 & -- \\
+$\mathrm{Mn}$ & $\mathrm{mg~L^{-1}}$ & 0.03 & -- & -- \\
+Total organic carbon (TOC) & $\mathrm{mg~L^{-1}}$ & 25.55 & 21.15 & 9.07 \\
+Inorganic carbon (IC) & $\mathrm{mg~L^{-1}}$ & 15.56 & 11.88 & 0.04 \\
+Total carbon (TC) & $\mathrm{mg~L^{-1}}$ & 41.11 & 33.03 & 9.12 \\
+Total nitrogen (TN) & $\mathrm{mg~L^{-1}}$ & 168.20 & 193.50 & 6.22 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{\textbf{Solid-phase elemental composition of sediment, shoreline soil, and salt-crust samples from Site~59 and Site~60 determined by WDXRF and elemental analyzer.} Values are expressed in $\mathrm{g~kg^{-1}}$ dry weight; dashes denote concentrations below the detection limit.}
+\label{tab:S3}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+Parameter & Unit & \texttt{59-MR-MD1} & \texttt{59-MR-MD2} & \texttt{60-MR-MD2} & \texttt{59-MR-SR1} & \texttt{59-MR-SR1-crystal} \\
+\midrule
+pH & -- & 7.49 & 7.62 & 7.69 & 7.45 & -- \\
+Color & -- & Brown & Brown & Gray & Brown & White \\
+$\mathrm{Si}$ & $\mathrm{g~kg^{-1}}$ & 209.00 & 183.00 & 441.00 & 191.00 & 163.00 \\
+$\mathrm{Ca}$ & $\mathrm{g~kg^{-1}}$ & 94.20 & 99.80 & 2.13 & 60.00 & 7.83 \\
+$\mathrm{Na}$ & $\mathrm{g~kg^{-1}}$ & 46.90 & 41.80 & 6.60 & 157.00 & 255.00 \\
+$\mathrm{Cl}$ & $\mathrm{g~kg^{-1}}$ & 29.00 & 34.40 & 3.10 & 150.00 & 270.80 \\
+$\mathrm{S}$ & $\mathrm{g~kg^{-1}}$ & 37.20 & 89.20 & 2.22 & 3.27 & 2.09 \\
+$\mathrm{Mg}$ & $\mathrm{g~kg^{-1}}$ & 43.90 & 14.30 & 5.88 & 14.80 & 2.00 \\
+$\mathrm{Al}$ & $\mathrm{g~kg^{-1}}$ & 17.40 & 5.58 & 7.96 & 13.40 & 1.10 \\
+$\mathrm{K}$ & $\mathrm{g~kg^{-1}}$ & 8.08 & 4.83 & 4.80 & 10.60 & 2.85 \\
+$\mathrm{Fe}$ & $\mathrm{g~kg^{-1}}$ & 8.18 & 2.87 & 1.01 & 4.89 & 0.33 \\
+$\mathrm{Ti}$ & $\mathrm{g~kg^{-1}}$ & 1.82 & 0.48 & 0.19 & 0.84 & 0.08 \\
+$\mathrm{Sr}$ & $\mathrm{g~kg^{-1}}$ & 0.804 & 0.786 & 0.040 & 0.248 & 0.030 \\
+$\mathrm{P}$ & $\mathrm{g~kg^{-1}}$ & 0.25 & -- & 0.06 & 0.16 & 0.09 \\
+$\mathrm{Zr}$ & $\mathrm{g~kg^{-1}}$ & 0.238 & 0.066 & 0.020 & 0.070 & -- \\
+$\mathrm{Cr}$ & $\mathrm{g~kg^{-1}}$ & 0.23 & 0.22 & -- & 0.12 & -- \\
+$\mathrm{Mn}$ & $\mathrm{g~kg^{-1}}$ & 0.18 & -- & -- & -- & -- \\
+$\mathrm{Sc}$ & $\mathrm{g~kg^{-1}}$ & 0.17 & -- & 0.04 & -- & 0.02 \\
+$\mathrm{Cu}$ & $\mathrm{g~kg^{-1}}$ & 0.08 & 0.06 & 0.04 & 0.06 & -- \\
+$\mathrm{Ni}$ & $\mathrm{g~kg^{-1}}$ & -- & 0.05 & -- & -- & -- \\
+$\mathrm{Ba}$ & $\mathrm{g~kg^{-1}}$ & -- & -- & -- & -- & 1.50 \\
+Total carbon & $\mathrm{g~kg^{-1}}$ & 9.90 & 2.70 & 0.21 & 0.41 & -- \\
+Total nitrogen & $\mathrm{g~kg^{-1}}$ & 0.08 & 0.14 & 0.04 & 11.40\textsuperscript{a} & -- \\
+\bottomrule
+\multicolumn{7}{l}{\footnotesize \textsuperscript{a}Dry-combustion CHNS elemental analyzer measurement on the evaporite-rich shoreline soil (\texttt{59-MR-SR1}; $157~\mathrm{g~kg^{-1}}$ $\mathrm{Na}$, $150~\mathrm{g~kg^{-1}}$ $\mathrm{Cl}$), consistent with the high dissolved total nitrogen ($168.2$--$193.5~\mathrm{mg~L^{-1}}$) in the adjacent Pond~1/Pond~2 brines.}
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{\textbf{Summary of NASA POWER daily precipitation records ($20.7061^{\circ}\,\mathrm{N}$, $54.7259^{\circ}\,\mathrm{E}$) over the 31 days preceding sampling (18 February to 20 March 2023).} Dates with nonzero MERRA-2 (\texttt{PRECTOTCORR}) or IMERG (\texttt{IMERG\_PRECTOT}) precipitation are listed alongside the 31-day cumulative total and daily mean.}
+\label{tab:S4}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+Date (2023) & Day of year & MERRA-2 \texttt{PRECTOTCORR} ($\mathrm{mm~d^{-1}}$) & \texttt{IMERG\_PRECTOT} ($\mathrm{mm~d^{-1}}$) \\
+\midrule
+2023-02-21 & 52 & 0.06 & 0.00 \\
+2023-02-24 & 55 & 0.02 & 0.00 \\
+2023-02-25 & 56 & 0.05 & 0.00 \\
+2023-03-01 & 60 & 0.06 & 0.00 \\
+2023-03-03 & 62 & 0.06 & 0.00 \\
+2023-03-10 & 69 & 0.00 & 0.04 \\
+2023-03-11 & 70 & 0.00 & 0.12 \\
+2023-03-13 & 72 & 0.00 & 0.42 \\
+2023-03-14 & 73 & 0.00 & 0.11 \\
+2023-03-15 & 74 & 0.00 & 0.03 \\
+2023-03-19 & 78 & 0.66 & 0.00 \\
+2023-03-20 & 79 & 0.02 & 0.00 \\
+All other 19 days & -- & 0.00 & 0.00 \\
+\midrule
+31-day cumulative total & -- & 0.93 & 0.72 \\
+31-day daily mean & -- & 0.031 & 0.024 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Alpha-diversity metrics and non-chimeric DADA2 read counts for the eight environmental 16S rRNA V3--V4 amplicon libraries.}}
+\label{tab:S5}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllrrrrr}
+\toprule
+Sample ID & Site & Microhabitat & Shannon ($\ln$) & Simpson & Chao1 & ASV richness & Non-chimeric reads \\
+\midrule
+\texttt{59-MR-WR1} & Site~59 & Surface water & 2.170 & 0.797 & 925.23 & 694 & 214,196 \\
+\texttt{59-MR-WR2} & Site~59 & Surface water & 2.480 & 0.846 & 661.00 & 653 & 1,688,424 \\
+\texttt{59-MR-MD1} & Site~59 & Sediment & 2.774 & 0.838 & 267.00 & 267 & 981,160 \\
+\texttt{59-MR-MD2} & Site~59 & Sediment & 4.530 & 0.974 & 641.00 & 641 & 1,016,662 \\
+\texttt{59-MR-SR1} & Site~59 & Shoreline soil & 8.566 & 0.998 & 12,056.21 & 11,779 & 768,748 \\
+\texttt{60-MR-WR1} & Site~60 & Surface water & 1.632 & 0.666 & 579.02 & 571 & 829,021 \\
+\texttt{60-MR-MD2} & Site~60 & Sediment & 2.332 & 0.834 & 516.06 & 491 & 1,033,498 \\
+\texttt{60-MR-BF1} & Site~60 & Biofilm & 4.105 & 0.920 & 615.00 & 614 & 1,033,681 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Summary of the single-colony bacterial isolates recovered across Site~59 and Site~60 and identified by full-length Sanger 16S rRNA gene sequencing.} The complete isolate-by-isolate inventory ($239$ purified colony records: $238$ bacterial isolates, of which $237$ were assigned to named bacterial genera and one matched an uncultured \textit{Agrobacterium} clone, plus one incidental fungal colony; colony morphology, isolation medium, BLASTN top hit, percent identity, and accession) is provided in Sheet \texttt{Table S6} of the accompanying Supplementary Data workbook.}
+\label{tab:S6}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrl}
+\toprule
+Site & Source microhabitat & Bacterial isolates ($n$) & Distinct Sanger genera ($n$) & Dominant cultivated genera (NCBI 16S BLASTN) \\
+\midrule
+Site~59 & Surface water (\texttt{WR1}, \texttt{WR2}) & 49 & 8 & \textit{Idiomarina}, \textit{Halomonas}, \textit{Salinivibrio}, \textit{Staphylococcus} \\
+Site~59 & Sediment (\texttt{MD1}, \texttt{MD2}) & 100\textsuperscript{a} & 15 & \textit{Halomonas}, \textit{Salinivibrio}, \textit{Bacillus}, \textit{Idiomarina} \\
+Site~59 & Shoreline soil (\texttt{SR1}) & 45 & 16 & \textit{Bacillus}, \textit{Metabacillus}, \textit{Sediminibacillus}, \textit{Priestia} \\
+Site~60 & Surface water (\texttt{WR1}) & 5 & 4 & \textit{Arthrobacter}, \textit{Pseudomonas}, \textit{Rhizobium}, \textit{Rheinheimera} \\
+Site~60 & Sediment (\texttt{MD2}) & 8\textsuperscript{b} & 4 & \textit{Rhizobium}, \textit{Rheinheimera}, \textit{Agrobacterium}, \textit{Pseudomonas} \\
+Site~60 & Biofilm (\texttt{BF1}) & 31 & 11 & \textit{Bacillus}, \textit{Rheinheimera}, \textit{Metabacillus}, \textit{Microbacterium} \\
+\midrule
+Total & All 8 samples & 238 (237 named) & 37\textsuperscript{c} & -- \\
+\bottomrule
+\multicolumn{5}{l}{\footnotesize \textsuperscript{a}Excludes one incidental fungal colony (\texttt{S2-R-59-MD2-10}, \textit{Parengyodontium album}, \texttt{MT626052.1}; $101$ total sediment colonies at Site~59 and $239$ total rows in Sheet \texttt{Table S6}).}\\
+\multicolumn{5}{l}{\footnotesize \textsuperscript{b}Includes seven isolates assigned to named bacterial genera and one isolate (\texttt{R-60-M-4}) matching an uncultured \textit{Agrobacterium} clone (\texttt{MK589206.1}).}\\
+\multicolumn{5}{l}{\footnotesize \textsuperscript{c}After harmonization of NCBI 16S taxon names to GTDB R226 taxonomy (Table~2 in the main text), single-colony isolation recovered $27$ bacterial genera across $4$ phyla at Site~59 and $22$ bacterial genera across $3$ phyla at Site~60.}
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Class-level summary of the 124 non-redundant single-colony isolate whole-genome sequences (WGS) in the desert aquatic catalog.} Full per-isolate assembly metrics (QUAST, BUSCO, CheckM/CheckM2 completeness and contamination, 16S rRNA match identity, and GTDB-Tk R226 classification, together with the 18 assemblies excluded for $<97\%$ Sanger-to-genome 16S identity or co-binned secondary organisms) are provided in Sheet \texttt{Table S7} of the Supplementary Data workbook, and one-to-one ENA BioSample, run, assembly, and \texttt{RAK-PR} species-cluster mappings \citep{rakpr} are provided in Table~S15.}
+\label{tab:S7}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+GTDB class & Site~59 ($n$) & Site~60 ($n$) & Total WGS ($n$) & Mean CheckM2 completeness ($\%$)\textsuperscript{a} & Median size ($\mathrm{Mb}$) & Unassigned species ($n$, $\%$) \\
+\midrule
+Bacilli & 45 & 17 & 62 & 99.98 (99.5) & 4.39 & 15 (24.2\%) \\
+Gammaproteobacteria & 43 & 9 & 52 & 99.98 (99.4) & 3.64 & 13 (25.0\%) \\
+Actinomycetes & 2 & 4 & 6 & 99.83 (99.5) & 3.92 & 3 (50.0\%) \\
+Alphaproteobacteria & 0 & 3 & 3 & 99.88 (96.8) & 4.74 & 3 (100.0\%) \\
+Bacteroidia & 1 & 0 & 1 & 100.00 (100.0) & 5.16 & 1 (100.0\%) \\
+\midrule
+Total / overall & 91 & 33 & 124 & 99.97 (99.4 CheckM / 98.1 EvalG) & 4.20 & 35 (28.2\%) \\
+\bottomrule
+\multicolumn{7}{l}{\footnotesize \textsuperscript{a}Values give mean CheckM2 v1.1.0 completeness across the 124 isolates (range $99.01$--$100.00\%$; mean contamination $0.41\%$), with mean CheckM v1 completeness from Sheet \texttt{Table S7} in parentheses; mean BV-BRC EvalG fine consistency across the 124 isolates is $98.1\%$.}
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Class-level summary of the 87 enrichment-derived metagenome-assembled genomes (MAGs) in the desert aquatic catalog.} Full per-MAG assembly and binning metadata (assembler, binner, CheckM2 completeness and contamination, contig count, $\mathrm{N50}$, 16S rRNA presence, and GTDB-Tk R226 classification, together with five low-quality bins excluded from the catalog) are provided in Sheet \texttt{Table S8} of the Supplementary Data workbook.}
+\label{tab:S8}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+GTDB class & Site~59 ($n$) & Site~60 ($n$) & Total MAGs ($n$) & Mean completeness ($\%$) & Median size ($\mathrm{Mb}$) & Unassigned species ($n$, $\%$) \\
+\midrule
+Alphaproteobacteria & 4 & 32 & 36 & 87.9 & 3.65 & 26 (72.2\%) \\
+Gammaproteobacteria & 22 & 9 & 31 & 93.4 & 4.25 & 20 (64.5\%) \\
+Bacteroidia & 7 & 1 & 8 & 89.0 & 3.78 & 8 (100.0\%) \\
+Bacilli & 5 & 2 & 7 & 92.9 & 4.33 & 4 (57.1\%) \\
+Bradymonadia & 1 & 1 & 2 & 77.7 & 5.28 & 2 (100.0\%) \\
+Rhodothermia & 1 & 1 & 2 & 95.3 & 4.59 & 2 (100.0\%) \\
+Actinomycetes & 0 & 1 & 1 & 85.6 & 2.62 & 1 (100.0\%) \\
+\midrule
+Total / overall & 40 & 47 & 87 & 90.3 & 3.96 & 63 (72.4\%) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Summary of the 1,538 biosynthetic gene cluster (BGC) regions predicted by antiSMASH v8.0.2 across the 211 catalog genomes.} Both the primary region-level classification ($1{,}538$ distinct regions, $312$ [$20.3\%$] with MIBiG KnownClusterBlast similarity matches) and the curated product-class assignments in Sheet \texttt{Table S9} of the Supplementary Data workbook ($1{,}132$ curated product-class counts across cols~9--32, $318$ colored high/medium-similarity functional assignments, plus $478$ relaxed-type occurrences across cols~33--37) are shown.}
+\label{tab:S9}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Broad BGC category & Primary regions ($n$) & Share ($\%$) & Sheet S9 curated / total ($n$)\textsuperscript{a} & Sheet S9 MIBiG match ($n$, $\%$ of curated)\textsuperscript{b} & Primary MIBiG match ($n$, $\%$) & Dominant host class \\
+\midrule
+Terpene & 400 & 26.0 & 188 / 427 & 27 (14.4\% / 6.3\% total) & 15 (3.8\%) & Bacilli ($46.2\%$) \\
+RiPP & 341 & 22.2 & 141 / 351 & 45 (31.9\% / 12.8\% total) & 48 (14.1\%) & Bacilli ($44.0\%$) \\
+Metallophore \& CDPS & 150 & 9.8 & 171 / 171 & 121 (70.8\%) & 47 (31.3\%)\textsuperscript{c} & Bacilli / Gammaproteobacteria \\
+PKS & 133 & 8.6 & 132 / 139 & 4 (3.0\% / 2.9\% total) & 3 (2.3\%) & Gammaproteobacteria / Actinomycetes \\
+$\beta$-lactone & 90 & 5.9 & 91 / 91 & 8 (8.8\%) & 8 (8.9\%) & Gammaproteobacteria ($50.0\%$) \\
+Ectoine & 87 & 5.7 & 87 / 87 & 71 (81.6\%) & 71 (81.6\%) & Gammaproteobacteria ($58.6\%$) \\
+NRPS & 84 & 5.5 & 67 / 89 & 38 (56.7\% / 42.7\% total) & 16 (19.0\%) & Bacilli / Alphaproteobacteria \\
+Signaling \& cofactor & 82 & 5.3 & 94 / 94 & 0 (0.0\%) & 20 (24.4\%) & Alphaproteobacteria \\
+Other / hybrid categories & 171 & 11.1 & 161 / 161 & 4 (2.5\%)\textsuperscript{d} & 84 (49.1\%) & Mixed \\
+\midrule
+Total & 1,538 & 100.0 & 1,132 / 1,610 & 318 (28.1\% / 19.8\% total) & 312 (20.3\%) & -- \\
+\bottomrule
+\multicolumn{7}{l}{\footnotesize \textsuperscript{a}In Sheet \texttt{Table S9}, multi-cluster regions are tallied under each constituent product class ($1{,}132$ curated product occurrences across cols~9--32 plus $478$ relaxed-type occurrences [\texttt{terpene-precursor}, $239$; \texttt{RiPP-like}, $180$; \texttt{RRE-containing}, $30$; \texttt{NRPS-like}, $22$; \texttt{PKS-like}, $7$] across cols~33--37).}\\
+\multicolumn{7}{l}{\footnotesize \textsuperscript{b}Colored cells in Sheet \texttt{Table S9} counting high- and medium-similarity antiSMASH KnownClusterBlast functional assignments ($318$ total colored occurrences across cols~9--32).}\\
+\multicolumn{7}{l}{\footnotesize \textsuperscript{c}In the primary region table, $47/150$ ($31.3\%$) matched strict MIBiG siderophore entries ($104/151$ [$68.9\%$] for \texttt{Metallophore} and $17/20$ [$85.0\%$] for \texttt{CDPS} in Sheet \texttt{Table S9} when partial opine/nicotianamine-like metallophore matches are included).}\\
+\multicolumn{7}{l}{\footnotesize \textsuperscript{d}In Sheet \texttt{Table S9}, $15$ \texttt{NRPS-betalactone hybrid}, $16$ \texttt{PKS-NRPS hybrid}, $18$ \texttt{Other}, $3$ \texttt{NAPAA}, and $2$ \texttt{APE} matches are also colored ($58$ occurrences, included in the $318$ total; in the primary 1,538-region summary, $84/171$ [$49.1\%$] of hybrid/other regions had a MIBiG match, yielding exactly $15+48+47+3+8+71+16+20+84 = 312$ [$20.3\%$] matched regions).}
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Taxonomic and provenance breakdown of the 211 genomes and 122 dereplicated species-level genome clusters (SGCs) in the BV-BRC functional matrix.} The full $211\times 619$ genome-by-subsystem presence--absence matrix ($14$ metadata columns plus $619$ BV-BRC subsystem columns) is provided in Sheet \texttt{Table S10} of the Supplementary Data workbook.}
+\label{tab:S10}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+GTDB class & Genomes ($n$) & Site~59 ($n$) & Site~60 ($n$) & SGCs ($n$) & WGS-only SGCs & MAG-only SGCs & Both SGCs \\
+\midrule
+Gammaproteobacteria & 83 & 65 & 18 & 33 & 11 (33.3\%) & 13 (39.4\%) & 9 (27.3\%) \\
+Bacilli & 69 & 50 & 19 & 42 & 37 (88.1\%) & 4 (9.5\%) & 1 (2.4\%) \\
+Alphaproteobacteria & 39 & 4 & 35 & 30 & 0 (0.0\%) & 28 (93.3\%) & 2 (6.7\%) \\
+Bacteroidia & 9 & 8 & 1 & 7 & 1 (14.3\%) & 6 (85.7\%) & 0 (0.0\%) \\
+Actinomycetes & 7 & 2 & 5 & 6 & 5 (83.3\%) & 1 (16.7\%) & 0 (0.0\%) \\
+Bradymonadia & 2 & 1 & 1 & 2 & 0 (0.0\%) & 2 (100.0\%) & 0 (0.0\%) \\
+Rhodothermia & 2 & 1 & 1 & 2 & 0 (0.0\%) & 2 (100.0\%) & 0 (0.0\%) \\
+\midrule
+Total & 211 & 131 & 80 & 122 & 54 (44.3\%) & 56 (45.9\%) & 12 (9.8\%) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Top site-exclusive and site-enriched BV-BRC functional subsystems across the Site~59 ($n=131$) and Site~60 ($n=80$) genome catalogs.} Gene load denotes total subsystem gene count divided by the number of catalog genomes at that site. All $619$ evaluated subsystems ($534$ shared, $50$ Site~59-exclusive, and $35$ Site~60-exclusive) are provided in Sheet \texttt{Table S11} of the Supplementary Data workbook.}
+\label{tab:S11}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+Subsystem name & Site membership & Site~59 genes & Site~60 genes & Site~59 load & Site~60 load \\
+\midrule
+DNA repair, bacterial UmuCD system & Site~59 only & 242 & 0 & 1.847 & 0.000 \\
+Possible DNA repair related cluster & Site~59 only & 98 & 0 & 0.748 & 0.000 \\
+Mevalonate metabolic pathway & Site~59 only & 78 & 0 & 0.595 & 0.000 \\
+MukBEF chromosome condensation & Site~59 only & 70 & 0 & 0.534 & 0.000 \\
+Tripartite multidrug efflux (RND type, AcrAB-TolC) & Site~59 only & 60 & 0 & 0.458 & 0.000 \\
+Anaerobic glycerol-3-phosphate dehydrogenase & Site~59 only & 42 & 0 & 0.321 & 0.000 \\
+Oxaloacetate decarboxylase $\mathrm{Na^{+}}$ pump & Both sites & 157 & 9 & 1.198 & 0.113 \\
+Siderophore aerobactin & Both sites & 181 & 15 & 1.382 & 0.188 \\
+Conjugative transfer & Site~60 only & 0 & 201 & 0.000 & 2.513 \\
+Sox thiosulfate oxidation system & Site~60 only & 0 & 168 & 0.000 & 2.100 \\
+Type~IV secretion and conjugative transfer & Site~60 only & 0 & 161 & 0.000 & 2.013 \\
+Plasmid replication & Site~60 only & 0 & 104 & 0.000 & 1.300 \\
+Lysine fermentation & Site~60 only & 0 & 16 & 0.000 & 0.200 \\
+Benzoyl-CoA anaerobic aromatic pathway & Site~60 only & 0 & 12 & 0.000 & 0.150 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Phylogenetic dispersion (Fritz--Purvis $D$), ordinary binomial logistic regression (\texttt{glm}), and phylogenetic logistic regression (\texttt{phyloglm}) across twelve ecological traits in the primary 211-genome run and the complete-case sensitivity fits ($n=210$ for model-derived traits).} Site~59 ($n=131$) is the reference level; positive coefficients indicate higher prevalence at Site~60 ($n=80$). $P_{\mathrm{random}} < 0.001$ ($1{,}000$ permutations) for all eleven testable traits. In the complete-case sensitivity fits (R v4.5.0, seed \texttt{20261012}), isolate \texttt{MR59-10} was masked to \texttt{NA} ($n=210$) for the five metabolic-model-derived traits and assigned to \texttt{Actinomycetes} per GTDB R226.}
+\label{tab:S12}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+ & & & & & & & & \multicolumn{2}{c}{Primary ($n=211$)} & \multicolumn{3}{c}{Complete-case rerun (seed 20261012)} \\
+\cmidrule(lr){9-10}\cmidrule(lr){11-13}
+Trait & S59 prev & S60 prev & $n_{\mathrm{pos}}$ & $D$ & $P_{\mathrm{Brownian}}$ & \texttt{glm} coef & \texttt{glm} $P$ & \texttt{phyloglm} coef & \texttt{phyloglm} $P$ & $n_{\mathrm{obs}}$ & \texttt{phyloglm} coef & \texttt{phyloglm} $P$ ($q_{\mathrm{finite}}$) \\
+\midrule
+\texttt{t4ss\_conj} (\textit{virB4/virD4}) & 0.023 & 0.175 & 17 & 0.501 & 0.004 & 2.203 & $7.56\times 10^{-4}$ & 1.398 & 0.0131 & 211 & 1.398 & 0.0131 (0.144) \\
+\texttt{umuC\_tls} (Pol~V \textit{umuC}) & 0.244 & 0.000 & 32 & $-0.255$ & 0.945 & $-18.437$ & 0.988 & $-3.220$ & 0.1840 & 211 & $-3.220$ & 0.1837 (1.000) \\
+\texttt{hyd\_nife} ($\mathrm{[NiFe]}$-H\textsubscript{2}ase) & 0.153 & 0.362 & 49 & 0.260 & 0.027 & 1.149 & $6.32\times 10^{-4}$ & 0.165 & 0.5130 & 210 & 0.165 & 0.5152 (1.000) \\
+\texttt{kdp\_potassium} (\textit{kdpB}) & 0.053 & 0.400 & 39 & 0.132 & 0.175 & 2.469 & $4.26\times 10^{-8}$ & 0.187 & 0.5500 & 211 & 0.192 & 0.5439 (1.000) \\
+\texttt{nir\_denit} (\textit{nirK/nirS}) & 0.260 & 0.200 & 50 & 0.280 & 0.014 & $-0.338$ & 0.325 & 0.114 & 0.6950 & 211 & 0.114 & 0.6949 (1.000) \\
+\texttt{sox\_thiosulf} (Sox model) & 0.466 & 0.412 & 94 (93)\textsuperscript{a} & 0.141 & 0.103 & $-0.216$ & 0.451 & $-0.063$ & 0.7840 & 210 & $-0.062$ & 0.7889 (1.000) \\
+\texttt{ectoine} (\textit{ectC}) & 0.473 & 0.225 & 80 & $-0.029$ & 0.621 & $-1.130$ & $4.12\times 10^{-4}$ & $-0.001$ & 0.9950 & 211 & $-0.001$ & 0.9947 (1.000) \\
+\texttt{nif\_nitrogenase} (model) & 0.000 & 0.037 & 3 & $-1.558$ & 0.993 & 18.321 & 0.994 & $-0.001$ & 0.9980 & 210 & $0.000$ & 0.9999 (1.000) \\
+\texttt{cysteate} (FBA flux) & 0.290 & 0.075 & 44 & 0.191 & 0.076 & $-1.617$ & $5.21\times 10^{-4}$ & 0.000 & 1.0000 & 210 & $0.000$ & 0.9991 (1.000) \\
+\texttt{taurine\_dox} (\textit{tauD}) & 0.031 & 0.037 & 7 & $-0.038$ & 0.561 & 0.213 & 0.784 & 0.000 & 1.0000 & 211 & $0.000$ & 0.9995 (1.000) \\
+\texttt{rubisco\_cbb} (CBB flux) & 0.000 & 0.075 & 6 & $-0.571$ & 0.913 & 19.054 & 0.994 & -- & -- & 210 & $0.000$\textsuperscript{b} & 0.9995\textsuperscript{b} (1.000) \\
+\texttt{dsrAB} (\textit{dsrA/dsrB}) & 0.000 & 0.013 & 1 & -- & -- & -- & -- & -- & -- & 211 & -- & -- \\
+\bottomrule
+\multicolumn{13}{l}{\footnotesize \textsuperscript{a}In the complete-case rerun with \texttt{MR59-10} masked ($n=210$), \texttt{sox\_thiosulf} has $93$ positive genomes ($60/130 = 0.462$ at Site~59).}\\
+\multicolumn{13}{l}{\footnotesize \textsuperscript{b}Reached the linear-predictor boundary (\texttt{btol = 50}) under complete site separation; Benjamini--Hochberg $q$ for \texttt{t4ss\_conj} is $0.131$ across the $10$ converged fits, $0.144$ across all $11$ finite fits, and $0.157$ across all $12$ planned tests.}
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{\textbf{Coverage and community metabolic resource overlap (MRO) across the site-by-microhabitat subcommunities evaluated with SMETANA.}}
+\label{tab:S13}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+Community group & Available models ($n$) & Growth-scored models ($n$) & Metabolic resource overlap (MRO) \\
+\midrule
+Site~59 salt-crust soil & 12 & 12 & 0.786 \\
+Site~59 sediment & 61 & 60 & 0.752 \\
+Site~59 shoreline soil & 30 & 26 & 0.861 \\
+Site~59 surface water & 27 & 27 & 0.764 \\
+Site~60 biofilm & 45 & 41 & 0.773 \\
+Site~60 sediment & 25 & 25 & 0.763 \\
+Site~60 surface water & 9 & 9 & 0.777 \\
+Site~60 \texttt{MR60-7} (singleton group) & 1 & 0 & Excluded (singleton) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Sequence and structure annotation counts and amino-acid length distributions across the 90\%-identity protein-family representatives of the Isolate WGS ($243{,}591$ families) and Enrichment MAG ($255{,}763$ families) datasets.} In the Isolate WGS catalog, the complete Foldseek target table ($105{,}064$ AFDB50 targets) covers $157{,}024$ query families; in the Enrichment MAG catalog, sequence homology evaluated all $255{,}763$ families ($93{,}855$ [$36.69\%$] matched, $161{,}908$ [$63.31\%$] unmatched by sequence), whereas the archived MAG Foldseek table is a singleton-filtered export retaining $337$ single-query target rows.}
+\label{tab:S14}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+Dataset source & Annotation category & Families ($n$) & Share of dataset ($\%$) & Median length ($\mathrm{aa}$) & Families $<100~\mathrm{aa}$ ($n$, $\%$) \\
+\midrule
+Isolate WGS & Both sequence and structure & 114,134 & 46.85 & -- & -- \\
+Isolate WGS & Structure only (AFDB50, complete export) & 42,890 & 17.61 & 275 & 2,966 (6.9\%) \\
+Isolate WGS & Sequence only (Swiss-Prot) & 26,152 & 10.74 & -- & -- \\
+Isolate WGS & Unannotated (neither modality) & 60,415 & 24.80 & 218 & 13,350 (22.1\%) \\
+\midrule
+Enrichment MAG & Both sequence and structure (singleton export)\textsuperscript{a} & 31 & 0.01 & -- & -- \\
+Enrichment MAG & Structure only (AFDB50, singleton export)\textsuperscript{a} & 306 & 0.12 & 199 & 38 (12.4\%) \\
+Enrichment MAG & Sequence only (Swiss-Prot) & 93,824 & 36.68 & -- & -- \\
+Enrichment MAG & Unannotated in archived outputs\textsuperscript{a} & 161,602 & 63.18 & 237 & 23,215 (14.4\%) \\
+\bottomrule
+\multicolumn{6}{l}{\footnotesize \textsuperscript{a}In the MAG catalog, $93{,}855$ ($36.69\%$) families matched UniProtKB/Swiss-Prot by sequence and $161{,}908$ ($63.31\%$) lacked a sequence match; subtracting the $306$ structure-only rows in the 337-row singleton Foldseek export leaves $161{,}602$ ($63.18\%$) unannotated in the archived FASTA outputs.}
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Reconciliation between the 211-genome Rub' al-Khali aquatic catalog analyzed in this study and the 722-genome Rub' al-Khali Pangenome Reference (\texttt{RAK-PR}; ENA study \texttt{PRJEB111735}) \citep{rakpr}.} Isolate-level BioSample, sequencing run, assembly accession, quality tier, \texttt{GUNC} status, and \texttt{dRep} species-cluster (\texttt{SC\_001}--\texttt{SC\_171}) mappings for all 124 single-colony isolate genomes are provided in Sheet \texttt{Table S15} of the Supplementary Data workbook.}
+\label{tab:S15}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrll}
+\toprule
+Cultivation track & Subset / provenance category & This study ($n$) & \texttt{RAK-PR} catalog ($n$) & Primary assembler & ENA accession scope (\texttt{PRJEB111735}) \\
+\midrule
+Pure-culture isolation (Sites~59 \& 60) & Matched HQ/MQ isolates in \texttt{RAK-PR} ($66$ \texttt{SC} clusters; $46$ reps) & 109 & 113\textsuperscript{a} & \texttt{Flye} v2.9.5 / \texttt{hifiasm} v0.25.0 & \texttt{ERS29724490}--\texttt{ERS29724620}; \texttt{ERR17154654}--\texttt{ERR17155607}; \texttt{GCA\_983227225}--\texttt{GCA\_988224615}; \texttt{ERZ29433199}--\texttt{ERZ29440517} \\
+Pure-culture isolation (Sites~59 \& 60) & Matched ENA isolates passing \texttt{Flye} QC (\texttt{LQ} unbinned in \texttt{RAK-PR}) & 4 & 0\textsuperscript{b} & \texttt{Flye} v2.9.5 (\texttt{--nano-hq}) & \texttt{ERS29724494}, \texttt{ERS29724495}, \texttt{ERS29724517}, \texttt{ERS29724581}; \texttt{ERZ29433147}, \texttt{ERZ29433152}, \texttt{ERZ29433238}, \texttt{ERZ29433408} \\
+Pure-culture isolation (Sites~59 \& 60) & Additional Sanger-verified PromethION runs (\texttt{09\_MR59-20}, \texttt{rh02}--\texttt{rh16}) & 11 & 0 & \texttt{Flye} v2.9.5 (\texttt{--nano-hq}) & \texttt{MR59-20}, \texttt{MR59-110}--\texttt{MR59-113}, \texttt{MR59-116}, \texttt{MR60-31}--\texttt{MR60-33}, \texttt{MR60-35}, \texttt{MR60-36} (Zenodo deposit) \\
+Pure-culture isolation (Sites~59 \& 60) & GridION pilot \& non-focal pure-culture records in \texttt{RAK-PR} & 0 & 18\textsuperscript{c} & \texttt{hifiasm} v0.25.0 (\texttt{--ont}) & \texttt{ERR17154684}--\texttt{ERR17155724}; \texttt{GCA\_983254105}--\texttt{GCA\_988224635}; \texttt{ERZ29440499}--\texttt{ERZ29440578} \\
+\midrule
+Low-nutrient aquatic enrichment (Sites~59 \& 60) & Habitat-mimicking \texttt{HPEM}, \texttt{SSEM}, and \texttt{OEM} consortia (9 libraries) & 87 & 0 & \texttt{Flye} (\texttt{--meta}) + \texttt{metaMDBG} & Site~59 ($n=40$ MAGs) and Site~60 ($n=47$ MAGs) (Zenodo deposit) \\
+Selective M9/LB enrichment (Sites~41 \& 60) & Carbon-, hydrocarbon-, aromatic-, and $\mathrm{NaCl}$-amended enrichments \citep{enrichmentpaper} & 0 & 520 & \texttt{Flye} v2.9.5 (\texttt{--meta}) & \texttt{ERS29724651}--\texttt{ERS29724784}; \texttt{ERR17153103}--\texttt{ERR17156130}; \texttt{GCA\_983228455}--\texttt{GCA\_983751635}; \texttt{ERZ29431745}--\texttt{ERZ29440574} \\
+Thermophilic isolation (Sites~54, 55, \& 56) & Expedition Trip~5 ($50~^{\circ}\mathrm{C}$) thermophilic pure cultures & 0 & 71 & \texttt{hifiasm} v0.25.0 (\texttt{--ont}) & \texttt{ERS29724805}--\texttt{ERS29724876}; \texttt{ERR17155628}--\texttt{ERR17155962}; \texttt{GCA\_983235965}--\texttt{GCA\_988224665}; \texttt{ERZ29440170}--\texttt{ERZ29440576} \\
+\midrule
+Total cataloged genomes & All tracks combined & 211 & 722 & -- & $122$ aquatic SGCs (this study); $171$ \texttt{RAK-PR} \texttt{SC} clusters \\
+\bottomrule
+\multicolumn{6}{l}{\footnotesize \textsuperscript{a}Four pure-culture libraries (\texttt{MR59-10}, \texttt{MR59-67}, \texttt{MR59-70}, and \texttt{MR60-1}) yielded two co-binned genomes each in \texttt{RAK-PR} ($109$ isolates $= 113$ \texttt{RAK-PR} catalog rows across $65$ primary and $1$ co-binned \texttt{SC} cluster).}\\
+\multicolumn{6}{l}{\footnotesize \textsuperscript{b}Accessioned in ENA (\texttt{MR59-30}: \texttt{ERS29724517}/\texttt{ERR17154687}/\texttt{ERZ29433238}; \texttt{MR59-94}: \texttt{ERS29724581}/\texttt{ERR17155510}/\texttt{ERZ29433408}; \texttt{MR59-102}: \texttt{ERS29724494}/\texttt{ERR17154656}/\texttt{ERZ29433147}; \texttt{MR59-103}: \texttt{ERS29724495}/\texttt{ERR17154657}/\texttt{ERZ29433152}) with \texttt{Flye} CheckM2 completeness $99.96$--$100.00\%$ and contamination $0.00$--$0.11\%$.}\\
+\multicolumn{6}{l}{\footnotesize \textsuperscript{c}Comprises $18$ HQ/MQ \texttt{RAK-PR} catalog rows across $17$ cultures ($12$ PromethION cultures excluded here for $<97\%$ Sanger-to-assembly 16S identity [Table~S7], $1$ replicate sub-colony \texttt{MR59-63-2}, and $4$ GridION pilot cultures \texttt{sample11}, \texttt{sample12}, \texttt{sample14} [2 bins], and \texttt{sample31}), plus $1$ QC-excluded pure-culture record (\texttt{MR59-59}, \texttt{ERS29724546}/\texttt{ERZ29433229}).}
+\end{tabular}%
+}
+\end{table}
+
