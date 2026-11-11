@@ -1,22 +1,23 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --partition=batch
 #SBATCH --job-name=osmo_kraken
 #SBATCH --time=6:00:00
 #SBATCH --cpus-per-task=32
 #SBATCH --mem=64G
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/02_salinity/logs/kraken_%j.out
-#SBATCH --error=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/02_salinity/logs/kraken_%j.err
+#SBATCH --output=logs/kraken_%j.out
+#SBATCH --error=logs/kraken_%j.err
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
+: "${IBEX_SCRATCH:?set IBEX_SCRATCH; see analyses-ibex/env.example.sh}"
 
 set -euo pipefail
 module load kraken2/2.1.3/gnu-12.2.0
 module load bracken/2.8
 
-BASE=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/02_salinity
-DB=/ibex/scratch/projects/c2014/lizard/kraken_standard_db
+BASE=${EQ_WORK_DIR}/02_salinity
+DB=${IBEX_SCRATCH}/lizard/kraken_standard_db
 OUT=$BASE/kraken
 mkdir -p $OUT
-CULT=/ibex/scratch/projects/c2014/EmptyQuarter_Data/processed/sequencing-results/cultures
+CULT=${IBEX_SCRATCH}/EmptyQuarter_Data/processed/sequencing-results/cultures
 
 declare -A R
 R[70]=$CULT/08_59-SR1-70/fastq/08_59-SR1-70.fastq.gz

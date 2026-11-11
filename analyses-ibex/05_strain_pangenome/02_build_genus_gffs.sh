@@ -1,11 +1,13 @@
 #!/bin/bash
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
+: "${IBEX_SCRATCH:?set IBEX_SCRATCH; see analyses-ibex/env.example.sh}"
 # Assemble per-genus GFF directories from WGS prokka outputs + freshly annotated MAG prokka outputs.
 # GFFs are copied (roary mangles names internally; copy to <genome>.gff so roary labels strains by genome id).
 set -euo pipefail
-CW=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/crosswalk.tsv
-WGS_PROK=/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/WGS_assembly_data_final/prokka
-MAG_PROK=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/05_strain_pangenome/mag_prokka
-BASE=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/05_strain_pangenome
+CW=${EQ_WORK_DIR}/00_crosswalk/crosswalk.tsv
+WGS_PROK=${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/WGS_assembly_data_final/prokka
+MAG_PROK=${EQ_WORK_DIR}/05_strain_pangenome/mag_prokka
+BASE=${EQ_WORK_DIR}/05_strain_pangenome
 
 missing=0
 while IFS=$'\t' read -r key genome src site genus; do

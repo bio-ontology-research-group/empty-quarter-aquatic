@@ -1,0 +1,59 @@
+{
+ "rebuilt_lg_gamma": {
+  "n_finite_primary": 11,
+  "four_lose_site_effect": "yes",
+  "only_t4ss_nominal": "yes",
+  "all_Prandom_lt_0_001": "yes",
+  "phyloglm_p": {
+   "umuC_tls": 0.184,
+   "ectoine": 0.995,
+   "kdp_potassium": 0.544,
+   "cysteate": 1.0,
+   "taurine_dox": 1.0,
+   "sox_thiosulf": 0.784,
+   "nif_nitrogenase": 1.0,
+   "rubisco_cbb": 1.0,
+   "hyd_nife": 0.513,
+   "t4ss_conj": 0.0131,
+   "nir_denit": 0.695
+  }
+ },
+ "rebuilt_wag_cat": {
+  "n_finite_primary": 11,
+  "four_lose_site_effect": "yes",
+  "only_t4ss_nominal": "yes",
+  "all_Prandom_lt_0_001": "yes",
+  "phyloglm_p": {
+   "umuC_tls": 0.184,
+   "ectoine": 1.0,
+   "kdp_potassium": 0.563,
+   "cysteate": 0.998,
+   "taurine_dox": 1.0,
+   "sox_thiosulf": 0.783,
+   "nif_nitrogenase": 1.0,
+   "rubisco_cbb": 1.0,
+   "hyd_nife": 0.516,
+   "t4ss_conj": 0.0204,
+   "nir_denit": 0.69
+  }
+ },
+ "shipped_tree": {
+  "n_finite_primary": 11,
+  "four_lose_site_effect": "yes",
+  "only_t4ss_nominal": "yes",
+  "all_Prandom_lt_0_001": "yes",
+  "phyloglm_p": {
+   "umuC_tls": 0.184,
+   "ectoine": 0.995,
+   "kdp_potassium": 0.544,
+   "cysteate": 1.0,
+   "taurine_dox": 1.0,
+   "sox_thiosulf": 0.784,
+   "nif_nitrogenase": 1.0,
+   "rubisco_cbb": 1.0,
+   "hyd_nife": 0.513,
+   "t4ss_conj": 0.0131,
+   "nir_denit": 0.695
+  }
+ }
+}

@@ -164,7 +164,7 @@ mobility machinery rather than on defensome expansion.
 
 ## Files
 
-On IBEX: `/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/13_mobilome_contrast/`
+On IBEX: `${EQ_WORK_DIR}/13_mobilome_contrast/`
 (`per_genome_metrics.tsv`, `stats_results.tsv`, `type_composition.tsv`, `group_summary.tsv`,
 `metadata.tsv`, `tasks.tsv`, `df_out/`, `cc_out/`, `scripts/`).
 Mirrored locally in this directory. Scan run as array job 47821014 with `scripts/run_mobilome.sbatch`.

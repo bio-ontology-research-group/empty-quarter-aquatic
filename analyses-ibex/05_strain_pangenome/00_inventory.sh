@@ -1,11 +1,13 @@
 #!/bin/bash
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
+: "${IBEX_SCRATCH:?set IBEX_SCRATCH; see analyses-ibex/env.example.sh}"
 # Inventory: for each target-genus genome, check prokka GFF and assembly fasta availability.
 set -euo pipefail
-CW=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/crosswalk.tsv
-PROK=/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/WGS_assembly_data_final/prokka
-WFA=/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/WGS_assembly_data_final/assembly_fasta
-MFA=/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/EQ_MAG_TN_updated/MAG_assembly_fasta
-OUT=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/05_strain_pangenome
+CW=${EQ_WORK_DIR}/00_crosswalk/crosswalk.tsv
+PROK=${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/WGS_assembly_data_final/prokka
+WFA=${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/WGS_assembly_data_final/assembly_fasta
+MFA=${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/EQ_MAG_TN_updated/MAG_assembly_fasta
+OUT=${EQ_WORK_DIR}/05_strain_pangenome
 mkdir -p "$OUT"
 
 awk -F'\t' 'NR>1 && ($7 ~ /^Salinivibrio/||$7 ~ /^Halomonas/||$7 ~ /^Vreelandella/||$7 ~ /^Idiomarina/||$7 ~ /^Marinobacter/){

@@ -1,0 +1,260 @@
+id	quantity	location	manuscript	original	reproduced	status	tolerance	original_vs_manuscript	note
+qc_pass	genomes passing CheckM2 completeness >=50% and contamination <=10%	sections/02_methods.tex:36	211	211	211	reproduced		reproduced	
+qc_pass_wgs	isolate (WGS) genomes passing the screen	sections/02_methods.tex:36; sections/03_results.tex:91	124	124	124	reproduced		reproduced	
+qc_pass_mag	MAGs passing the screen (medium- and high-quality MAGs)	sections/03_results.tex:54; sections/03_results.tex:91	87	87	87	reproduced		reproduced	
+comp_wgs	mean CheckM2 completeness of isolates (%)	sections/03_results.tex:91; sections/supplement.tex:304	99.97	99.9701	99.9701	reproduced	0.05	reproduced	
+comp_wgs_range	range of CheckM2 completeness of isolates (%)	sections/supplement.tex:306	99.01–100.00	99.01; 100	99.01; 100	reproduced	0.2	reproduced	
+cont_wgs	mean CheckM2 contamination of isolates (%)	sections/supplement.tex:306	0.41	0.4051	0.4052	reproduced	0.05	reproduced	
+comp_mag	mean completeness of MAGs (%)	sections/03_results.tex:91; sections/supplement.tex:328	90.3	90.0192	90.02	reproduced within tolerance (±0.5)	0.5	reproduced within tolerance (±0.5)	original column = provenance/evidence/checkm2-quality.tsv (CheckM2 1.1.0); the manuscript value matches Table S8 (90.25), which holds the CheckM2 1.0.2 screening values
+strict_mag	MAGs in the stricter marker category (completeness >90%, contamination <5%)	sections/02_methods.tex:36	n.s.	56	56	informational			count not stated in the manuscript; Table S8 labels 55 MAGs High and 32 Medium
+gunc5_comp	CheckM2 completeness range of the five GUNC-flagged isolates (%)	sections/02_methods.tex:36	99.78–100.00	99.99; 100	99.99; 100	differs	0.2	differs	
+gunc5_cont	CheckM2 contamination range of the five GUNC-flagged isolates (%)	sections/02_methods.tex:36	0.00–0.15	0.01; 0.15	0.01; 0.15	reproduced within tolerance (±0.1)	0.1	reproduced within tolerance (±0.1)	
+s16	genomes with a full-length 16S rRNA gene	sections/03_results.tex:91	202	202	202	reproduced	2		"reproduced = barrnap 0.9 16S call not flagged partial; original = Table S8 16S presence (9 MAGs ""No""; isolates counted as present)"
+checkm1_wgs	mean CheckM v1 completeness of isolates (%)	sections/03_results.tex:91; sections/supplement.tex:304	99.4	NA	NA	not re-run			CheckM v1 reference data not readable on IBEX (/ibex/reference/KSL/CheckM permission denied); not re-run
+evalg	mean BV-BRC EvalG fine consistency of isolates (%)	sections/03_results.tex:91; sections/supplement.tex:306	98.1	NA	NA	not re-run			BV-BRC RASTtk subsystem call (web service, not re-executable from the package)
+n_classes	GTDB classes spanned by the catalogue	sections/03_results.tex:91	7	7	7	reproduced		reproduced	
+no_family	genomes without a family assignment	sections/03_results.tex:124	0	0	0	reproduced		reproduced	
+sp_un	genomes without a GTDB species assignment	sections/03_results.tex:124	98	98	97	differs		reproduced	
+sp_un_pct	genomes without a species assignment (%)	sections/03_results.tex:124	46.4	46.4455	45.9716	differs		reproduced	
+g_un	genomes without a genus assignment	sections/03_results.tex:124	5	5	5	reproduced		reproduced	
+g_un_pct	genomes without a genus assignment (%)	sections/03_results.tex:124	2.4	2.3697	2.3697	reproduced		reproduced	
+sp_un_mag	MAGs without a species assignment (%)	sections/03_results.tex:124; sections/supplement.tex:328	72.4	72.4138	71.2644	differs		reproduced	
+sp_un_wgs	isolates without a species assignment (%)	sections/03_results.tex:124; sections/supplement.tex:304	28.2	28.2258	28.2258	reproduced		reproduced	
+sp_un_ga	share of Gamma- plus Alphaproteobacteria among species-unassigned genomes (%)	sections/03_results.tex:124	63.3	63.2653	62.8866	differs		reproduced	
+sp_un_59	Site 59 genomes without a species assignment (%)	sections/03_results.tex:124	42.7	42.7481	42.7481	reproduced		reproduced	
+sp_un_60	Site 60 genomes without a species assignment (%)	sections/03_results.tex:124	52.5	52.5	51.25	differs		reproduced	
+sp_as	genomes assigned to a named species by GTDB-Tk	sections/03_results.tex:128	113	113	114	differs		reproduced	
+sp_as_pct	genomes assigned to a named species (%)	sections/03_results.tex:128	53.6	53.5545	54.0284	differs		reproduced	
+genera	named genera in the catalogue	sections/03_results.tex:132	84	84	84	reproduced		reproduced	
+genera_1site	named genera restricted to one site	sections/03_results.tex:132	79	79	79	reproduced		reproduced	
+genera_1site_pct	named genera restricted to one site (%)	sections/03_results.tex:132; sections/03_results.tex:165; sections/04_discussion.tex:7; sections/00_abstract.tex:2 (94%)	94.0	94.0476	94.0476	reproduced		reproduced	
+genus_Salinivibrio	Site 59 genomes of Salinivibrio	sections/02_methods.tex:48; sections/03_results.tex:196	12	12	12	reproduced		reproduced	
+genus_Idiomarina	Site 59 genomes of Idiomarina	sections/02_methods.tex:48; sections/03_results.tex:196	10	10	10	reproduced		reproduced	
+genus_Halomonas	Site 59 genomes of Halomonas	sections/02_methods.tex:48; sections/03_results.tex:196	9	9	9	reproduced		reproduced	
+genus_Vreelandella	Site 59 genomes of Vreelandella	sections/02_methods.tex:48; sections/03_results.tex:196	8	8	8	reproduced		reproduced	
+genus_Marinobacter	Site 59 genomes of Marinobacter	sections/02_methods.tex:48; sections/03_results.tex:196	5	5	5	reproduced		reproduced	
+MR59-10_class	GTDB class of MR59-10	sections/02_methods.tex:46	Actinomycetes	Actinomycetes	Actinomycetes	reproduced		reproduced	
+T3_Gammaproteobacteria_S59	Table 3: Site 59 genomes in Gammaproteobacteria	sections/03_results.tex:104; sections/supplement.tex:372	65	65	65	reproduced		reproduced	
+T3_Gammaproteobacteria_S60	Table 3: Site 60 genomes in Gammaproteobacteria	sections/03_results.tex:104; sections/supplement.tex:372	18	18	18	reproduced		reproduced	
+T3_Gammaproteobacteria_total	Table 3: genomes in Gammaproteobacteria	sections/03_results.tex:104; sections/supplement.tex:372	83	83	83	reproduced		reproduced	
+T3_Gammaproteobacteria_sgc_total	Table 3: SGCs in Gammaproteobacteria (class of the cluster representative)	sections/03_results.tex:104; sections/supplement.tex:372	33	33	33	reproduced		reproduced	
+T3_Gammaproteobacteria_sgc_WGS	Table 3: WGS-only SGCs in Gammaproteobacteria (class of the cluster representative)	sections/03_results.tex:104; sections/supplement.tex:372	11	11	11	reproduced		reproduced	
+T3_Gammaproteobacteria_sgc_MAG	Table 3: MAG-only SGCs in Gammaproteobacteria (class of the cluster representative)	sections/03_results.tex:104; sections/supplement.tex:372	13	13	13	reproduced		reproduced	
+T3_Gammaproteobacteria_sgc_both	Table 3: WGS+MAG SGCs in Gammaproteobacteria (class of the cluster representative)	sections/03_results.tex:104; sections/supplement.tex:372	9	9	9	reproduced		reproduced	
+T3_Bacilli_S59	Table 3: Site 59 genomes in Bacilli	sections/03_results.tex:105; sections/supplement.tex:373	50	50	50	reproduced		reproduced	
+T3_Bacilli_S60	Table 3: Site 60 genomes in Bacilli	sections/03_results.tex:105; sections/supplement.tex:373	19	19	19	reproduced		reproduced	
+T3_Bacilli_total	Table 3: genomes in Bacilli	sections/03_results.tex:105; sections/supplement.tex:373	69	69	69	reproduced		reproduced	
+T3_Bacilli_sgc_total	Table 3: SGCs in Bacilli (class of the cluster representative)	sections/03_results.tex:105; sections/supplement.tex:373	42	42	42	reproduced		reproduced	
+T3_Bacilli_sgc_WGS	Table 3: WGS-only SGCs in Bacilli (class of the cluster representative)	sections/03_results.tex:105; sections/supplement.tex:373	37	37	37	reproduced		reproduced	
+T3_Bacilli_sgc_MAG	Table 3: MAG-only SGCs in Bacilli (class of the cluster representative)	sections/03_results.tex:105; sections/supplement.tex:373	4	4	4	reproduced		reproduced	
+T3_Bacilli_sgc_both	Table 3: WGS+MAG SGCs in Bacilli (class of the cluster representative)	sections/03_results.tex:105; sections/supplement.tex:373	1	1	1	reproduced		reproduced	
+T3_Alphaproteobacteria_S59	Table 3: Site 59 genomes in Alphaproteobacteria	sections/03_results.tex:106; sections/supplement.tex:374	4	4	4	reproduced		reproduced	
+T3_Alphaproteobacteria_S60	Table 3: Site 60 genomes in Alphaproteobacteria	sections/03_results.tex:106; sections/supplement.tex:374	35	35	35	reproduced		reproduced	
+T3_Alphaproteobacteria_total	Table 3: genomes in Alphaproteobacteria	sections/03_results.tex:106; sections/supplement.tex:374	39	39	39	reproduced		reproduced	
+T3_Alphaproteobacteria_sgc_total	Table 3: SGCs in Alphaproteobacteria (class of the cluster representative)	sections/03_results.tex:106; sections/supplement.tex:374	30	30	30	reproduced		reproduced	
+T3_Alphaproteobacteria_sgc_WGS	Table 3: WGS-only SGCs in Alphaproteobacteria (class of the cluster representative)	sections/03_results.tex:106; sections/supplement.tex:374	0	0	0	reproduced		reproduced	
+T3_Alphaproteobacteria_sgc_MAG	Table 3: MAG-only SGCs in Alphaproteobacteria (class of the cluster representative)	sections/03_results.tex:106; sections/supplement.tex:374	28	28	28	reproduced		reproduced	
+T3_Alphaproteobacteria_sgc_both	Table 3: WGS+MAG SGCs in Alphaproteobacteria (class of the cluster representative)	sections/03_results.tex:106; sections/supplement.tex:374	2	2	2	reproduced		reproduced	
+T3_Bacteroidia_S59	Table 3: Site 59 genomes in Bacteroidia	sections/03_results.tex:107; sections/supplement.tex:375	8	8	8	reproduced		reproduced	
+T3_Bacteroidia_S60	Table 3: Site 60 genomes in Bacteroidia	sections/03_results.tex:107; sections/supplement.tex:375	1	1	1	reproduced		reproduced	
+T3_Bacteroidia_total	Table 3: genomes in Bacteroidia	sections/03_results.tex:107; sections/supplement.tex:375	9	9	9	reproduced		reproduced	
+T3_Bacteroidia_sgc_total	Table 3: SGCs in Bacteroidia (class of the cluster representative)	sections/03_results.tex:107; sections/supplement.tex:375	7	7	7	reproduced		reproduced	
+T3_Bacteroidia_sgc_WGS	Table 3: WGS-only SGCs in Bacteroidia (class of the cluster representative)	sections/03_results.tex:107; sections/supplement.tex:375	1	1	1	reproduced		reproduced	
+T3_Bacteroidia_sgc_MAG	Table 3: MAG-only SGCs in Bacteroidia (class of the cluster representative)	sections/03_results.tex:107; sections/supplement.tex:375	6	6	6	reproduced		reproduced	
+T3_Bacteroidia_sgc_both	Table 3: WGS+MAG SGCs in Bacteroidia (class of the cluster representative)	sections/03_results.tex:107; sections/supplement.tex:375	0	0	0	reproduced		reproduced	
+T3_Actinomycetes_S59	Table 3: Site 59 genomes in Actinomycetes	sections/03_results.tex:108; sections/supplement.tex:376	2	2	2	reproduced		reproduced	
+T3_Actinomycetes_S60	Table 3: Site 60 genomes in Actinomycetes	sections/03_results.tex:108; sections/supplement.tex:376	5	5	5	reproduced		reproduced	
+T3_Actinomycetes_total	Table 3: genomes in Actinomycetes	sections/03_results.tex:108; sections/supplement.tex:376	7	7	7	reproduced		reproduced	
+T3_Actinomycetes_sgc_total	Table 3: SGCs in Actinomycetes (class of the cluster representative)	sections/03_results.tex:108; sections/supplement.tex:376	6	6	6	reproduced		reproduced	
+T3_Actinomycetes_sgc_WGS	Table 3: WGS-only SGCs in Actinomycetes (class of the cluster representative)	sections/03_results.tex:108; sections/supplement.tex:376	5	5	5	reproduced		reproduced	
+T3_Actinomycetes_sgc_MAG	Table 3: MAG-only SGCs in Actinomycetes (class of the cluster representative)	sections/03_results.tex:108; sections/supplement.tex:376	1	1	1	reproduced		reproduced	
+T3_Actinomycetes_sgc_both	Table 3: WGS+MAG SGCs in Actinomycetes (class of the cluster representative)	sections/03_results.tex:108; sections/supplement.tex:376	0	0	0	reproduced		reproduced	
+T3_Bradymonadia_S59	Table 3: Site 59 genomes in Bradymonadia	sections/03_results.tex:109; sections/supplement.tex:377	1	1	1	reproduced		reproduced	
+T3_Bradymonadia_S60	Table 3: Site 60 genomes in Bradymonadia	sections/03_results.tex:109; sections/supplement.tex:377	1	1	1	reproduced		reproduced	
+T3_Bradymonadia_total	Table 3: genomes in Bradymonadia	sections/03_results.tex:109; sections/supplement.tex:377	2	2	2	reproduced		reproduced	
+T3_Bradymonadia_sgc_total	Table 3: SGCs in Bradymonadia (class of the cluster representative)	sections/03_results.tex:109; sections/supplement.tex:377	2	2	2	reproduced		reproduced	
+T3_Bradymonadia_sgc_WGS	Table 3: WGS-only SGCs in Bradymonadia (class of the cluster representative)	sections/03_results.tex:109; sections/supplement.tex:377	0	0	0	reproduced		reproduced	
+T3_Bradymonadia_sgc_MAG	Table 3: MAG-only SGCs in Bradymonadia (class of the cluster representative)	sections/03_results.tex:109; sections/supplement.tex:377	2	2	2	reproduced		reproduced	
+T3_Bradymonadia_sgc_both	Table 3: WGS+MAG SGCs in Bradymonadia (class of the cluster representative)	sections/03_results.tex:109; sections/supplement.tex:377	0	0	0	reproduced		reproduced	
+T3_Rhodothermia_S59	Table 3: Site 59 genomes in Rhodothermia	sections/03_results.tex:110; sections/supplement.tex:378	1	1	1	reproduced		reproduced	
+T3_Rhodothermia_S60	Table 3: Site 60 genomes in Rhodothermia	sections/03_results.tex:110; sections/supplement.tex:378	1	1	1	reproduced		reproduced	
+T3_Rhodothermia_total	Table 3: genomes in Rhodothermia	sections/03_results.tex:110; sections/supplement.tex:378	2	2	2	reproduced		reproduced	
+T3_Rhodothermia_sgc_total	Table 3: SGCs in Rhodothermia (class of the cluster representative)	sections/03_results.tex:110; sections/supplement.tex:378	2	2	2	reproduced		reproduced	
+T3_Rhodothermia_sgc_WGS	Table 3: WGS-only SGCs in Rhodothermia (class of the cluster representative)	sections/03_results.tex:110; sections/supplement.tex:378	0	0	0	reproduced		reproduced	
+T3_Rhodothermia_sgc_MAG	Table 3: MAG-only SGCs in Rhodothermia (class of the cluster representative)	sections/03_results.tex:110; sections/supplement.tex:378	2	2	2	reproduced		reproduced	
+T3_Rhodothermia_sgc_both	Table 3: WGS+MAG SGCs in Rhodothermia (class of the cluster representative)	sections/03_results.tex:110; sections/supplement.tex:378	0	0	0	reproduced		reproduced	
+sgc	species-level genome clusters (dRep 95% ANI, 30% AF)	sections/02_methods.tex:38; sections/03_results.tex:126; sections/03_results.tex:112; sections/00_abstract.tex:2	122	122	122	reproduced		reproduced	
+sgc_wgs	SGCs with isolates only	sections/03_results.tex:126; sections/03_results.tex:112	54	54	54	reproduced		reproduced	
+sgc_mag	SGCs with MAGs only	sections/03_results.tex:126; sections/03_results.tex:112	56	56	56	reproduced		reproduced	
+sgc_both	SGCs with isolates and MAGs	sections/03_results.tex:126; sections/03_results.tex:112	12	12	12	reproduced		reproduced	
+cl_site_shared	SGCs with genomes from both sites	not stated	n.s.	4	4	informational			
+cl_S59_only	SGCs with Site 59 genomes only	not stated	n.s.	69	69	informational			
+cl_S60_only	SGCs with Site 60 genomes only	not stated	n.s.	49	49	informational			
+cl_singletons	singleton SGCs	not stated	n.s.	84	84	informational			
+gc_wgs	median GC of isolates (%)	sections/03_results.tex:126	46.9	46.855	46.8561	reproduced	0.05	reproduced	original analyze.py: 122 isolates (two assemblies missing from its path list), all 87 MAGs; reproduced: all 124 isolates
+gc_mag	"median GC of ""MAG-only assemblies"" (%) as computed in the original (all 87 MAGs)"	sections/03_results.tex:126	59.6	59.57	59.5691	reproduced	0.05	reproduced	
+gc_magonly	median GC of MAGs in MAG-only SGCs (%) (the text wording)	sections/03_results.tex:126	59.6	61.875	61.8732	differs	0.05	differs	the text says MAG-only assemblies; the archived computation used all MAGs
+gc_p	Mann-Whitney P, isolate vs MAG GC	sections/03_results.tex:126	3.1e-7	3.074e-07	4.293e-07	reproduced within tolerance (0.3)	0.3	reproduced	
+S7_Bacilli_S59	Table S7: WGS Bacilli at Site 59	sections/supplement.tex:298	45	45	45	reproduced		reproduced	
+S7_Bacilli_S60	Table S7: WGS Bacilli at Site 60	sections/supplement.tex:298	17	17	17	reproduced		reproduced	
+S7_Bacilli_n	Table S7: WGS Bacilli total	sections/supplement.tex:298	62	62	62	reproduced		reproduced	
+S7_Bacilli_comp	Table S7: mean completeness of WGS Bacilli (%)	sections/supplement.tex:298	99.98	99.9655	99.9655	reproduced within tolerance (±0.05)	0.05	reproduced within tolerance (±0.05)	
+S7_Bacilli_size	Table S7: median size of WGS Bacilli (Mb)	sections/supplement.tex:298	4.39	NA	4.3939	reproduced	0.01		
+S7_Bacilli_unsp	Table S7: WGS Bacilli without species assignment	sections/supplement.tex:298	15	15	15	reproduced		reproduced	
+S7_Gammaproteobacteria_S59	Table S7: WGS Gammaproteobacteria at Site 59	sections/supplement.tex:299	43	43	43	reproduced		reproduced	
+S7_Gammaproteobacteria_S60	Table S7: WGS Gammaproteobacteria at Site 60	sections/supplement.tex:299	9	9	9	reproduced		reproduced	
+S7_Gammaproteobacteria_n	Table S7: WGS Gammaproteobacteria total	sections/supplement.tex:299	52	52	52	reproduced		reproduced	
+S7_Gammaproteobacteria_comp	Table S7: mean completeness of WGS Gammaproteobacteria (%)	sections/supplement.tex:299	99.98	99.989	99.989	reproduced within tolerance (±0.05)	0.05	reproduced within tolerance (±0.05)	
+S7_Gammaproteobacteria_size	Table S7: median size of WGS Gammaproteobacteria (Mb)	sections/supplement.tex:299	3.64	NA	3.6369	reproduced	0.01		
+S7_Gammaproteobacteria_unsp	Table S7: WGS Gammaproteobacteria without species assignment	sections/supplement.tex:299	13	13	13	reproduced		reproduced	
+S7_Actinomycetes_S59	Table S7: WGS Actinomycetes at Site 59	sections/supplement.tex:300	2	2	2	reproduced		reproduced	
+S7_Actinomycetes_S60	Table S7: WGS Actinomycetes at Site 60	sections/supplement.tex:300	4	4	4	reproduced		reproduced	
+S7_Actinomycetes_n	Table S7: WGS Actinomycetes total	sections/supplement.tex:300	6	6	6	reproduced		reproduced	
+S7_Actinomycetes_comp	Table S7: mean completeness of WGS Actinomycetes (%)	sections/supplement.tex:300	99.83	99.865	99.865	reproduced within tolerance (±0.05)	0.05	reproduced within tolerance (±0.05)	
+S7_Actinomycetes_size	Table S7: median size of WGS Actinomycetes (Mb)	sections/supplement.tex:300	3.92	NA	3.9219	reproduced	0.01		
+S7_Actinomycetes_unsp	Table S7: WGS Actinomycetes without species assignment	sections/supplement.tex:300	3	3	3	reproduced		reproduced	
+S7_Alphaproteobacteria_S59	Table S7: WGS Alphaproteobacteria at Site 59	sections/supplement.tex:301	0	0	0	reproduced		reproduced	
+S7_Alphaproteobacteria_S60	Table S7: WGS Alphaproteobacteria at Site 60	sections/supplement.tex:301	3	3	3	reproduced		reproduced	
+S7_Alphaproteobacteria_n	Table S7: WGS Alphaproteobacteria total	sections/supplement.tex:301	3	3	3	reproduced		reproduced	
+S7_Alphaproteobacteria_comp	Table S7: mean completeness of WGS Alphaproteobacteria (%)	sections/supplement.tex:301	99.88	99.9367	99.9367	differs	0.05	differs	
+S7_Alphaproteobacteria_size	Table S7: median size of WGS Alphaproteobacteria (Mb)	sections/supplement.tex:301	4.74	NA	4.7437	reproduced	0.01		
+S7_Alphaproteobacteria_unsp	Table S7: WGS Alphaproteobacteria without species assignment	sections/supplement.tex:301	3	3	3	reproduced		reproduced	
+S7_Bacteroidia_S59	Table S7: WGS Bacteroidia at Site 59	sections/supplement.tex:302	1	1	1	reproduced		reproduced	
+S7_Bacteroidia_S60	Table S7: WGS Bacteroidia at Site 60	sections/supplement.tex:302	0	0	0	reproduced		reproduced	
+S7_Bacteroidia_n	Table S7: WGS Bacteroidia total	sections/supplement.tex:302	1	1	1	reproduced		reproduced	
+S7_Bacteroidia_comp	Table S7: mean completeness of WGS Bacteroidia (%)	sections/supplement.tex:302	100.00	100	100	reproduced	0.05	reproduced	
+S7_Bacteroidia_size	Table S7: median size of WGS Bacteroidia (Mb)	sections/supplement.tex:302	5.16	NA	5.1589	reproduced	0.01		
+S7_Bacteroidia_unsp	Table S7: WGS Bacteroidia without species assignment	sections/supplement.tex:302	1	1	1	reproduced		reproduced	
+S8_Alphaproteobacteria_S59	Table S8: MAG Alphaproteobacteria at Site 59	sections/supplement.tex:320	4	4	4	reproduced		reproduced	
+S8_Alphaproteobacteria_S60	Table S8: MAG Alphaproteobacteria at Site 60	sections/supplement.tex:320	32	32	32	reproduced		reproduced	
+S8_Alphaproteobacteria_n	Table S8: MAG Alphaproteobacteria total	sections/supplement.tex:320	36	36	36	reproduced		reproduced	
+S8_Alphaproteobacteria_comp	Table S8: mean completeness of MAG Alphaproteobacteria (%)	sections/supplement.tex:320	87.9	87.3797	87.3797	differs	0.5	differs	
+S8_Alphaproteobacteria_size	Table S8: median size of MAG Alphaproteobacteria (Mb)	sections/supplement.tex:320	3.65	NA	3.6539	reproduced	0.01		
+S8_Alphaproteobacteria_unsp	Table S8: MAG Alphaproteobacteria without species assignment	sections/supplement.tex:320	26	26	25	differs		reproduced	
+S8_Gammaproteobacteria_S59	Table S8: MAG Gammaproteobacteria at Site 59	sections/supplement.tex:321	22	22	22	reproduced		reproduced	
+S8_Gammaproteobacteria_S60	Table S8: MAG Gammaproteobacteria at Site 60	sections/supplement.tex:321	9	9	9	reproduced		reproduced	
+S8_Gammaproteobacteria_n	Table S8: MAG Gammaproteobacteria total	sections/supplement.tex:321	31	31	31	reproduced		reproduced	
+S8_Gammaproteobacteria_comp	Table S8: mean completeness of MAG Gammaproteobacteria (%)	sections/supplement.tex:321	93.4	93.2871	93.2874	reproduced within tolerance (±0.5)	0.5	reproduced within tolerance (±0.5)	
+S8_Gammaproteobacteria_size	Table S8: median size of MAG Gammaproteobacteria (Mb)	sections/supplement.tex:321	4.25	NA	4.2497	reproduced	0.01		
+S8_Gammaproteobacteria_unsp	Table S8: MAG Gammaproteobacteria without species assignment	sections/supplement.tex:321	20	20	20	reproduced		reproduced	
+S8_Bacteroidia_S59	Table S8: MAG Bacteroidia at Site 59	sections/supplement.tex:322	7	7	7	reproduced		reproduced	
+S8_Bacteroidia_S60	Table S8: MAG Bacteroidia at Site 60	sections/supplement.tex:322	1	1	1	reproduced		reproduced	
+S8_Bacteroidia_n	Table S8: MAG Bacteroidia total	sections/supplement.tex:322	8	8	8	reproduced		reproduced	
+S8_Bacteroidia_comp	Table S8: mean completeness of MAG Bacteroidia (%)	sections/supplement.tex:322	89.0	88.9137	88.9137	reproduced within tolerance (±0.5)	0.5	reproduced within tolerance (±0.5)	
+S8_Bacteroidia_size	Table S8: median size of MAG Bacteroidia (Mb)	sections/supplement.tex:322	3.78	NA	3.7816	reproduced	0.01		
+S8_Bacteroidia_unsp	Table S8: MAG Bacteroidia without species assignment	sections/supplement.tex:322	8	8	8	reproduced		reproduced	
+S8_Bacilli_S59	Table S8: MAG Bacilli at Site 59	sections/supplement.tex:323	5	5	5	reproduced		reproduced	
+S8_Bacilli_S60	Table S8: MAG Bacilli at Site 60	sections/supplement.tex:323	2	2	2	reproduced		reproduced	
+S8_Bacilli_n	Table S8: MAG Bacilli total	sections/supplement.tex:323	7	7	7	reproduced		reproduced	
+S8_Bacilli_comp	Table S8: mean completeness of MAG Bacilli (%)	sections/supplement.tex:323	92.9	93.1014	93.11	reproduced within tolerance (±0.5)	0.5	reproduced within tolerance (±0.5)	
+S8_Bacilli_size	Table S8: median size of MAG Bacilli (Mb)	sections/supplement.tex:323	4.33	NA	4.3263	reproduced	0.01		
+S8_Bacilli_unsp	Table S8: MAG Bacilli without species assignment	sections/supplement.tex:323	4	4	4	reproduced		reproduced	
+S8_Bradymonadia_S59	Table S8: MAG Bradymonadia at Site 59	sections/supplement.tex:324	1	1	1	reproduced		reproduced	
+S8_Bradymonadia_S60	Table S8: MAG Bradymonadia at Site 60	sections/supplement.tex:324	1	1	1	reproduced		reproduced	
+S8_Bradymonadia_n	Table S8: MAG Bradymonadia total	sections/supplement.tex:324	2	2	2	reproduced		reproduced	
+S8_Bradymonadia_comp	Table S8: mean completeness of MAG Bradymonadia (%)	sections/supplement.tex:324	77.7	77.945	77.945	reproduced within tolerance (±0.5)	0.5	reproduced within tolerance (±0.5)	
+S8_Bradymonadia_size	Table S8: median size of MAG Bradymonadia (Mb)	sections/supplement.tex:324	5.28	NA	5.2817	reproduced	0.01		
+S8_Bradymonadia_unsp	Table S8: MAG Bradymonadia without species assignment	sections/supplement.tex:324	2	2	2	reproduced		reproduced	
+S8_Rhodothermia_S59	Table S8: MAG Rhodothermia at Site 59	sections/supplement.tex:325	1	1	1	reproduced		reproduced	
+S8_Rhodothermia_S60	Table S8: MAG Rhodothermia at Site 60	sections/supplement.tex:325	1	1	1	reproduced		reproduced	
+S8_Rhodothermia_n	Table S8: MAG Rhodothermia total	sections/supplement.tex:325	2	2	2	reproduced		reproduced	
+S8_Rhodothermia_comp	Table S8: mean completeness of MAG Rhodothermia (%)	sections/supplement.tex:325	95.3	94.99	94.99	reproduced within tolerance (±0.5)	0.5	reproduced within tolerance (±0.5)	
+S8_Rhodothermia_size	Table S8: median size of MAG Rhodothermia (Mb)	sections/supplement.tex:325	4.59	NA	4.5877	reproduced	0.01		
+S8_Rhodothermia_unsp	Table S8: MAG Rhodothermia without species assignment	sections/supplement.tex:325	2	2	2	reproduced		reproduced	
+S8_Actinomycetes_S59	Table S8: MAG Actinomycetes at Site 59	sections/supplement.tex:326	0	0	0	reproduced		reproduced	
+S8_Actinomycetes_S60	Table S8: MAG Actinomycetes at Site 60	sections/supplement.tex:326	1	1	1	reproduced		reproduced	
+S8_Actinomycetes_n	Table S8: MAG Actinomycetes total	sections/supplement.tex:326	1	1	1	reproduced		reproduced	
+S8_Actinomycetes_comp	Table S8: mean completeness of MAG Actinomycetes (%)	sections/supplement.tex:326	85.6	85.21	85.21	reproduced within tolerance (±0.5)	0.5	reproduced within tolerance (±0.5)	
+S8_Actinomycetes_size	Table S8: median size of MAG Actinomycetes (Mb)	sections/supplement.tex:326	2.62	NA	2.6172	reproduced	0.01		
+S8_Actinomycetes_unsp	Table S8: MAG Actinomycetes without species assignment	sections/supplement.tex:326	1	1	1	reproduced		reproduced	
+S7_medsize	Table S7: median size of all isolates (Mb)	sections/supplement.tex:304	4.20	NA	4.1956	reproduced	0.01		
+S8_medsize	Table S8: median size of all MAGs (Mb)	sections/supplement.tex:328	3.96	NA	3.958	reproduced	0.01		
+T4_umuC_tls_S59	Table 4 prevalence at Site 59: Translesion synthesis (umuC)	sections/03_results.tex:179	0.244	0.2443	0.2443	reproduced		reproduced	
+T4_umuC_tls_S60	Table 4 prevalence at Site 60: Translesion synthesis (umuC)	sections/03_results.tex:179	0.000	0	0	reproduced		reproduced	
+T4_ectoine_S59	Table 4 prevalence at Site 59: Ectoine biosynthesis (ectC)	sections/03_results.tex:180	0.473	0.4733	0.4733	reproduced		reproduced	
+T4_ectoine_S60	Table 4 prevalence at Site 60: Ectoine biosynthesis (ectC)	sections/03_results.tex:180	0.225	0.225	0.225	reproduced		reproduced	
+T4_kdp_potassium_S59	Table 4 prevalence at Site 59: Kdp potassium uptake (kdpB)	sections/03_results.tex:181	0.053	0.0534	0.0534	reproduced		reproduced	
+T4_kdp_potassium_S60	Table 4 prevalence at Site 60: Kdp potassium uptake (kdpB)	sections/03_results.tex:181	0.400	0.4	0.4	reproduced		reproduced	
+T4_taurine_dox_S59	Table 4 prevalence at Site 59: Taurine dioxygenase (K03119)	sections/03_results.tex:183	0.031	0.0305	0.0305	reproduced		reproduced	
+T4_taurine_dox_S60	Table 4 prevalence at Site 60: Taurine dioxygenase (K03119)	sections/03_results.tex:183	0.037	0.0375	0.0375	reproduced		reproduced	
+T4_dsrAB_S59	Table 4 prevalence at Site 59: Dissimilatory sulfite reductase (dsrAB)	sections/03_results.tex:184	0.000	0	0	reproduced		reproduced	
+T4_dsrAB_S60	Table 4 prevalence at Site 60: Dissimilatory sulfite reductase (dsrAB)	sections/03_results.tex:184	0.013	0.0125	0.0125	reproduced		reproduced	
+T4_t4ss_conj_S59	Table 4 prevalence at Site 59: Conjugative T4SS (virB4/virD4)	sections/03_results.tex:189	0.023	0.0229	0.0229	reproduced		reproduced	
+T4_t4ss_conj_S60	Table 4 prevalence at Site 60: Conjugative T4SS (virB4/virD4)	sections/03_results.tex:189	0.175	0.175	0.175	reproduced		reproduced	
+T4_nir_denit_S59	Table 4 prevalence at Site 59: Denitrification (nirK/nirS)	sections/03_results.tex:190	0.260	0.2595	0.2595	reproduced		reproduced	
+T4_nir_denit_S60	Table 4 prevalence at Site 60: Denitrification (nirK/nirS)	sections/03_results.tex:190	0.200	0.2	0.2	reproduced		reproduced	
+S12_umuC_tls_npos	Table S12 positive genomes: Translesion synthesis (umuC)	sections/supplement.tex:416 (Table S12 n_pos_primary)	32	32	32	reproduced		reproduced	
+S12_ectoine_npos	Table S12 positive genomes: Ectoine biosynthesis (ectC)	sections/supplement.tex:416 (Table S12 n_pos_primary)	80	80	80	reproduced		reproduced	
+S12_kdp_potassium_npos	Table S12 positive genomes: Kdp potassium uptake (kdpB)	sections/supplement.tex:416 (Table S12 n_pos_primary)	39	39	39	reproduced		reproduced	
+S12_taurine_dox_npos	Table S12 positive genomes: Taurine dioxygenase (K03119)	sections/supplement.tex:416 (Table S12 n_pos_primary)	7	7	7	reproduced		reproduced	
+S12_dsrAB_npos	Table S12 positive genomes: Dissimilatory sulfite reductase (dsrAB)	sections/supplement.tex:416 (Table S12 n_pos_primary)	1	1	1	reproduced		reproduced	
+S12_t4ss_conj_npos	Table S12 positive genomes: Conjugative T4SS (virB4/virD4)	sections/supplement.tex:416 (Table S12 n_pos_primary)	17	17	17	reproduced		reproduced	
+S12_nir_denit_npos	Table S12 positive genomes: Denitrification (nirK/nirS)	sections/supplement.tex:416 (Table S12 n_pos_primary)	50	50	50	reproduced		reproduced	
+umuC_59	Site 59 genomes with KOfam umuC	sections/03_results.tex:154	32	32	32	reproduced		reproduced	
+umuC_60	Site 60 genomes with KOfam umuC	sections/03_results.tex:154	0	0	0	reproduced		reproduced	
+kdp_60pct	Site 60 genomes with KOfam kdpB (%)	sections/03_results.tex:154	40.0	40	40	reproduced		reproduced	
+kdp_59pct	Site 59 genomes with KOfam kdpB (%)	sections/03_results.tex:154	5.3	5.3435	5.3435	reproduced		reproduced	
+t4ss_60pct	Site 60 genomes with KOfam virB4/virD4 (%)	sections/03_results.tex:154	17.5	17.5	17.5	reproduced		reproduced	
+t4ss_59pct	Site 59 genomes with KOfam virB4/virD4 (%)	sections/03_results.tex:154	2.3	2.2901	2.2901	reproduced		reproduced	
+t4ss_60n	Site 60 genomes with virB4/virD4	sections/replicon-details.tex:2	14	14	14	reproduced		reproduced	
+t4ss_genera	genera of the Site 60 virB4/virD4 genomes	sections/replicon-details.tex:2	Allorhizobium; Devosia; Erythrobacter; Pannonibacter; Sphingomonas	Allorhizobium; Aquibium; Bacillus_A; Devosia; Erythrobacter; Hyphococcus; Pannonibacter; Pseudomonas_E; Sphingomonas; Sphingosinicella	Allorhizobium; Aquibium; Bacillus_A; Devosia; Erythrobacter; Hyphococcus; Pannonibacter; Pseudomonas_E; Sphingomonas; Sphingosinicella	differs		differs	text lists Allorhizobium, Pannonibacter, Devosia, Erythrobacter and Sphingomonas
+dsr_one	genomes with dsrAB (one positive genome)	sections/02_methods.tex:46; sections/03_results.tex:170	1	1	1	reproduced		reproduced	
+kup_59	Site 59 genomes with at least one K+ uptake system (Trk/Ktr/Kdp/Kup KOfam)	sections/03_results.tex:154	131	131	131	reproduced		reproduced	
+saltout_59	Site 59 genomes with de novo compatible-solute synthesis (%; ectoine or betaine KOfam)	sections/03_results.tex:154	84	83.9695	83.9695	reproduced		reproduced	
+ect_gamma	ectoine biosynthesis in Gammaproteobacteria, Site 59 vs 60 (%)	sections/03_results.tex:154	71 / 6	NA	NA	not re-run			BV-BRC RASTtk subsystem call (web service, not re-executable from the package); KOfam ectC proxy: original 71/6, re-run 71/6
+envz	EnvZ/OmpR regulon in Gammaproteobacteria, Site 60 vs 59 (%)	sections/03_results.tex:154	94 / 42	NA	NA	not re-run			BV-BRC RASTtk subsystem call (web service, not re-executable from the package)
+denit_gamma	denitrification in Site 59 vs 60 Gammaproteobacteria (%)	sections/03_results.tex:202	48 / 6	NA	NA	not re-run			BV-BRC RASTtk subsystem call (web service, not re-executable from the package); KOfam nirK/nirS proxy: original 38/17, re-run 38/17
+cys	cysteine biosynthesis subsystem, Site 59 / 60 (%)	sections/03_results.tex:211	82.4 / 83.8	NA	NA	not re-run			BV-BRC RASTtk subsystem call (web service, not re-executable from the package)
+taurine_bvbrc	taurine and alkanesulfonate catabolism subsystem at Site 59 (%)	sections/03_results.tex:211	30.5	NA	NA	not re-run			BV-BRC RASTtk subsystem call (web service, not re-executable from the package)
+sox_bvbrc	complete Sox subsystem, Site 60 / Site 59 genomes	sections/03_results.tex:213	16 / 0	NA	NA	not re-run			BV-BRC RASTtk subsystem call (web service, not re-executable from the package); KOfam soxABXYZ-complete proxy (re-run): 16 / 0
+sload_59	mean sulfur-cycle marker load, Site 59	sections/03_results.tex:213	0.92	0.916	0.916	reproduced		reproduced	
+sload_60	mean sulfur-cycle marker load, Site 60	sections/03_results.tex:213	2.75	2.75	2.75	reproduced		reproduced	
+sload_p	Mann-Whitney P of sulfur marker load between sites	sections/03_results.tex:213	1.1e-8	1.145e-08	1.145e-08	reproduced	0.3	reproduced	
+sload_g59	mean sulfur marker load, Site 59 Gammaproteobacteria	sections/03_results.tex:213	0.51	0.5077	0.5077	reproduced		reproduced	
+sload_g60	mean sulfur marker load, Site 60 Gammaproteobacteria	sections/03_results.tex:213	2.50	2.5	2.5	reproduced		reproduced	
+sload_b59	mean sulfur marker load, Site 59 Bacilli	sections/03_results.tex:213	1.41	1.42	1.42	differs		differs	
+sload_b60	mean sulfur marker load, Site 60 Bacilli	sections/03_results.tex:213	1.58	1.5789	1.5789	reproduced		reproduced	
+oxy	genomes with oxygenic photosystem genes (psbA-D, psaA/B)	sections/03_results.tex:217	0	0	0	reproduced		reproduced	
+anoxy	genomes with anoxygenic reaction-centre genes (pufL/pufM)	sections/03_results.tex:217	10	10	10	reproduced		reproduced	
+pf_g	genomes with a PF02788 RuBisCO large-chain domain	sections/03_results.tex:217	16	16	82	differs		reproduced	original = geNomad gene annotation (04_plasmid_hgt/rubisco_contig_class.tsv); re-run = hmmsearch --cut_ga PF02788 on Prodigal proteins
+pf_c	PF02788 gene copies	sections/03_results.tex:217; Fig. 9c	18	18	85	differs		reproduced	
+pf_59	Site 59 genomes with PF02788	sections/03_results.tex:217	5	5	52	differs		reproduced	
+pf_60	Site 60 genomes with PF02788	sections/03_results.tex:217	11	11	30	differs		reproduced	
+pf_59set	the Site 59 PF02788 genomes	sections/03_results.tex:217	EQ59_MAG29; EQ59_MAG32; EQ59_MAG40; MR59-84; MR59-85	EQ59_MAG29; EQ59_MAG32; EQ59_MAG40; MR59-84; MR59-85	EQ59_MAG01; EQ59_MAG06; EQ59_MAG14; EQ59_MAG16; EQ59_MAG29; EQ59_MAG31; EQ59_MAG32; EQ59_MAG33; EQ59_MAG36; EQ59_MAG39; EQ59_MAG40; MR59-100; MR59-102; MR59-109; MR59-110; MR59-111; MR59-113; MR59-13; MR59-14; MR59-15; MR59-21; MR59-22; MR59-28; MR59-3; MR59-30; MR59-31; MR59-34; MR59-37; MR59-40; MR59-43; MR59-46; MR59-47; MR59-48; MR59-49; MR59-57; MR59-60; MR59-64; MR59-65; MR59-66; MR59-67; MR59-68; MR59-69; MR59-7; MR59-70; MR59-84; MR59-85; MR59-89; MR59-9; MR59-91; MR59-92; MR59-96; MR59-97	differs		reproduced	
+cbb6_prk	of the six CBB genomes, those co-encoding PF02788 RuBisCO and KOfam phosphoribulokinase (K00855)	sections/03_results.tex:217	6	0	0	differs		differs	"original KOfam targeted scan found prkB in 0 genomes (SUMMARY.md, ""detection failure""); manuscript claim rests on the metabolic models; re-run genomes: "
+nif_hydrogenophaga	Hydrogenophaga MAGs EQ60_MAG27/28 encoding nifHDK with nifENX (KOfam)	sections/03_results.tex:226	2	NA	2	reproduced			
+pf_rbcL	PF02788 genomes that also carry KOfam RuBisCO large chain K01601 (Form I/II)	sections/03_results.tex:217	n.s.	NA	11	informational			genomes: EQ59_MAG29,EQ59_MAG40,EQ60_MAG03,EQ60_MAG18,EQ60_MAG24,EQ60_MAG26,EQ60_MAG27,EQ60_MAG28,EQ60_MAG40,MR60-2,MR60-28
+pf_mtnW	PF02788 genomes that carry KOfam RuBisCO-like protein MtnW K08965 (Form IV)	sections/03_results.tex:217	n.s.	NA	53	informational			
+rbcL_S60_set	Site 60 genomes with KOfam K01601 among PF02788 genomes vs the six CBB genomes named in the text	sections/03_results.tex:217	EQ60_MAG03; EQ60_MAG24; EQ60_MAG26; EQ60_MAG40; MR60-2; MR60-28	NA	EQ60_MAG03; EQ60_MAG18; EQ60_MAG24; EQ60_MAG26; EQ60_MAG27; EQ60_MAG28; EQ60_MAG40; MR60-2; MR60-28	differs			text: six CBB-competent genomes (from the metabolic models)
+hpem	HPEM-7 vs HPEM-15 metagenome copy densities	sections/03_results.tex:156	2.64 vs 1.40 etc.	NA	NA	not re-run			metagenomic assemblies of the enrichments are not in the package (only the 211 genomes)
+excluded18	18 isolate assemblies excluded by 16S identity / co-binning	sections/02_methods.tex:36	18	NA	NA	not re-run			excluded assemblies not in the package
+stat_contigs_S7S8	per-genome agreement: contig count = Table S7/S8	per-genome		211	209/211 (99.1%)	agreement	floor 0.99		211 genomes matched to a Table S7/S8 row
+stat_len_S7S8	per-genome agreement: total length = Table S7/S8	per-genome		211	211/211 (100.0%)	agreement	floor 0.99		
+stat_n50_S7S8	per-genome agreement: N50 = Table S7/S8	per-genome		211	211/211 (100.0%)	agreement	floor 0.99		
+stat_gc_S7S8	per-genome agreement: GC within 0.01 (S7) / 0.5 (S8, two decimals of a fraction) percentage points of Table S7/S8	per-genome		211	211/211 (100.0%)	agreement	floor 0.99		
+stat_seqkit	per-genome agreement: contigs, length, N50 and GC (2 dp) = original seqkit table (10_comment_analyses/seqstats.tsv)	per-genome		209	207/209 (99.0%)	agreement	floor 0.99		seqkit table covers 209 of 211 genomes
+checkm2_comp_exact	per-genome agreement: CheckM2 completeness identical to original	per-genome		211	209/211 (99.1%)	agreement			
+checkm2_comp_0.5	per-genome agreement: CheckM2 completeness within 0.5 points of original	per-genome		211	211/211 (100.0%)	agreement	floor 0.95		
+checkm2_cont_0.5	per-genome agreement: CheckM2 contamination within 0.5 points of original	per-genome		211	211/211 (100.0%)	agreement	floor 0.95		
+tier	per-genome agreement: quality tier (>90/<5, >=50/<=10) same as with original CheckM2 values	per-genome		211	211/211 (100.0%)	agreement	floor 0.97		
+tier_S8	per-genome agreement: MAG quality tier same as Table S8 label	per-genome		87	86/87 (98.9%)	agreement			Table S8 labels come from the CheckM2 1.0.2 screening values
+tax_full	per-genome agreement: GTDB-Tk classification string identical to original	per-genome		211	209/211 (99.1%)	agreement	floor 0.95		
+tax_c	per-genome agreement: GTDB class identical to original	per-genome		211	211/211 (100.0%)	agreement	floor 0.95		
+tax_g	per-genome agreement: GTDB genus identical to original	per-genome		211	211/211 (100.0%)	agreement	floor 0.95		
+tax_s	per-genome agreement: GTDB species identical to original	per-genome		211	209/211 (99.1%)	agreement	floor 0.95		
+clu_pairs	per-genome agreement: genome pairs with the same co-clustering state as the original dRep run	per-genome		22155	22155/22155 (100.0%)	agreement	floor 0.999		
+clu_identical	per-genome agreement: clusters with identical membership	per-genome		122	122/122	agreement			
+clu_rep	per-genome agreement: cluster representative identical (genomes that are representatives in either run)	per-genome		122	122/122 (100.0%)	agreement			
+prodigal	per-genome agreement: Prodigal gene coordinates identical to the analysed protein set (data/proteins)	per-genome		211	211/211 (100.0%)	agreement	floor 0.99		
+s16_mag	per-genome agreement: MAG 16S presence (barrnap full-length) = Table S8 16S presence	per-genome		87	87/87 (100.0%)	agreement			
+ko_calls	per-genome agreement: targeted KO presence calls (47 KOs x 211 genomes) identical to original	per-genome		9917	9917/9917 (100.0%)	agreement	floor 0.99		MR59-10 has no original new_hits rows (umuC/umuD/nirK/nirS/virB4/virD4 never scanned) and its original target scan used the MR59-10 protein file
+ko_scores	per-genome agreement: targeted KO best scores identical to original (genome-KO pairs scored in both)	per-genome		6855	6855/6855 (100.0%)	agreement			
+trait_umuC_tls	per-genome agreement: trait umuC_tls call identical to original trait_table.tsv	per-genome		211	211/211 (100.0%)	agreement	floor 0.98		
+trait_ectoine	per-genome agreement: trait ectoine call identical to original trait_table.tsv	per-genome		211	211/211 (100.0%)	agreement	floor 0.98		
+trait_kdp_potassium	per-genome agreement: trait kdp_potassium call identical to original trait_table.tsv	per-genome		211	211/211 (100.0%)	agreement	floor 0.98		
+trait_taurine_dox	per-genome agreement: trait taurine_dox call identical to original trait_table.tsv	per-genome		211	211/211 (100.0%)	agreement	floor 0.98		
+trait_dsrAB	per-genome agreement: trait dsrAB call identical to original trait_table.tsv	per-genome		211	211/211 (100.0%)	agreement	floor 0.98		
+trait_t4ss_conj	per-genome agreement: trait t4ss_conj call identical to original trait_table.tsv	per-genome		211	211/211 (100.0%)	agreement	floor 0.98		
+trait_nir_denit	per-genome agreement: trait nir_denit call identical to original trait_table.tsv	per-genome		211	211/211 (100.0%)	agreement	floor 0.98		
+kofamscan_vs_hmm	per-genome agreement: full KofamScan call = targeted hmmsearch call (same proteins, 47 KOs)	per-genome		9917	9917/9917 (100.0%)	agreement	floor 0.99		
+pf_set	per-genome agreement: PF02788 presence per genome = original geNomad-based RuBisCO list	per-genome		211	145/211 (68.7%)	agreement below floor	floor 0.99		

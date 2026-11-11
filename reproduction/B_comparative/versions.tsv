@@ -1,0 +1,22 @@
+component	version_used_in_reproduction	version_in_original_run	version_stated_in_manuscript	where_run	source_of_version
+R	4.5.0 (local Debian; IBEX module R/4.5.0/gnu-12.2.0)	4.5.0	4.5.0	local and IBEX	R-session.txt
+ape	5.8.1	5.8-1	-	local and IBEX	R-session.txt
+phylolm	2.6.5	2.6.5	-	local and IBEX	R-session.txt
+caper	1.0.4	1.0.4	-	local and IBEX	R-session.txt
+phangorn	2.12.1	2.12.1	-	local and IBEX	R-session.txt
+mvtnorm	1.3-3 (local), 1.4-1 (IBEX)	1.4-1	-	local and IBEX	R-session.txt
+GTDB-Tk	2.5.2 (module gtdb-tk/2.5.2), reference data R226	2.5.2, R226	2.5.2, R226	IBEX	gtdbtk.log
+FastTree	2.1.11 (FastTreeMP, module fasttree/2.1.11)	2.1.11 (OpenMP, 40 threads), -lg -gamma	FastTree 2, WAG+CAT	IBEX	FastTree log headers
+skani	0.3.1 (gtdb-tk 2.5.2 environment)	0.3.1	not named (fastANI stated)	IBEX	skani --version
+fastANI	1.34 (gtdb-tk 2.5.2 environment)	not used	fastANI (no version)	IBEX	fastANI --version
+Prokka	1.14.6 (module prokka/1.14.6)	1.14.6	1.14.6	IBEX	prokka --version
+Panaroo	1.5.2 (bioconda, private env under B_WORK/envs/panaroo)	not used	1.5.2	IBEX	panaroo --version
+Roary	3.13.0 (module roary/3.13.0), mafft 7.505	3.13.0	not stated (Panaroo stated)	IBEX	03_roary.sbatch
+geNomad	1.12.0 (conda env genomad-env), database 1.9	1.12.0, database 1.9	1.11.1	IBEX	geNomad module logs; genomad_db/version.txt
+DefenseFinder	3.0.0, models 3.1.0, MacSyFinder 2.1.4 (conda env defensefinder)	same environment	models 3.1.0, MacSyFinder 2.1.4	IBEX	run.log
+CRISPRCasTyper	1.8.0 (module crisprcastyper/1.8.0)	1.8.0	1.8.0	IBEX	module
+minimap2	2.31	2.31 (replicon vs RAK-PR)	2.31	IBEX	minimap2 --version
+samtools	1.16.1	1.16.1	-	IBEX	module
+KofamScan	1.0a with KOfam profiles of the project DRAM database (databases/dram/kofam_profiles, kofam_ko_list.tsv)	1.0a / DRAM KOfam profiles	1.0a	IBEX	module
+MMseqs2	14.7e284 (easy-rbh)	-	-	IBEX	module
+Python	3.13 (local); 3.12 (gtdb-tk environment on IBEX)	-	-	local and IBEX	-

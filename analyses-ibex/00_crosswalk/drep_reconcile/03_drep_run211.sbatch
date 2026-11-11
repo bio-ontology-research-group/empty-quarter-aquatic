@@ -1,23 +1,27 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --partition=batch
 #SBATCH --job-name=drep_aq_211
 #SBATCH --time=06:00:00
 #SBATCH --cpus-per-task=32
 #SBATCH --mem=120G
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/drep_reconcile/run211/slurm-%j.out
-#SBATCH --error=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/drep_reconcile/run211/slurm-%j.err
+#SBATCH --output=logs/slurm-%j.out
+#SBATCH --error=logs/slurm-%j.err
+: "${CONDA_ROOT:?set CONDA_ROOT; see analyses-ibex/env.example.sh}"
+: "${EQ_METAGENOMICS_SCRATCH:?set EQ_METAGENOMICS_SCRATCH; see analyses-ibex/env.example.sh}"
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
+: "${IBEX_SCRATCH:?set IBEX_SCRATCH; see analyses-ibex/env.example.sh}"
+: "${NEWKEY:?set NEWKEY; see analyses-ibex/env.example.sh}"
 
 set -euo pipefail
-BASE=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/drep_reconcile
+BASE=${EQ_WORK_DIR}/00_crosswalk/drep_reconcile
 RUN=$BASE/run211
 GDIR=$RUN/genomes
 THREADS=32
-NEWFA=/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/assembly_fasta/37_MR59-10_bin1_assembly.fa
+NEWFA=${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/assembly_fasta/37_MR59-10_bin1_assembly.fa
 NEWKEY=37_MR59-10_bin1
 
 mkdir -p "$RUN" "$GDIR"
-source /ibex/scratch/projects/c2014/rob/miniconda3/etc/profile.d/conda.sh
+source ${CONDA_ROOT}/etc/profile.d/conda.sh
 
 ###############################################################################
 # 1. Build 211-genome input: existing 210 staged symlinks + MR59-10 bin1
@@ -34,7 +38,7 @@ CK=$RUN/checkm2_mr59-10
 QR=$CK/quality_report.tsv
 if [ ! -s "$QR" ]; then
   conda activate checkm2
-  CHECKM2DB=/ibex/scratch/projects/c2014/rob/metagenomics/databases/checkm2/CheckM2_database/uniref100.KO.1.dmnd
+  CHECKM2DB=${EQ_METAGENOMICS_SCRATCH}/databases/checkm2/CheckM2_database/uniref100.KO.1.dmnd
   export CHECKM2DB
   mkdir -p "$RUN/newgenome"
   ln -sf "$NEWFA" "$RUN/newgenome/${NEWKEY}.fa"

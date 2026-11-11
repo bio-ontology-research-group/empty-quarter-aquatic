@@ -4,20 +4,20 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-echo "=== [1/6] File checksums (MANIFEST.tsv) ==="
+echo "=== [1/7] File checksums (MANIFEST.tsv) ==="
 python3 scripts/verify_manifest.py
 
-echo "=== [2/6] Genomes, proteins and metabolic models are the analysed files ==="
+echo "=== [2/7] Genomes, proteins and metabolic models are the analysed files ==="
 python3 scripts/verify_genomes.py
 
-echo "=== [3/6] Concordance with the Rub' al-Khali Pangenome Reference ==="
+echo "=== [3/7] Concordance with the Rub' al-Khali Pangenome Reference ==="
 python3 scripts/check_rakpr_concordance.py
 
-echo "=== [4/6] Manuscript numbers against the evidence tables ==="
+echo "=== [4/7] Manuscript numbers against the evidence tables ==="
 python3 scripts/audit_manuscript.py > /dev/null
 echo "audit_manuscript.py: all assertions passed."
 
-echo "=== [5/6] Phylogenetic regression, pangenome, cross-feeding and structural outputs ==="
+echo "=== [5/7] Phylogenetic regression, pangenome, cross-feeding and structural outputs ==="
 python3 - <<'PY'
 import csv, json
 from pathlib import Path
@@ -38,7 +38,7 @@ b = paf('MR60-2_contig_3_vs_rakpr.paf'); assert sum(int(x[9]) for x in b) == 298
 print("Verified regression, pangenome, cross-feeding, structural and replicon outputs.")
 PY
 
-echo "=== [6/6] Supplementary workbook structure ==="
+echo "=== [6/7] Supplementary workbook structure ==="
 python3 - <<'PY'
 import openpyxl
 wb = openpyxl.load_workbook('Supplementary_Tables_S1_to_S15.xlsx', data_only=True)
@@ -48,4 +48,10 @@ for name in expected:
     assert wb[name].max_row >= 5, name
 print(f"Verified {len(expected)} sheets.")
 PY
+
+echo "=== [7/7] Re-executed analyses (reproduction/) agree with the recorded comparison ==="
+for part in A_genomes B_comparative C_models; do
+  (cd "reproduction/$part" && python3 check_reproduction.py > /dev/null)
+  echo "reproduction/$part: every difference from the manuscript is listed with its cause."
+done
 echo "=== ALL CHECKS PASSED ==="

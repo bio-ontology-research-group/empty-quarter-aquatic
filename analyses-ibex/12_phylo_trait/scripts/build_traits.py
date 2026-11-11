@@ -3,10 +3,14 @@
 import csv
 from collections import defaultdict
 
-W   = "/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/12_phylo_trait"
-CA  = "/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/10_comment_analyses"
-CW  = "/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/crosswalk.tsv"
-SCAV= "/ibex/scratch/projects/c2014/rob/metagenomics/06_aquatic_scavenging/results/fba_scav2.tsv"
+import os
+for _v in ('EQ_METAGENOMICS_SCRATCH', 'EQ_WORK_DIR'):
+    if _v not in os.environ:
+        raise SystemExit(f"set environment variable {_v} (see analyses-ibex/env.example.sh)")
+W   = os.path.expandvars("${EQ_WORK_DIR}/12_phylo_trait")
+CA  = os.path.expandvars("${EQ_WORK_DIR}/10_comment_analyses")
+CW  = os.path.expandvars("${EQ_WORK_DIR}/00_crosswalk/crosswalk.tsv")
+SCAV= os.path.expandvars("${EQ_METAGENOMICS_SCRATCH}/06_aquatic_scavenging/results/fba_scav2.tsv")
 
 # ---- crosswalk: site/class/source + model-derived booleans
 rows=[]; cw={}

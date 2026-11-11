@@ -1,0 +1,41 @@
+genomes with output: 211  missing: 0
+
+=== ORGANOSULFUR SCAVENGING: per-genome score (# pathways >=66% complete) ===
+Site59 n,mean,sd: (131, 8.687, 2.861)
+Site60 n,mean,sd: (80, 8.287, 2.721)
+Site59 mean pathway completeness: (131, 25.907, 6.78)
+Site60 mean pathway completeness: (80, 25.614, 5.953)
+MWU os_score Site59 vs Site60 (z,p): (-1.048, 0.29457)
+
+=== per CATEGORY: fraction of genomes positive (>=66%) by site ===
+category           S59_frac S60_frac  (S59 n=131, S60 n=80)
+DMS                  0.420   0.225
+DMSP                 0.282   0.438
+choline-sulfate      0.000   0.000
+cys/met-deg          1.000   0.988
+cysteate             0.313   0.075
+isethionate          0.557   0.613
+methanethiol         0.000   0.000
+sulfoacetaldehyde    0.947   0.963
+sulfoacetate         0.076   0.087
+sulfolactate         0.427   0.438
+sulfonate            0.031   0.037
+sulfoquinovose       0.122   0.062
+taurine              0.893   0.850
+
+=== CONFOUND CHECK: organosulfur score by GTDB class x site (classes at both sites) ===
+class                    n59 mean59  n60 mean60
+Actinomycetes              1 13.00     5  9.20
+Alphaproteobacteria        4  8.75    35  8.71
+Bacilli                   50  7.60    19  7.95
+Bacteroidia                8  4.00     1  6.00
+Bradymonadia               1  2.00     1  6.00
+Gammaproteobacteria       65 10.18    18  8.00
+Rhodothermia               1  7.00     1  5.00
+
+=== INORGANIC S OXIDATION (sink vs flux): # ox pathways >=66% by site ===
+Site59 inorg_ox mean: (131, 0.397, 0.575)
+Site60 inorg_ox mean: (80, 0.95, 0.74)
+
+wrote results/scavenging_matrix.tsv
+EXIT=0

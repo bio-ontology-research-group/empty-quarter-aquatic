@@ -1,0 +1,1202 @@
+{
+ "Salinivibrio:panaroo": {
+  "counts": {
+   "genomes": 12,
+   "families": 5458,
+   "core90": 2236,
+   "core95": 2210,
+   "shell15_90": 2415,
+   "cloud_lt15": 807
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectA": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectD": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "mukB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   }
+  }
+ },
+ "Salinivibrio:roary_new": {
+  "counts": {
+   "genomes": 12,
+   "families": 7737,
+   "core90": 717,
+   "core95": 708,
+   "shell15_90": 5670,
+   "cloud_lt15": 1350
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectA": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectD": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "mukB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   }
+  }
+ },
+ "Salinivibrio:roary_origgff": {
+  "counts": {
+   "genomes": 12,
+   "families": 7733,
+   "core90": 717,
+   "core95": 708,
+   "shell15_90": 5665,
+   "cloud_lt15": 1351
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectA": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectD": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "mukB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   }
+  }
+ },
+ "Salinivibrio:original_roary": {
+  "counts": {
+   "genomes": 12,
+   "families": 7738,
+   "core90": 717,
+   "core95": 708,
+   "shell15_90": 5669,
+   "cloud_lt15": 1352
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectA": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "ectD": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   },
+   "mukB": {
+    "n_genomes": 12,
+    "fraction": 1.0
+   }
+  }
+ },
+ "Idiomarina:panaroo": {
+  "counts": {
+   "genomes": 10,
+   "families": 4639,
+   "core90": 1003,
+   "core95": 910,
+   "shell15_90": 3051,
+   "cloud_lt15": 585
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 10,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 10,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 10,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 3,
+    "fraction": 0.3
+   },
+   "ectA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Idiomarina:roary_new": {
+  "counts": {
+   "genomes": 10,
+   "families": 6141,
+   "core90": 279,
+   "core95": 201,
+   "shell15_90": 4482,
+   "cloud_lt15": 1380
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 10,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 10,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 10,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 2,
+    "fraction": 0.2
+   },
+   "ectA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Idiomarina:roary_origgff": {
+  "counts": {
+   "genomes": 10,
+   "families": 6138,
+   "core90": 280,
+   "core95": 202,
+   "shell15_90": 4482,
+   "cloud_lt15": 1376
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 10,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 10,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 10,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 2,
+    "fraction": 0.2
+   },
+   "ectA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Idiomarina:original_roary": {
+  "counts": {
+   "genomes": 10,
+   "families": 6137,
+   "core90": 280,
+   "core95": 202,
+   "shell15_90": 4481,
+   "cloud_lt15": 1376
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 10,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 10,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 10,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 2,
+    "fraction": 0.2
+   },
+   "ectA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Halomonas:panaroo": {
+  "counts": {
+   "genomes": 9,
+   "families": 3245,
+   "core90": 3243,
+   "core95": 3243,
+   "shell15_90": 1,
+   "cloud_lt15": 1
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectA": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "ectD": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Halomonas:roary_new": {
+  "counts": {
+   "genomes": 9,
+   "families": 3251,
+   "core90": 3237,
+   "core95": 3237,
+   "shell15_90": 8,
+   "cloud_lt15": 6
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectA": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "ectD": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Halomonas:roary_origgff": {
+  "counts": {
+   "genomes": 9,
+   "families": 3251,
+   "core90": 3237,
+   "core95": 3237,
+   "shell15_90": 8,
+   "cloud_lt15": 6
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectA": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "ectD": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Halomonas:original_roary": {
+  "counts": {
+   "genomes": 9,
+   "families": 3251,
+   "core90": 3237,
+   "core95": 3237,
+   "shell15_90": 8,
+   "cloud_lt15": 6
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectA": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "ectD": {
+    "n_genomes": 9,
+    "fraction": 1.0
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Vreelandella:panaroo": {
+  "counts": {
+   "genomes": 8,
+   "families": 4057,
+   "core90": 3842,
+   "core95": 3842,
+   "shell15_90": 94,
+   "cloud_lt15": 121
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "umuD": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectA": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "ectD": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Vreelandella:roary_new": {
+  "counts": {
+   "genomes": 8,
+   "families": 4174,
+   "core90": 3829,
+   "core95": 3829,
+   "shell15_90": 98,
+   "cloud_lt15": 247
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "umuD": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectA": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "ectD": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Vreelandella:roary_origgff": {
+  "counts": {
+   "genomes": 8,
+   "families": 4174,
+   "core90": 3829,
+   "core95": 3829,
+   "shell15_90": 101,
+   "cloud_lt15": 244
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "umuD": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectA": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "ectD": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Vreelandella:original_roary": {
+  "counts": {
+   "genomes": 8,
+   "families": 4174,
+   "core90": 3829,
+   "core95": 3829,
+   "shell15_90": 99,
+   "cloud_lt15": 246
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "umuD": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "ectA": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "ectD": {
+    "n_genomes": 8,
+    "fraction": 1.0
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Marinobacter:panaroo": {
+  "counts": {
+   "genomes": 5,
+   "families": 12199,
+   "core90": 54,
+   "core95": 54,
+   "shell15_90": 12145,
+   "cloud_lt15": 0
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "lexA": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "ectA": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 4,
+    "fraction": 0.8
+   },
+   "ectD": {
+    "n_genomes": 4,
+    "fraction": 0.8
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Marinobacter:roary_new": {
+  "counts": {
+   "genomes": 5,
+   "families": 14460,
+   "core90": 26,
+   "core95": 26,
+   "shell15_90": 14434,
+   "cloud_lt15": 0
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 4,
+    "fraction": 0.8
+   },
+   "lexA": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "ectA": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 4,
+    "fraction": 0.8
+   },
+   "ectD": {
+    "n_genomes": 4,
+    "fraction": 0.8
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Marinobacter:roary_origgff": {
+  "counts": {
+   "genomes": 5,
+   "families": 14459,
+   "core90": 26,
+   "core95": 26,
+   "shell15_90": 14433,
+   "cloud_lt15": 0
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 4,
+    "fraction": 0.8
+   },
+   "lexA": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "ectA": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 4,
+    "fraction": 0.8
+   },
+   "ectD": {
+    "n_genomes": 4,
+    "fraction": 0.8
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ },
+ "Marinobacter:original_roary": {
+  "counts": {
+   "genomes": 5,
+   "families": 14458,
+   "core90": 26,
+   "core95": 26,
+   "shell15_90": 14432,
+   "cloud_lt15": 0
+  },
+  "genes": {
+   "recA": {
+    "n_genomes": 4,
+    "fraction": 0.8
+   },
+   "lexA": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "dinB": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "umuC": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "umuD": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuA": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   },
+   "imuB": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "ectA": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "ectB": {
+    "n_genomes": 5,
+    "fraction": 1.0
+   },
+   "ectC": {
+    "n_genomes": 4,
+    "fraction": 0.8
+   },
+   "ectD": {
+    "n_genomes": 4,
+    "fraction": 0.8
+   },
+   "mukB": {
+    "n_genomes": 0,
+    "fraction": 0.0
+   }
+  }
+ }
+}

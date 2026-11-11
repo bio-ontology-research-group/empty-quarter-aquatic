@@ -1,11 +1,13 @@
 #!/bin/bash
+: "${CONDA_ROOT:?set CONDA_ROOT; see analyses-ibex/env.example.sh}"
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
 # Wait for the geNomad array to drain, then run the target-gene/contig intersection
 # and print a Site-60-prioritized summary. Safe to re-run.
 set -uo pipefail
-BASE=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/04_plasmid_hgt
+BASE=${EQ_WORK_DIR}/04_plasmid_hgt
 JOB=${1:-47744785}
 
-while squeue -u hohndor -j "$JOB" -h 2>/dev/null | grep -q .; do
+while squeue -u "$USER" -j "$JOB" -h 2>/dev/null | grep -q .; do
   sleep 60
 done
 echo "[finalize] array $JOB drained"
@@ -16,7 +18,7 @@ sacct -j "$JOB" --format=JobID,State,ExitCode -n 2>/dev/null | grep -vE 'COMPLET
 DONE=$(ls "$BASE"/genomad_out/*/*_summary/*_plasmid_summary.tsv 2>/dev/null | wc -l)
 echo "[finalize] genomes with geNomad summary: $DONE / 211"
 
-source /ibex/scratch/projects/c2014/rob/miniconda3/etc/profile.d/conda.sh
+source ${CONDA_ROOT}/etc/profile.d/conda.sh
 conda activate genomad-env
 cd "$BASE"
 python intersect_targets.py

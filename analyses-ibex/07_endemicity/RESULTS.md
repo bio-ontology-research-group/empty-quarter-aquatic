@@ -1,3 +1,5 @@
+> **Correction (2026-11).** The per-contig skani `--qi` numbers below (150/51/9) let a single matching contig classify a whole genome. The manuscript now uses the genome-level fastANI comparison: `results/endemicity_per_genome_fastani.tsv` (210 genomes; 122 cosmopolitan, 64 regional, 24 unmatched; 88 without species-level match; Site 60 44/80, Site 59 44/130), rebuilt by `scripts/make_fastani_table.py`. The tables below are the original analysis and are kept for the record.
+
 # Analysis 07 — endemicity vs cosmopolitanism (Magnus analysis #7)
 
 Question: are the 211 Rub' al Khali aquatic culture-derived genomes endemic, or part of the
@@ -8,7 +10,7 @@ catalogs; bin by best-hit ANI.
 
 - **GTDB r226 species representatives (143,614 genomes)** — queried via the pre-built skani
   database that ships with the IBEX GTDB-Tk r226 reference data
-  (`/ibex/reference/KSL/gtdb-tk/release226/skani/database`). This is the primary global
+  (`${GTDBTK_REFERENCE}/release226/skani/database`). This is the primary global
   comparison set: every species cluster currently named in GTDB, drawn from isolates and
   environmental MAGs worldwide. No download needed.
 - **GEM (Nayfach et al. 2021, "A genomic catalog of Earth's microbiomes")** — 52,515 environmental
@@ -113,4 +115,4 @@ contributes the lineages most distant from any sequenced genome.
 - `results/endemicity_per_genome.tsv` — per-genome best-hit ANI, catalog, endemicity bin
 - `results/endemicity_summary.txt` — the breakdown table
 - `results/endemicity_figure.png` — ANI distribution + bin breakdown by site/source
-- On IBEX: `/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/07_endemicity/`
+- On IBEX: `${EQ_WORK_DIR}/07_endemicity/`

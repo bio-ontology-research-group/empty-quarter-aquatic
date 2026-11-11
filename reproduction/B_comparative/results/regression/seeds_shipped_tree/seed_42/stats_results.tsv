@@ -1,0 +1,13 @@
+trait	S59_prev	S60_prev	n_pos	n_neg	D	D_p_random	D_p_brownian	glm_coef	glm_p	glm_class_site_p	phyloglm_coef	phyloglm_p	phyloglm_alpha	note	interpretation
+umuC_tls	0.244	0.000	32	179	-0.246	0	0.941	-18.437	0.988	0.994	-3.220	0.184	2.85		no site difference
+ectoine	0.473	0.225	80	131	-0.029	0	0.623	-1.130	0.000412	1.96e-05	-0.001	0.995	2.22		tracks lineage turnover
+kdp_potassium	0.053	0.400	39	172	0.132	0	0.178	2.469	4.26e-08	4.63e-08	0.186	0.55	5.98		tracks lineage turnover
+cysteate	0.290	0.075	44	167	0.181	0	0.087	-1.617	0.000521	0.00815	-0.000	1	14.4		tracks lineage turnover
+taurine_dox	0.031	0.037	7	204	-0.039	0	0.55	0.213	0.784	0.854	0.000	1	3.1		no site difference
+dsrAB	0.000	0.013	1	210	NA	NA	NA	NA	NA	NA	NA	NA	NA	too few positives (low power)	low power
+sox_thiosulf	0.466	0.412	94	117	0.141	0	0.103	-0.216	0.451	0.0588	-0.063	0.784	5.69		no site difference
+nif_nitrogenase	0.000	0.037	3	208	-1.421	0	0.986	18.321	0.994	0.997	0.000	1	2.3		no site difference
+rubisco_cbb	0.000	0.075	6	205	-0.611	0	0.918	19.054	0.994	0.996	NA	NA	NA	 phyloglm_err	no site difference
+hyd_nife	0.153	0.362	49	162	0.261	0	0.018	1.149	0.000632	0.575	0.165	0.513	4.77		tracks lineage turnover
+t4ss_conj	0.023	0.175	17	194	0.499	0	0.008	2.203	0.000756	0.159	1.398	0.0131	18.4		site-associated beyond phylogeny
+nir_denit	0.260	0.200	50	161	0.282	0	0.015	-0.338	0.325	0.154	0.114	0.695	15.9		no site difference

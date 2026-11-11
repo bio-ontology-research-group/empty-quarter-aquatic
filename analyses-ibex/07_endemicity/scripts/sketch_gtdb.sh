@@ -1,10 +1,12 @@
 #!/bin/bash
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
+: "${GTDBTK_REFERENCE:?set GTDBTK_REFERENCE; see analyses-ibex/env.example.sh}"
 # Stage 1a: build a skani sketch database of all GTDB r226 species-rep genomes (143,614).
 # Done once; reused by skani search for the 211 queries.
 set -uo pipefail
-SK=/ibex/sw/rl9c/gtdb-tk/2.5.2/rl9.4_conda3/Miniconda3/envs/gtdbtk_v2.5.2/bin/skani
-WD=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/07_endemicity
-GPDIR=/ibex/reference/KSL/gtdb-tk/release226/skani
+SK=${SKANI:-skani}
+WD=${EQ_WORK_DIR}/07_endemicity
+GPDIR=${GTDBTK_REFERENCE}/release226/skani
 DB=$WD/gtdb226_skani_db
 
 # absolute paths to all reference genome fastas

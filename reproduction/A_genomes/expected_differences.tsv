@@ -1,0 +1,23 @@
+id	expected_status	cause
+pf_g	differs	Definition of the count. The manuscript's 16 genomes follow geNomad's marker annotation (analyses-ibex/04_plasmid_hgt/rubisco_contig_class.tsv), not a Pfam search. hmmsearch --cut_ga with PF02788 on the analysed proteins finds the RuBisCO_large_N domain in 82 genomes: 53 carry the Form IV RuBisCO-like protein MtnW (KOfam K08965, mostly Site 59), 11 carry RuBisCO proper (K01601), 18 neither above threshold. The statement "Sixteen genomes ... encoded a Pfam PF02788 RuBisCO large-chain domain" is not true of a PF02788 search.
+pf_c	differs	as pf_g (85 PF02788 proteins at the Pfam gathering threshold versus 18 geNomad-labelled genes)
+pf_59	differs	as pf_g (52 Site 59 genomes, almost all MtnW-type)
+pf_60	differs	as pf_g (30 Site 60 genomes)
+pf_59set	differs	as pf_g; the five named Site 59 genomes are all among the 52 re-run hits
+pf_set	agreement below floor	as pf_g; per-genome presence differs for 66 genomes, all of them PF02788 hits absent from the geNomad list
+cbb6_prk	differs	KOfam K00855 (phosphoribulokinase) is below its KOfam threshold in every genome, in the original targeted scan (10_comment_analyses/SUMMARY.md, "detection failure") and in the full KofamScan re-run. The RuBisCO-with-prkB co-encoding stated at sections/03_results.tex:217 rests on the metabolic models (part C), not on a marker search.
+rbcL_S60_set	differs	KOfam K01601 is found in nine Site 60 genomes: the six CBB-competent genomes named in the text plus EQ60_MAG18 (Rubrivivax) and EQ60_MAG27/28 (Hydrogenophaga), which are not CBB-competent in the models. Not a contradiction of the text's model-based "six"; recorded for completeness.
+gunc5_comp	differs	Manuscript states 99.78-100.00% CheckM2 completeness for MR59-1, MR59-77, MR59-83, MR60-6, MR60-9 (sections/02_methods.tex:36); the archived CheckM2 table gives a minimum of 99.99. Source of 99.78 not found in the package.
+S7_Alphaproteobacteria_comp	differs	Table S7 states 99.88 for the three Alphaproteobacteria isolates; archived CheckM2 1.1.0 values average 99.94.
+S8_Alphaproteobacteria_comp	differs	Table S8 states 87.9 for 36 Alphaproteobacteria MAGs; archived CheckM2 1.1.0 values average 87.38 (the Table S8 per-genome column, CheckM2 1.0.2 screening values, gives the manuscript value).
+sload_b59	differs	Original analyze.py used the crosswalk class, which labels MR59-10 (GTDB: Actinomycetes) as Bacilli; with the GTDB class the Site 59 Bacilli mean is 1.42, not 1.41.
+t4ss_genera	differs	sections/replicon-details.tex:2 lists five genera for the 14 Site 60 virB4/virD4 genomes; the trait calls (archived and re-run, identical) span ten genera (also Aquibium, Bacillus_A, Hyphococcus, Pseudomonas_E, Sphingosinicella).
+sp_un	differs	One genome changes at the ANI boundary: EQ60_MAG09 (FLYE-MetaBAT2-60-MD1.26, Sphingosinicella) was unassigned in the original (closest placement ANI 94.89, Table S8) and is now assigned to s__Sphingosinicella sp963974575 at skani ANI 95.0 / AF 0.758 (radius 95.0). Same GTDB-Tk version and release; ANI estimate at the radius edge. A second genome (MR59-29, Psychrobacter) changes between two named species of a dense complex (sp003530515 -> immobilis_A, both ~96% ANI), which does not alter the counts.
+sp_un_pct	differs	as sp_un (97/211 = 46.0% instead of 98/211 = 46.4%)
+sp_un_mag	differs	as sp_un (62/87 = 71.3% instead of 72.4%)
+sp_un_ga	differs	as sp_un (61/97 = 62.9% instead of 63.3%)
+sp_un_60	differs	as sp_un (41/80 = 51.2% instead of 52.5%)
+sp_as	differs	as sp_un (114 instead of 113 named species)
+sp_as_pct	differs	as sp_un (54.0% instead of 53.6%)
+S8_Alphaproteobacteria_unsp	differs	as sp_un (EQ60_MAG09 is an Alphaproteobacteria MAG: 25 instead of 26 unassigned)
+gc_magonly	differs	The text (sections/03_results.tex:126) compares isolates with "MAG-only assemblies", but the archived computation (10_comment_analyses/analyze.py, SUMMARY.md) used all 87 MAGs; that reproduces 59.6. Restricted to MAGs in MAG-only SGCs the median is 61.9.

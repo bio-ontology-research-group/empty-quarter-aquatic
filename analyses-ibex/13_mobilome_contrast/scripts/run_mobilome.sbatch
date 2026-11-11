@@ -1,22 +1,24 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --partition=batch
 #SBATCH --job-name=aq_mob
 #SBATCH --time=06:00:00
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=24G
 #SBATCH --array=0-20
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/13_mobilome_contrast/logs/mob_%A_%a.log
+#SBATCH --output=logs/mob_%A_%a.log
+: "${CCTYPER_DB:?set CCTYPER_DB; see analyses-ibex/env.example.sh}"
+: "${CONDA_ROOT:?set CONDA_ROOT; see analyses-ibex/env.example.sh}"
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
 
 set -uo pipefail
-W=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/13_mobilome_contrast
+W=${EQ_WORK_DIR}/13_mobilome_contrast
 TASKS=$W/tasks.tsv
 NTASKS=21
 TID=${SLURM_ARRAY_TASK_ID:-0}
 
 module load crisprcastyper/1.8.0
-CCDB=/ibex/sw/rl9c/crisprcastyper/1.8.0/rl9.1_conda3/Miniconda3/envs/cctyper/db
-source /ibex/scratch/projects/c2014/rob/miniconda3/etc/profile.d/conda.sh
+CCDB=${CCTYPER_DB}
+source ${CONDA_ROOT}/etc/profile.d/conda.sh
 conda activate defensefinder
 
 i=-1

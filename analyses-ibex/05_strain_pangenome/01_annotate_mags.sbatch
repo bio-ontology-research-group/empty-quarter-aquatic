@@ -1,19 +1,20 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --partition=batch
 #SBATCH --job-name=mag_prokka
 #SBATCH --time=03:00:00
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=24G
 #SBATCH --array=0-10
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/05_strain_pangenome/logs/prokka_%A_%a.out
-#SBATCH --error=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/05_strain_pangenome/logs/prokka_%A_%a.err
+#SBATCH --output=logs/prokka_%A_%a.out
+#SBATCH --error=logs/prokka_%A_%a.err
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
+: "${IBEX_SCRATCH:?set IBEX_SCRATCH; see analyses-ibex/env.example.sh}"
 
 set -euo pipefail
 module load prokka/1.14.6
 
-MFA=/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/EQ_MAG_TN_updated/MAG_assembly_fasta
-OUT=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/05_strain_pangenome/mag_prokka
+MFA=${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/EQ_MAG_TN_updated/MAG_assembly_fasta
+OUT=${EQ_WORK_DIR}/05_strain_pangenome/mag_prokka
 
 # 11 MAG keys missing prokka GFFs
 KEYS=(

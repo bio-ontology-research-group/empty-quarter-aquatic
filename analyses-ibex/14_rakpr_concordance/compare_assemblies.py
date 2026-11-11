@@ -2,7 +2,11 @@ import csv,hashlib,sys,os,subprocess
 W=sys.argv[1]
 xw=list(csv.DictReader(open(f'{W}/xw.tsv'),delimiter='\t'))
 man={r['id']:r for r in csv.DictReader(open(f'{W}/manifest.tsv'),delimiter='\t') if r['kind']=='assembly'}
-inp={r['genome_id']:r['genome_path'] for r in csv.DictReader(open('/ibex/project/c2014/alelopezv/eqmgc/inputs.tsv'),delimiter='\t')}
+import os
+for _v in ('EQ_RAKPR_DIR',):
+    if _v not in os.environ:
+        raise SystemExit(f"set environment variable {_v} (see analyses-ibex/env.example.sh)")
+inp={r['genome_id']:r['genome_path'] for r in csv.DictReader(open(os.path.expandvars('${EQ_RAKPR_DIR}/inputs.tsv')),delimiter='\t')}
 comp=str.maketrans('ACGTNacgtn','TGCANTGCAN')
 def stats(p):
     seqs=[];cur=[]

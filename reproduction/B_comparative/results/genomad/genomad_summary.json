@@ -1,0 +1,115 @@
+{
+ "genomes_with_genomad": 211,
+ "missing": [],
+ "family_by_class": {
+  "nifD:chromosome": 6,
+  "nifK:chromosome": 6,
+  "rbcL:chromosome": 14,
+  "rbcL:plasmid": 4,
+  "rbcS:chromosome": 18,
+  "soxA:chromosome": 38,
+  "soxB:chromosome": 1,
+  "soxY:chromosome": 25,
+  "soxY:plasmid": 1,
+  "soxZ:chromosome": 16
+ },
+ "rbcL_copies": 18,
+ "rbcL_genomes": 16,
+ "rbcL_genomes_by_site": {
+  "S60": 11,
+  "S59": 5
+ },
+ "rbcL_plasmid": [
+  [
+   "EQ60_MAG03",
+   "ctg1401",
+   233984
+  ],
+  [
+   "EQ60_MAG40",
+   "ctg8311",
+   20720
+  ],
+  [
+   "MR60-2",
+   "contig_3",
+   233985
+  ],
+  [
+   "MR60-28",
+   "contig_1",
+   233987
+  ]
+ ],
+ "rbcL_site59_genomes": [
+  "EQ59_MAG29",
+  "EQ59_MAG32",
+  "EQ59_MAG40",
+  "MR59-84",
+  "MR59-85"
+ ],
+ "rbcL_site59_classes": {
+  "chromosome": 5
+ },
+ "sox_core_copies": 81,
+ "sox_core_chromosomal": 80,
+ "nifDK_by_class": {
+  "nifK:chromosome": 6,
+  "nifD:chromosome": 6
+ },
+ "conjscan_genes_by_site_class": {
+  "S59:chromosome": 263,
+  "S59:plasmid": 71,
+  "S60:chromosome": 307,
+  "S60:plasmid": 124
+ },
+ "conjscan_genes_total": 765,
+ "conjscan_genes_plasmid": 195,
+ "conjscan_genes_chromosome": 570,
+ "replicon_contigs": [
+  {
+   "genome": "MR60-2",
+   "site": "S60",
+   "contig": "contig_3",
+   "length": 233985,
+   "class": "plasmid",
+   "plasmid_score": "0.9717",
+   "topology": "No terminal repeats",
+   "n_genes_genomad": "216",
+   "conjugation_genes": "NA"
+  },
+  {
+   "genome": "MR60-28",
+   "site": "S60",
+   "contig": "contig_1",
+   "length": 233987,
+   "class": "plasmid",
+   "plasmid_score": "0.9705",
+   "topology": "No terminal repeats",
+   "n_genes_genomad": "216",
+   "conjugation_genes": "NA"
+  },
+  {
+   "genome": "EQ60_MAG03",
+   "site": "S60",
+   "contig": "ctg1401",
+   "length": 233984,
+   "class": "plasmid",
+   "plasmid_score": "0.9705",
+   "topology": "No terminal repeats",
+   "n_genes_genomad": "219",
+   "conjugation_genes": "NA"
+  },
+  {
+   "genome": "EQ60_MAG40",
+   "site": "S60",
+   "contig": "ctg8311",
+   "length": 20720,
+   "class": "plasmid",
+   "plasmid_score": "0.9103",
+   "topology": "No terminal repeats",
+   "n_genes_genomad": "22",
+   "conjugation_genes": "NA"
+  }
+ ]
+}

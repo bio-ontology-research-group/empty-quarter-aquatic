@@ -1,19 +1,21 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --partition=batch
 #SBATCH --job-name=drep_aq_reconcile
 #SBATCH --time=06:00:00
 #SBATCH --cpus-per-task=32
 #SBATCH --mem=120G
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/drep_reconcile/slurm-%j.out
-#SBATCH --error=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/drep_reconcile/slurm-%j.err
+#SBATCH --output=logs/slurm-%j.out
+#SBATCH --error=logs/slurm-%j.err
+: "${CONDA_ROOT:?set CONDA_ROOT; see analyses-ibex/env.example.sh}"
+: "${EQ_METAGENOMICS_SCRATCH:?set EQ_METAGENOMICS_SCRATCH; see analyses-ibex/env.example.sh}"
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
 
 set -euo pipefail
-BASE=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/drep_reconcile
+BASE=${EQ_WORK_DIR}/00_crosswalk/drep_reconcile
 GDIR=$BASE/genomes
 THREADS=32
 
-source /ibex/scratch/projects/c2014/rob/miniconda3/etc/profile.d/conda.sh
+source ${CONDA_ROOT}/etc/profile.d/conda.sh
 
 echo "=== staged genomes ==="
 ls "$GDIR"/*.fa | wc -l
@@ -26,7 +28,7 @@ QR=$CHECKM2_OUT/quality_report.tsv
 if [ ! -s "$QR" ]; then
   conda activate checkm2
   echo "=== running CheckM2 predict ==="
-  CHECKM2DB=/ibex/scratch/projects/c2014/rob/metagenomics/databases/checkm2/CheckM2_database/uniref100.KO.1.dmnd
+  CHECKM2DB=${EQ_METAGENOMICS_SCRATCH}/databases/checkm2/CheckM2_database/uniref100.KO.1.dmnd
   export CHECKM2DB
   DBOPT="--database_path $CHECKM2DB"
   echo "DBOPT=$DBOPT"

@@ -1,17 +1,18 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --partition=batch
 #SBATCH --job-name=aq_seqkit
 #SBATCH --time=00:30:00
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=8G
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/10_comment_analyses/seqkit_%j.log
+#SBATCH --output=logs/seqkit_%j.log
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
+: "${IBEX_SCRATCH:?set IBEX_SCRATCH; see analyses-ibex/env.example.sh}"
 
 set -euo pipefail
 module load seqkit/2.10.1
-W=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/10_comment_analyses
-CW=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/crosswalk.tsv
-B=/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025
+W=${EQ_WORK_DIR}/10_comment_analyses
+CW=${EQ_WORK_DIR}/00_crosswalk/crosswalk.tsv
+B=${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025
 WGSDIR=$B/WGS_assembly_data_final/assembly_fasta
 MAGDIR=$B/EQ_MAG_TN_updated/MAG_assembly_fasta
 cd $W

@@ -1,0 +1,1037 @@
+{
+ "contigs": {
+  "MR60-2": {
+   "length_bp": 233985,
+   "package_orfs": 224
+  },
+  "MR60-28": {
+   "length_bp": 233987,
+   "package_orfs": 222
+  },
+  "EQ60_MAG03": {
+   "length_bp": 233984,
+   "package_orfs": 219
+  },
+  "EQ60_MAG40": {
+   "length_bp": 20720,
+   "package_orfs": 22
+  }
+ },
+ "pairwise": {
+  "MR60-2_vs_MR60-28": {
+   "primary_blocks": 2,
+   "query_bases_aligned": 233977,
+   "matches": 233974,
+   "alignment_columns": 233978,
+   "identity": 0.999983,
+   "query_fraction": 1.0,
+   "strands": [
+    "+"
+   ],
+   "blocks": [
+    [
+     0,
+     225905,
+     "+",
+     8082,
+     233987
+    ],
+    [
+     225913,
+     233985,
+     "+",
+     10,
+     8082
+    ]
+   ]
+  },
+  "MR60-2_vs_EQ60_MAG03": {
+   "primary_blocks": 2,
+   "query_bases_aligned": 233987,
+   "matches": 233976,
+   "alignment_columns": 233987,
+   "identity": 0.999953,
+   "query_fraction": 1.0,
+   "strands": [
+    "+"
+   ],
+   "blocks": [
+    [
+     0,
+     184318,
+     "+",
+     49669,
+     233984
+    ],
+    [
+     184316,
+     233985,
+     "+",
+     0,
+     49669
+    ]
+   ]
+  },
+  "MR60-28_vs_MR60-2": {
+   "primary_blocks": 2,
+   "query_bases_aligned": 233977,
+   "matches": 233974,
+   "alignment_columns": 233978,
+   "identity": 0.999983,
+   "query_fraction": 1.0,
+   "strands": [
+    "+"
+   ],
+   "blocks": [
+    [
+     10,
+     8082,
+     "+",
+     225913,
+     233985
+    ],
+    [
+     8082,
+     233987,
+     "+",
+     0,
+     225905
+    ]
+   ]
+  },
+  "MR60-28_vs_EQ60_MAG03": {
+   "primary_blocks": 2,
+   "query_bases_aligned": 233979,
+   "matches": 233969,
+   "alignment_columns": 233980,
+   "identity": 0.999953,
+   "query_fraction": 1.0,
+   "strands": [
+    "+"
+   ],
+   "blocks": [
+    [
+     10,
+     192400,
+     "+",
+     41597,
+     233984
+    ],
+    [
+     192398,
+     233987,
+     "+",
+     0,
+     41589
+    ]
+   ]
+  },
+  "EQ60_MAG03_vs_MR60-2": {
+   "primary_blocks": 2,
+   "query_bases_aligned": 233984,
+   "matches": 233976,
+   "alignment_columns": 233987,
+   "identity": 0.999953,
+   "query_fraction": 1.0,
+   "strands": [
+    "+"
+   ],
+   "blocks": [
+    [
+     0,
+     49669,
+     "+",
+     184316,
+     233985
+    ],
+    [
+     49669,
+     233984,
+     "+",
+     0,
+     184318
+    ]
+   ]
+  },
+  "EQ60_MAG03_vs_MR60-28": {
+   "primary_blocks": 2,
+   "query_bases_aligned": 233976,
+   "matches": 233969,
+   "alignment_columns": 233980,
+   "identity": 0.999953,
+   "query_fraction": 1.0,
+   "strands": [
+    "+"
+   ],
+   "blocks": [
+    [
+     0,
+     41589,
+     "+",
+     192398,
+     233987
+    ],
+    [
+     41597,
+     233984,
+     "+",
+     10,
+     192400
+    ]
+   ]
+  },
+  "EQ60_MAG40_vs_MR60-2": {
+   "primary_blocks": 2,
+   "query_bases_aligned": 20472,
+   "matches": 20469,
+   "alignment_columns": 20486,
+   "identity": 0.99917,
+   "query_fraction": 0.988,
+   "strands": [
+    "-"
+   ],
+   "blocks": [
+    [
+     0,
+     4326,
+     "-",
+     104071,
+     108398
+    ],
+    [
+     4574,
+     20720,
+     "-",
+     87595,
+     103754
+    ]
+   ]
+  },
+  "EQ60_MAG40_vs_MR60-28": {
+   "primary_blocks": 2,
+   "query_bases_aligned": 20472,
+   "matches": 20469,
+   "alignment_columns": 20486,
+   "identity": 0.99917,
+   "query_fraction": 0.988,
+   "strands": [
+    "-"
+   ],
+   "blocks": [
+    [
+     0,
+     4326,
+     "-",
+     112152,
+     116479
+    ],
+    [
+     4574,
+     20720,
+     "-",
+     95676,
+     111835
+    ]
+   ]
+  },
+  "EQ60_MAG40_vs_EQ60_MAG03": {
+   "primary_blocks": 2,
+   "query_bases_aligned": 20472,
+   "matches": 20469,
+   "alignment_columns": 20486,
+   "identity": 0.99917,
+   "query_fraction": 0.988,
+   "strands": [
+    "-"
+   ],
+   "blocks": [
+    [
+     0,
+     4326,
+     "-",
+     153739,
+     158066
+    ],
+    [
+     4574,
+     20720,
+     "-",
+     137263,
+     153422
+    ]
+   ]
+  }
+ },
+ "prokka": {
+  "MR60-2": {
+   "n_cds_prokka": 222,
+   "rubisco_large_genes": [
+    [
+     95351,
+     96730,
+     "cbbM",
+     "Ribulose bisphosphate carboxylase"
+    ]
+   ],
+   "hydrogenase_related_genes": 19,
+   "hydrogenase_span_bp": [
+    18468,
+    172426
+   ],
+   "named_genes_within_15kb_of_rubisco": [
+    [
+     81100,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     81788,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     83171,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     84154,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     85698,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     86270,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     89051,
+     "cmpR",
+     "HTH-type transcriptional activator CmpR"
+    ],
+    [
+     90105,
+     "fbp",
+     "Fructose-1%2C6-bisphosphatase class 1"
+    ],
+    [
+     91153,
+     "cfxP",
+     "Phosphoribulokinase%2C chromosomal"
+    ],
+    [
+     92037,
+     "tktB",
+     "Transketolase 2"
+    ],
+    [
+     94047,
+     "pgk",
+     "Phosphoglycerate kinase"
+    ],
+    [
+     94223,
+     "fbaA",
+     "Fructose-bisphosphate aldolase class 2"
+    ],
+    [
+     95351,
+     "cbbM",
+     "Ribulose bisphosphate carboxylase"
+    ],
+    [
+     97151,
+     "rpe",
+     "Ribulose-phosphate 3-epimerase"
+    ],
+    [
+     97960,
+     "-",
+     "Periplasmic [NiFeSe] hydrogenase small subunit"
+    ],
+    [
+     98904,
+     "-",
+     "Periplasmic [NiFeSe] hydrogenase large subunit"
+    ],
+    [
+     100619,
+     "hoxK",
+     "Uptake hydrogenase small subunit"
+    ],
+    [
+     101721,
+     "hoxL",
+     "Uptake hydrogenase large subunit"
+    ],
+    [
+     103527,
+     "hupC",
+     "putative Ni/Fe-hydrogenase B-type cytochrome subun"
+    ],
+    [
+     104248,
+     "hyaD",
+     "Hydrogenase 1 maturation protease"
+    ],
+    [
+     104862,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     105515,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     105982,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     106428,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     107273,
+     "norV",
+     "Anaerobic nitric oxide reductase flavorubredoxin"
+    ],
+    [
+     107494,
+     "hybE",
+     "Hydrogenase-2 operon protein HybE"
+    ],
+    [
+     108009,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     109114,
+     "hypA",
+     "Hydrogenase maturation factor HypA"
+    ],
+    [
+     109455,
+     "hypB",
+     "Hydrogenase maturation factor HypB"
+    ],
+    [
+     110316,
+     "hypF",
+     "Carbamoyltransferase HypF"
+    ]
+   ],
+   "cbb_operon_names_found": [
+    "fbp",
+    "tktB",
+    "pgk",
+    "fbaA",
+    "cbbM",
+    "rpe"
+   ]
+  },
+  "MR60-28": {
+   "n_cds_prokka": 219,
+   "rubisco_large_genes": [
+    [
+     103432,
+     104811,
+     "cbbM",
+     "Ribulose bisphosphate carboxylase"
+    ]
+   ],
+   "hydrogenase_related_genes": 19,
+   "hydrogenase_span_bp": [
+    26550,
+    180508
+   ],
+   "named_genes_within_15kb_of_rubisco": [
+    [
+     89181,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     89869,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     91252,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     92235,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     93779,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     94351,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     97132,
+     "cmpR",
+     "HTH-type transcriptional activator CmpR"
+    ],
+    [
+     98186,
+     "fbp",
+     "Fructose-1%2C6-bisphosphatase class 1"
+    ],
+    [
+     99234,
+     "cfxP",
+     "Phosphoribulokinase%2C chromosomal"
+    ],
+    [
+     100118,
+     "tktB",
+     "Transketolase 2"
+    ],
+    [
+     102128,
+     "pgk",
+     "Phosphoglycerate kinase"
+    ],
+    [
+     102304,
+     "fbaA",
+     "Fructose-bisphosphate aldolase class 2"
+    ],
+    [
+     103432,
+     "cbbM",
+     "Ribulose bisphosphate carboxylase"
+    ],
+    [
+     105232,
+     "rpe",
+     "Ribulose-phosphate 3-epimerase"
+    ],
+    [
+     106041,
+     "-",
+     "Periplasmic [NiFeSe] hydrogenase small subunit"
+    ],
+    [
+     106985,
+     "-",
+     "Periplasmic [NiFeSe] hydrogenase large subunit"
+    ],
+    [
+     108700,
+     "hoxK",
+     "Uptake hydrogenase small subunit"
+    ],
+    [
+     109802,
+     "hoxL",
+     "Uptake hydrogenase large subunit"
+    ],
+    [
+     111608,
+     "hupC",
+     "putative Ni/Fe-hydrogenase B-type cytochrome subun"
+    ],
+    [
+     112329,
+     "hyaD",
+     "Hydrogenase 1 maturation protease"
+    ],
+    [
+     112943,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     113596,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     114063,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     114509,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     115354,
+     "norV",
+     "Anaerobic nitric oxide reductase flavorubredoxin"
+    ],
+    [
+     115575,
+     "hybE",
+     "Hydrogenase-2 operon protein HybE"
+    ],
+    [
+     116090,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     117195,
+     "hypA",
+     "Hydrogenase maturation factor HypA"
+    ],
+    [
+     117536,
+     "hypB",
+     "Hydrogenase maturation factor HypB"
+    ],
+    [
+     118397,
+     "hypF",
+     "Carbamoyltransferase HypF"
+    ]
+   ],
+   "cbb_operon_names_found": [
+    "fbp",
+    "tktB",
+    "pgk",
+    "fbaA",
+    "cbbM",
+    "rpe"
+   ]
+  },
+  "EQ60_MAG03": {
+   "n_cds_prokka": 225,
+   "rubisco_large_genes": [
+    [
+     145019,
+     146398,
+     "cbbM",
+     "Ribulose bisphosphate carboxylase"
+    ]
+   ],
+   "hydrogenase_related_genes": 19,
+   "hydrogenase_span_bp": [
+    68137,
+    222092
+   ],
+   "named_genes_within_15kb_of_rubisco": [
+    [
+     130768,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     131456,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     132839,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     133822,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     135366,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     135938,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     138719,
+     "cmpR",
+     "HTH-type transcriptional activator CmpR"
+    ],
+    [
+     139773,
+     "fbp",
+     "Fructose-1%2C6-bisphosphatase class 1"
+    ],
+    [
+     140821,
+     "cfxP",
+     "Phosphoribulokinase%2C chromosomal"
+    ],
+    [
+     141705,
+     "tktB",
+     "Transketolase 2"
+    ],
+    [
+     143715,
+     "pgk",
+     "Phosphoglycerate kinase"
+    ],
+    [
+     143891,
+     "fbaA",
+     "Fructose-bisphosphate aldolase class 2"
+    ],
+    [
+     145019,
+     "cbbM",
+     "Ribulose bisphosphate carboxylase"
+    ],
+    [
+     146819,
+     "rpe",
+     "Ribulose-phosphate 3-epimerase"
+    ],
+    [
+     147628,
+     "-",
+     "Periplasmic [NiFeSe] hydrogenase small subunit"
+    ],
+    [
+     148572,
+     "-",
+     "Periplasmic [NiFeSe] hydrogenase large subunit"
+    ],
+    [
+     150287,
+     "hoxK",
+     "Uptake hydrogenase small subunit"
+    ],
+    [
+     151389,
+     "hoxL",
+     "Uptake hydrogenase large subunit"
+    ],
+    [
+     153195,
+     "hupC",
+     "putative Ni/Fe-hydrogenase B-type cytochrome subun"
+    ],
+    [
+     153916,
+     "hyaD",
+     "Hydrogenase 1 maturation protease"
+    ],
+    [
+     154530,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     155183,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     155650,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     156096,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     156941,
+     "norV",
+     "Anaerobic nitric oxide reductase flavorubredoxin"
+    ],
+    [
+     157162,
+     "hybE",
+     "Hydrogenase-2 operon protein HybE"
+    ],
+    [
+     157677,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     158782,
+     "hypA",
+     "Hydrogenase maturation factor HypA"
+    ],
+    [
+     159123,
+     "hypB",
+     "Hydrogenase maturation factor HypB"
+    ],
+    [
+     159984,
+     "hypF",
+     "Carbamoyltransferase HypF"
+    ]
+   ],
+   "cbb_operon_names_found": [
+    "fbp",
+    "tktB",
+    "pgk",
+    "fbaA",
+    "cbbM",
+    "rpe"
+   ]
+  },
+  "EQ60_MAG40": {
+   "n_cds_prokka": 22,
+   "rubisco_large_genes": [
+    [
+     11586,
+     12965,
+     "cbbM",
+     "Ribulose bisphosphate carboxylase"
+    ]
+   ],
+   "hydrogenase_related_genes": 7,
+   "hydrogenase_span_bp": [
+    3533,
+    10356
+   ],
+   "named_genes_within_15kb_of_rubisco": [
+    [
+     275,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     904,
+     "norV",
+     "Anaerobic nitric oxide reductase flavorubredoxin"
+    ],
+    [
+     1122,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     1967,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     2587,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     2952,
+     "-",
+     "hypothetical protein"
+    ],
+    [
+     3533,
+     "hyaD",
+     "Hydrogenase 1 maturation protease"
+    ],
+    [
+     4152,
+     "hupC_1",
+     "putative Ni/Fe-hydrogenase B-type cytochrome subun"
+    ],
+    [
+     4566,
+     "hupC_2",
+     "putative Ni/Fe-hydrogenase B-type cytochrome subun"
+    ],
+    [
+     4805,
+     "hoxL",
+     "Uptake hydrogenase large subunit"
+    ],
+    [
+     6615,
+     "hoxK",
+     "Uptake hydrogenase small subunit"
+    ],
+    [
+     7973,
+     "-",
+     "Periplasmic [NiFeSe] hydrogenase large subunit"
+    ],
+    [
+     9409,
+     "-",
+     "Periplasmic [NiFeSe] hydrogenase small subunit"
+    ],
+    [
+     10500,
+     "rpe",
+     "Ribulose-phosphate 3-epimerase"
+    ],
+    [
+     11586,
+     "cbbM",
+     "Ribulose bisphosphate carboxylase"
+    ],
+    [
+     13002,
+     "fbaA",
+     "Fructose-bisphosphate aldolase class 2"
+    ],
+    [
+     14096,
+     "pgk",
+     "Phosphoglycerate kinase"
+    ],
+    [
+     14273,
+     "tktB",
+     "Transketolase 2"
+    ],
+    [
+     16291,
+     "cfxP",
+     "Phosphoribulokinase%2C chromosomal"
+    ],
+    [
+     17177,
+     "fbp",
+     "Fructose-1%2C6-bisphosphatase class 1"
+    ],
+    [
+     18315,
+     "cmpR",
+     "HTH-type transcriptional activator CmpR"
+    ],
+    [
+     20001,
+     "-",
+     "hypothetical protein"
+    ]
+   ],
+   "cbb_operon_names_found": [
+    "fbp",
+    "tktB",
+    "pgk",
+    "fbaA",
+    "cbbM",
+    "rpe"
+   ]
+  }
+ },
+ "kofam": {
+  "kos_per_replicon": {
+   "MR60-2": 116,
+   "MR60-28": 116,
+   "EQ60_MAG03": 115,
+   "EQ60_MAG40": 16
+  },
+  "kos_shared_by_MR60-2_MR60-28_EQ60_MAG03": 115,
+  "K01601_evalue": {
+   "MR60-2": "2e-109",
+   "MR60-28": "2e-109",
+   "EQ60_MAG03": "2e-109",
+   "EQ60_MAG40": "2e-109"
+  }
+ },
+ "rbh": {
+  "rbh_MR60-28_EQ60_MAG03": 223,
+  "rbh_MR60-2_EQ60_MAG03": 223,
+  "rbh_MR60-2_MR60-28": 232
+ },
+ "rbh_fident_ge0.9": {
+  "rbh_MR60-28_EQ60_MAG03": 223,
+  "rbh_MR60-2_EQ60_MAG03": 223,
+  "rbh_MR60-2_MR60-28": 232
+ },
+ "depth": {
+  "MR60-2": {
+   "replicon_meandepth": 137.7,
+   "chromosome_contig": "contig_4",
+   "chromosome_meandepth": 134.4,
+   "junction_spanning_reads": 97
+  },
+  "MR60-28": {
+   "replicon_meandepth": 170.4,
+   "chromosome_contig": "contig_2",
+   "chromosome_meandepth": 176.7,
+   "junction_spanning_reads": 224
+  },
+  "EQ60_MAG03": {
+   "replicon_meandepth": 23.1,
+   "chromosome_contig": "ctg1408",
+   "chromosome_meandepth": 27.9,
+   "junction_spanning_reads": 12
+  }
+ },
+ "rakpr": {
+  "MR60-2": {
+   "alignments": [
+    [
+     "ptg000004l",
+     298539,
+     42625,
+     233985,
+     0,
+     191360,
+     191358,
+     191360,
+     "P"
+    ],
+    [
+     "ptg000004l",
+     298539,
+     0,
+     107179,
+     191360,
+     298539,
+     107179,
+     107179,
+     "P"
+    ]
+   ],
+   "target_contigs": [
+    [
+     "ptg000004l",
+     298539
+    ]
+   ],
+   "sum_query_aligned": 298539,
+   "sum_matches": 298537,
+   "sum_alignment_columns": 298539
+  },
+  "MR60-28": {
+   "alignments": [
+    [
+     "ptg000005l",
+     296630,
+     10,
+     233987,
+     57217,
+     291194,
+     233977,
+     233977,
+     "P"
+    ]
+   ],
+   "target_contigs": [
+    [
+     "ptg000005l",
+     296630
+    ]
+   ],
+   "sum_query_aligned": 233977,
+   "sum_matches": 233977,
+   "sum_alignment_columns": 233977
+  }
+ }
+}

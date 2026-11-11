@@ -1,0 +1,3 @@
+gtdbtk: version 2.5.2 Copyright 2017 Pierre-Alain Chaumeil, Aaron Mussig and Donovan Parks
+There is a newer version of GTDB-Tk available: v2.8.0
+FastTree Version 2.1.11 SSE3, OpenMP (32 threads)

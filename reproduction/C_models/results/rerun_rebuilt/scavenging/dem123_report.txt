@@ -1,0 +1,18 @@
+analyzed 211 genomes
+=== DEM1 CBB ===
+  rubisco_inmodel  S59 1/131  S60 6/80
+  prk_inmodel      S59 54/131  S60 18/80
+  cbb_competent    S59 0/131  S60 6/80
+  CBB-competent genomes: [('14_MR60-28', 'Allorhizobium sp.', 'S60'), ('41_MR60-2', 'Allorhizobium sp.', 'S60'), ('FLYE-CONCOCT-60-BF1_28', 'Rhodobacter sp.', 'S60'), ('METAMDBG-CONCOCT-60-WR1_4', 'Allorhizobium sp.', 'S60'), ('METAMDBG-MaxBin2-60-BF1.006', 'Allorhizobium sp.', 'S60'), ('METAMDBG-MetaBAT2-60-MD1.9', 'SZUA-611 sp.', 'S60')]
+  alt C-fixation in-model: ['3HP(MCR)', '3HP(MCR);4HB', '3HP(MCR);4HB;rTCA(OGOR)', '3HP(MCR);rTCA(ACL)', '3HP(MCR);rTCA(OGOR)']
+=== DEM2 diazotrophy ===
+  nif_inmodel      S59 0/131  S60 3/80
+  nif_flux_capable S59 0/131  S60 3/80
+  hyd_coupled      S59 0/131  S60 0/80
+  nif flux-capable: [('FLYE-CONCOCT-60-BF1_37_sub', 'Hydrogenophaga sp.', 'S60'), ('FLYE-MaxBin2-60-BF1.002', 'Hydrogenophaga sp.', 'S60'), ('METAMDBG-MetaBAT2-60-MD1.18', 'Rubrivivax sp.', 'S60')]
+=== DEM3 sulfur ===
+  cysteate_confirmed S59 128/131  S60 79/80
+  sox_inmodel      S59 60/131  S60 33/80
+  ox_S_capable     S59 15/131  S60 19/80
+wrote results/dem123.tsv
+EXIT=0

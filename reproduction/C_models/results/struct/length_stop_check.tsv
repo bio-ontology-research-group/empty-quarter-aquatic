@@ -1,0 +1,5 @@
+subset	records	end_with_stop	median_incl_stop	median_excl_stop	below100_incl	below100_excl
+iso_any_unmapped	60415	60362	218	217	13350	13513
+iso_stru_only_mapped	42890	42850	275.0	274.0	2966	3040
+mag_any_unmapped	161602	159430	237.0	236.0	23215	23626
+mag_stru_only_mapped	306	0	199.0	199.0	38	38

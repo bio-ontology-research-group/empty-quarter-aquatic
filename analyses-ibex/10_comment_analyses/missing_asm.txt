@@ -1,2 +1,2 @@
-MISSING_ASM 37_MR59-10_bin1 /ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/WGS_assembly_data_final/assembly_fasta/37_MR59-10_bin1.fasta
-MISSING_ASM 01_MR59-67_bin2_metaflye /ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/WGS_assembly_data_final/assembly_fasta/01_MR59-67_bin2_metaflye.fasta
+MISSING_ASM 37_MR59-10_bin1 ${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/WGS_assembly_data_final/assembly_fasta/37_MR59-10_bin1.fasta
+MISSING_ASM 01_MR59-67_bin2_metaflye ${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/WGS_assembly_data_final/assembly_fasta/01_MR59-67_bin2_metaflye.fasta

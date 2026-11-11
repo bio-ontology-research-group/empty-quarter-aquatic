@@ -1,0 +1,4 @@
+database	Alphafold/UniProt50-minimal (Foldseek databases; tarball afdb50.tar.gz, 122,562,996,011 bytes)
+version_file	v6	2025_03
+entries	66725340
+downloaded	2026-11-11 (IBEX job 55478304)

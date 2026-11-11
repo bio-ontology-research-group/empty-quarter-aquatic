@@ -1,0 +1,10 @@
+original_outputs/smetana/focal_s60_DoL_genera_detailed.tsv vs rerun_shipped/smetana/focal_s60_DoL_genera_detailed.tsv: edges 98/90 shared 69 identical_scores False
+original_outputs/smetana/focal_s60_DoL_genera_detailed.tsv vs results/smetana_determinism/seed0_a_detailed.tsv: edges 98/98 shared 90 identical_scores False
+original_outputs/smetana/focal_s60_DoL_genera_detailed.tsv vs results/smetana_determinism/seed0_b_detailed.tsv: edges 98/98 shared 90 identical_scores False
+original_outputs/smetana/focal_s60_DoL_genera_detailed.tsv vs results/smetana_determinism/seed1_detailed.tsv: edges 98/98 shared 90 identical_scores False
+rerun_shipped/smetana/focal_s60_DoL_genera_detailed.tsv vs results/smetana_determinism/seed0_a_detailed.tsv: edges 90/98 shared 77 identical_scores False
+rerun_shipped/smetana/focal_s60_DoL_genera_detailed.tsv vs results/smetana_determinism/seed0_b_detailed.tsv: edges 90/98 shared 77 identical_scores False
+rerun_shipped/smetana/focal_s60_DoL_genera_detailed.tsv vs results/smetana_determinism/seed1_detailed.tsv: edges 90/98 shared 77 identical_scores False
+results/smetana_determinism/seed0_a_detailed.tsv vs results/smetana_determinism/seed0_b_detailed.tsv: edges 98/98 shared 98 identical_scores True
+results/smetana_determinism/seed0_a_detailed.tsv vs results/smetana_determinism/seed1_detailed.tsv: edges 98/98 shared 98 identical_scores True
+results/smetana_determinism/seed0_b_detailed.tsv vs results/smetana_determinism/seed1_detailed.tsv: edges 98/98 shared 98 identical_scores True

@@ -330,7 +330,7 @@ def generate_fig6_phylo_and_pangenome():
     stats_df["phyloglm_q"] = pd.Series(np.minimum(adjusted, 1.0), index=finite.index)
 
     # Load strain pangenome data
-    src = os.path.join(ROOT, "analyses-ibex", "05_strain_pangenome", "ALL_function_summary.tsv")
+    src = os.path.join(ROOT, "analyses-ibex", "05_strain_pangenome", "genus_gene_presence_kofam.tsv")
     genera_info = [
         ("Salinivibrio", 12),
         ("Halomonas", 9),
@@ -338,7 +338,7 @@ def generate_fig6_phylo_and_pangenome():
         ("Idiomarina", 10),
         ("Marinobacter", 5),
     ]
-    translesion = ["recA", "lexA", "dinB", "umuC", "umuD", "imuB"]
+    translesion = ["recA", "lexA", "dinB", "umuC", "umuD", "imuA", "imuB", "dnaE2"]
     ectoine = ["ectA", "ectB", "ectC"]
     row_genes = translesion + ectoine
     row_labels = {
@@ -347,24 +347,17 @@ def generate_fig6_phylo_and_pangenome():
         "dinB": "dinB (Pol IV)",
         "umuC": "umuC (Pol V)",
         "umuD": "umuD (Pol V)",
-        "imuB": "imuB (imuAB)",
+        "imuA": "imuA",
+        "imuB": "imuB",
+        "dnaE2": "dnaE2",
         "ectA": "ectA",
         "ectB": "ectB",
         "ectC": "ectC",
     }
-    data = defaultdict(lambda: defaultdict(float))
+    data = defaultdict(dict)
     with open(src) as f:
         for r in csv.DictReader(f, delimiter="\t"):
-            if r["category"] not in {"translesion", "osmo_ectoine"}:
-                continue
-            g = r["genus"]
-            bg = re.sub(r"_\d+$", "", r["gene"])
-            try:
-                pct = float(r["pct"])
-            except ValueError:
-                continue
-            if pct > data[g][bg]:
-                data[g][bg] = pct
+            data[r["genus"]][r["gene"]] = float(r["fraction"])
 
     M = np.zeros((len(row_genes), len(genera_info)))
     for j, (g, _) in enumerate(genera_info):
@@ -451,7 +444,7 @@ def generate_fig6_phylo_and_pangenome():
             txt = "-" if v == 0 else f"{v:.2f}"
             ax_c.text(j, i, txt, ha="center", va="center", fontsize=8.0, color="white" if v < 0.55 else "black", fontweight="bold" if is_core else "normal")
     ax_c.set_xticks(range(len(genera_info)))
-    ax_c.set_xticklabels([f"{g}\n(n={n})" for g, n in genera_info], fontsize=8.0, fontweight="bold", rotation=20, ha="right")
+    ax_c.set_xticklabels([f"{g}\n(n={n})" for g, n in genera_info], fontsize=8.0, fontweight="bold", rotation=40, ha="right", rotation_mode="anchor")
     ax_c.set_yticks(range(len(row_genes)))
     ax_c.set_yticklabels([row_labels[g] for g in row_genes], fontsize=8.6)
     ax_c.tick_params(length=0)
@@ -1015,9 +1008,7 @@ def generate_supp_endemicity_and_mobilome_and_s4():
     print("Saved figS6_genus_bgc.pdf")
 
     # 2. Regenerate clean GTDB R226 ANI distribution & match category breakdown (figS5_endemicity.pdf)
-    end_tsv = os.path.join(ROOT, "analyses-ibex", "07_endemicity", "results", "endemicity_per_genome_gtdb.tsv")
-    if not os.path.exists(end_tsv):
-        end_tsv = os.path.join(ROOT, "analyses-ibex", "07_endemicity", "results", "endemicity_per_genome.tsv")
+    end_tsv = os.path.join(ROOT, "analyses-ibex", "07_endemicity", "results", "endemicity_per_genome_fastani.tsv")
     edf = pd.read_csv(end_tsv, sep="\t")
     edf["best_ani_num"] = pd.to_numeric(edf["best_ani"], errors="coerce")
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.8, 4.4), gridspec_kw={"width_ratios": [1.15, 1.0], "wspace": 0.25})
@@ -1027,11 +1018,11 @@ def generate_supp_endemicity_and_mobilome_and_s4():
     ax1.hist(s59_ani, bins=bins, alpha=0.65, color="#c85a5a", label=f"Site 59 hypersaline (n={len(edf[edf['site']=='S59'])})")
     ax1.hist(s60_ani, bins=bins, alpha=0.65, color="#4b8bbe", label=f"Site 60 oasis (n={len(edf[edf['site']=='S60'])})")
     ax1.axvline(95.0, color="black", ls="--", lw=1.2)
-    ax1.text(95.2, 41, "95% ANI\n(species boundary)", fontsize=8.0, va="top")
+    ax1.text(94.8, ax1.get_ylim()[1] * 0.97, "95% ANI\n(species boundary)", fontsize=8.0, va="top", ha="right")
     ax1.set_xlabel("Best-hit ANI to nearest GTDB R226 representative (%)", fontsize=9.2)
     ax1.set_ylabel("Genome count", fontsize=9.2)
     ax1.set_title("Best-hit ANI distribution against GTDB R226", fontsize=10.2, fontweight="bold")
-    ax1.legend(loc="upper left", fontsize=8.2, frameon=True)
+    ax1.legend(loc="center left", fontsize=8.2, frameon=True)
     for sp in ["top", "right"]:
         ax1.spines[sp].set_visible(False)
     ax1.text(-0.14, 1.06, "a", transform=ax1.transAxes, fontsize=13, fontweight="bold", va="top")
@@ -1047,19 +1038,21 @@ def generate_supp_endemicity_and_mobilome_and_s4():
     c_cos, c_reg, c_end = "#4182a4", "#eb93a2", "#c84646"
     p_cos = [((g["endemicity"] == "cosmopolitan").sum() / len(g) * 100) for _, g in groups]
     p_reg = [((g["endemicity"] == "regional").sum() / len(g) * 100) for _, g in groups]
-    p_end = [((g["endemicity"] == "endemic").sum() / len(g) * 100) for _, g in groups]
+    p_end = [((g["endemicity"] == "unmatched").sum() / len(g) * 100) for _, g in groups]
     ax2.bar(x2, p_cos, width=0.62, color=c_cos, label=r"Cosmopolitan ($\geq 95\%$ ANI)")
     ax2.bar(x2, p_reg, bottom=p_cos, width=0.62, color=c_reg, label="Regional (80-95% ANI)")
-    ax2.bar(x2, p_end, bottom=np.array(p_cos) + np.array(p_reg), width=0.62, color=c_end, label="<80% ANI / no close match")
+    ax2.bar(x2, p_end, bottom=np.array(p_cos) + np.array(p_reg), width=0.62, color=c_end, label="Unmatched (no hit $\geq$80% ANI)")
     for xi, c_v, r_v in zip(x2, p_cos, p_reg):
         ax2.text(xi, c_v / 2, f"{c_v:.1f}%", ha="center", va="center", color="white", fontsize=8.0, fontweight="bold")
         ax2.text(xi, c_v + r_v / 2, f"{r_v:.1f}%", ha="center", va="center", color="#222222", fontsize=8.0, fontweight="bold")
+    for xi, c_v, r_v in zip(x2, p_cos, p_reg):
+        ax2.text(xi, c_v + r_v + (100 - c_v - r_v) / 2, f"{100 - c_v - r_v:.1f}%", ha="center", va="center", color="white", fontsize=8.0, fontweight="bold")
     ax2.set_xticks(x2)
     ax2.set_xticklabels([lbl for lbl, _ in groups], fontsize=8.5)
     ax2.set_ylim(0, 100)
     ax2.set_ylabel("Genomes (%)", fontsize=9.2)
     ax2.set_title("GTDB R226 reference match categories", fontsize=10.2, fontweight="bold")
-    ax2.legend(loc="lower right", fontsize=7.6, frameon=True, framealpha=0.92)
+    ax2.legend(loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=3, fontsize=7.6, frameon=False)
     for sp in ["top", "right"]:
         ax2.spines[sp].set_visible(False)
     ax2.text(-0.14, 1.06, "b", transform=ax2.transAxes, fontsize=13, fontweight="bold", va="top")

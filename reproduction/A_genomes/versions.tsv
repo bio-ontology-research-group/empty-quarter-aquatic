@@ -1,0 +1,18 @@
+component	version_used_in_rerun	version_in_manuscript_or_original	source_of_tool_or_database	note
+Assembly statistics	genome_stats.py (this directory; Python 3)	seqkit 2.10.1 (10_comment_analyses), QUAST 5.2.0 (Methods)	reproduction/A_genomes/scripts/genome_stats.py	reimplemented; N50, length, contigs and GC computed directly from the FASTA
+CheckM2	1.1.0	1.1.0 (catalogue scoring and dRep input), 1.0.2 (initial screening; Table S8 values)	conda env checkm2	same version as the original catalogue scoring
+CheckM2 database	uniref100.KO.1.dmnd (CheckM2 diamond database, same file as the original run)	same file	${EQ_METAGENOMICS_SCRATCH}/databases/checkm2/CheckM2_database	original path reused
+GTDB-Tk	2.5.2	2.5.2	IBEX module gtdb-tk/2.5.2	classify_wf --skip_ani_screen
+GTDB reference data	release 226 (metadata VERSION_DATA=r226)	release 226 (R226)	/ibex/reference/KSL/gtdb-tk/release226	same release
+dRep	3.6.2	3.6.2	conda env drep	-pa 0.9 -sa 0.95 -nc 0.30 --S_algorithm ANImf -comp 50 -con 10
+Mash (dRep primary clustering)	2.3	2.3 (same conda env)	conda env drep
+MUMmer (ANImf)	nucmer from mummer 3.23 / mummer4 4.0.1 in the drep env	same env	conda env drep
+Prodigal	2.6.3	2.6.3 (supplement: Prodigal v2.6.3)	IBEX module prodigal/2.6.3	isolates -p single -g 11, MAGs -p meta (mode inferred: reproduces all 211 analysed protein sets exactly)
+HMMER	3.3.2	3.3.2 (original sbatch); Methods state v3.4	IBEX module hmmer/3.3.2	same version as the original scripts
+KofamScan	1.0a	1.0a	IBEX module kofamscan/1.0a	exec_annotation, detail-tsv, prokaryote.hal
+KOfam profiles	KOfam HMMs dated 2026-05-28 (HMM DATE line), DRAM-formatted copy	same files: the rebuilt 41-profile target.hmm has the same content as the shipped original (profile order differs)	${EQ_METAGENOMICS_SCRATCH}/databases/dram/kofam_profiles	original database reused
+KOfam ko_list	kofam_ko_list.tsv (file date 2026-06-23)	same file; thresholds of ko_thresh.tsv / new_ko_thresh.tsv	${EQ_METAGENOMICS_SCRATCH}/databases/dram/kofam_ko_list.tsv
+Pfam profiles	PF02788.23 (RuBisCO_large_N), PF00016 (RuBisCO_large), PF00101 (RuBisCO_small), downloaded from InterPro 2026-11-11	geNomad marker annotation (PF02788 label) in the original	https://www.ebi.ac.uk/interpro/api/entry/pfam/<acc>?annotation=hmm	hmmsearch --cut_ga
+barrnap	0.9	not stated (16S presence from Table S7/S8)	IBEX module barrnap/0.9	--kingdom bac
+Prokka	1.14.6	1.14.6	IBEX module prokka/1.14.6	annotation provided to part B; not compared
+Python	3.7.7 on IBEX compute nodes (collection), 3.13 locally (check_reproduction.py)	-	-

@@ -1,10 +1,12 @@
 #!/bin/bash
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
+: "${IBEX_SCRATCH:?set IBEX_SCRATCH; see analyses-ibex/env.example.sh}"
 # Build a manifest mapping each of the 211 aquatic genomes -> nucleotide assembly fasta.
 set -euo pipefail
-BASE=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/04_plasmid_hgt
-CW=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/crosswalk.tsv
-WGS_DIR=/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/WGS_assembly_data_final/assembly_fasta
-MAG_DIR=/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/EQ_MAG_TN_updated/MAG_assembly_fasta
+BASE=${EQ_WORK_DIR}/04_plasmid_hgt
+CW=${EQ_WORK_DIR}/00_crosswalk/crosswalk.tsv
+WGS_DIR=${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/WGS_assembly_data_final/assembly_fasta
+MAG_DIR=${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/EQ_MAG_TN_updated/MAG_assembly_fasta
 mkdir -p "$BASE"
 MAN="$BASE/manifest.tsv"
 MISS="$BASE/manifest_missing.tsv"

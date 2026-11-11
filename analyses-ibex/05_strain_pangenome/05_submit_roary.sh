@@ -1,7 +1,8 @@
 #!/bin/bash
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
 # After MAG prokka is done: build per-genus GFF dirs and submit one roary job per genus.
 set -euo pipefail
-BASE=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/05_strain_pangenome
+BASE=${EQ_WORK_DIR}/05_strain_pangenome
 R=$BASE/scripts
 
 bash $R/02_build_genus_gffs.sh

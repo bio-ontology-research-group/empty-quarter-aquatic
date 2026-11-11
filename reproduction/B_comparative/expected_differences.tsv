@@ -1,0 +1,61 @@
+id	expected_status	cause
+phy-model	differs	Methods says FastTree WAG+CAT; the original FastTree log (and RESULTS_phylo_trait.md: -lg -gamma) records LG+CAT20 with Gamma20 rescaling. Re-running with -lg -gamma gives a byte-identical tree; -wag gives a different tree (RF 10)
+T4-cysteate-prevS59-cc	differs	Table 4 prints 0.290 (38/131, primary table) while its caption says model-derived prevalences use n=130 (38/130 = 0.292)
+T4-sox_thiosulf-prevS59	differs	Table 4 prints the complete-case value 0.462 (60/130); the primary n=211 table gives 61/131 = 0.466 (Table S12 prints 0.466)
+T4-hyd_nife-prevS59-cc	differs	Table 4 prints 0.153 (20/131, primary); the complete-case value is 20/130 = 0.154. Table 4 mixes the two denominators
+T4-cysteate-D	differs	permutation noise: 0.191 lies 0.001 above the maximum over 50 seeds (0.175 to 0.190); no statement depends on it
+T4-rubisco_cbb-phyP	differs	seed-dependent: with random polytomy resolution the RuBisCO phyloglm fails (n.t., as in the manuscript) in most seeds and returns coef ~0, P ~1 in the others
+S12-rubisco_cbb-p	differs	boundary fit (linear-predictor bound, estimate ~0): P = 0.99953 shipped, 0.99978 local re-run, 0.99992 IBEX re-run; numerically flat likelihood, platform-dependent
+txt-finite-tests	differs	seed-dependent: 10 finite tests when the RuBisCO fit fails (original run), 11 when it returns (seed 20261012 in 21_phylo_stats.R)
+RB-rebuilt_wag_cat-t4ss-coef	differs	on the WAG+CAT tree (the model named in Methods) the T4SS coefficient is 1.287 (P = 0.0204) instead of 1.398 (P = 0.0131); still the only nominal trait
+RB-rebuilt_wag_cat-t4ss-q10	differs	on the WAG+CAT tree the BH q of T4SS across 10 tests is 0.204, not 0.131
+lin-five-genera	differs	seven named genera have >= 5 Site 59 genomes (Bacillus 14, Metabacillus 6 in addition to the five halophilic Gammaproteobacteria); Methods line 48 says five
+end-fastani-cosmo	differs	the manuscript numbers come from skani --qi (every contig a separate query; best contig hit per genome), which classes a genome as cosmopolitan when any single contig matches; a genome-level fastANI comparison gives these values
+end-fastani-regional	differs	as end-fastani-cosmo
+end-fastani-unmatched	differs	as end-fastani-cosmo
+end-fastani-nospecies	differs	as end-fastani-cosmo
+end-fastani-nospecies-pct	differs	as end-fastani-cosmo
+end-fastani-S60	differs	as end-fastani-cosmo
+end-fastani-S60-pct	differs	as end-fastani-cosmo
+end-fastani-S59	differs	as end-fastani-cosmo
+end-fastani-S59-pct	differs	as end-fastani-cosmo
+end-tool	differs	Methods and Results name fastANI; the original analysis (07_endemicity) used skani 0.3.1 search --qi
+pan-tool	differs	Methods name Panaroo 1.5.2 --clean-mode strict; the original analysis used Roary 3.13.0 (-i 95 -cd 95)
+gn-version	differs	Methods say geNomad 1.11.1; the original logs and the re-run are geNomad 1.12.0 (database 1.9)
+gn-sox-total	differs	the original output (target_gene_contig_class.tsv) and the re-run both have 81 soxABXYZ copies (80 chromosomal); 93/92 does not come from these outputs (93 is the number of genomes with the model Sox flag)
+gn-sox-chrom	differs	as gn-sox-total
+gn-conj-total	differs	ConjScan-annotated genes: 765 in the 211-genome re-run, 760 in the original 210-genome run; neither gives 780 (209 plasmid / 571 chromosomal)
+gn-conj-plasmid	differs	as gn-conj-total
+gn-conj-chrom	differs	as gn-conj-total
+rep-216	differs	216 is geNomad's gene count (n_genes) of MR60-2 contig_3 and MR60-28 contig_1 (219 on ctg1401), not a count of ORFs shared by the three replicons; reciprocal best hits between MR60-2 and MR60-28 give 232 (223 with EQ60_MAG03)
+rep-K01601	differs	KofamScan 1.0a with the project KOfam profiles gives E = 2e-109 for cbbM against K01601, not 1.3e-108 (profile release)
+mob-iso_Gammaproteobacteria-n_crispr_arrays	differs	the stated range P = 0.065-0.420 ('similar between sites') omits Gammaproteobacteria isolates, where CRISPR arrays (P = 0.0075) and spacers (P = 0.025) differ (Site 59 higher); identical in the original stats_results.tsv
+mob-iso_Gammaproteobacteria-n_spacers	differs	as mob-iso_Gammaproteobacteria-n_crispr_arrays
+A-A_traits_shipped_tree	not re-run	not re-run: agent A's reproduced trait table was not in repro-20261111/shared/ when part B finished
+A-A_traits_rebuilt_tree	not re-run	not re-run: agent A's reproduced trait table was not in repro-20261111/shared/ when part B finished
+inv-perm59	not re-run	not re-run: inputs missing (see REPORT.md)
+inv-disp59	not re-run	not re-run: inputs missing (see REPORT.md)
+inv-perm60	not re-run	not re-run: inputs missing (see REPORT.md)
+inv-disp60	not re-run	not re-run: inputs missing (see REPORT.md)
+inv-ES	not re-run	not re-run: inputs missing (see REPORT.md)
+inv-IC	not re-run	not re-run: inputs missing (see REPORT.md)
+inv-EC	not re-run	not re-run: inputs missing (see REPORT.md)
+inv-shared	not re-run	not re-run: inputs missing (see REPORT.md)
+inv-EConly	not re-run	not re-run: inputs missing (see REPORT.md)
+inv-phyla	not re-run	not re-run: inputs missing (see REPORT.md)
+inv-pseudo	not re-run	not re-run: inputs missing (see REPORT.md)
+gcf-site	not re-run	not re-run: inputs missing (see REPORT.md)
+gcf-class	not re-run	not re-run: inputs missing (see REPORT.md)
+pan-Halomonas-umuD-panaroo	differs	no Prokka gene family named umuD in Halomonas (Panaroo and Roary); in every genome umuC is preceded by a 429-bp LexA-family ORF that Prokka names lexA_3, plausibly umuD under another name. The "umuD in 100% of Halomonas" statement is not supported by the annotation used; deciding it needs a KO-level call (agent A)
+pan-Halomonas-umuD-original_roary	differs	as pan-Halomonas-umuD-panaroo (same in the original Roary output)
+pan-Salinivibrio-imuA-panaroo	differs	no Prokka gene named imuA in Salinivibrio; a 693-bp 'hypothetical protein' sits directly upstream of imuB-dnaE2 (likely imuA, unannotated). Statement "fixed imuA-imuB" is supported for imuB only by the annotation used
+pan-Salinivibrio-imuA-original_roary	differs	as pan-Salinivibrio-imuA-panaroo
+pan-Idiomarina-imuB-panaroo	differs	imuB is present in 3 of 10 Idiomarina genomes (2 of 10 in Roary): accessory, so "retained only the core recA, lexA and dinB" holds for the core genome only
+pan-Idiomarina-imuB-original_roary	differs	as pan-Idiomarina-imuB-panaroo
+pan-Marinobacter-imuB-panaroo	differs	imuB in 5 of 5 Marinobacter genomes (Panaroo and Roary): contradicts "Idiomarina and Marinobacter retained only the core recA, lexA and dinB" (sections/03_results.tex:196)
+pan-Marinobacter-imuB-original_roary	differs	as pan-Marinobacter-imuB-panaroo
+pan-Marinobacter-ectC-panaroo	differs	ectA and ectB in 5 of 5 and ectC in 4 of 5 Marinobacter genomes: Marinobacter carries the ectoine operon, contradicting the "only recA, lexA, dinB" statement
+pan-Marinobacter-ectC-original_roary	differs	as pan-Marinobacter-ectC-panaroo
+pan-Marinobacter-recA-original_roary	differs	Roary (-i 95) splits recA across Marinobacter species: one genome lacks the main recA family (4/5); Panaroo merges it (5/5). recA is not core (>= 90%) in the original Roary output
+R-ibex-kdp_potassium-coef	differs	fit_traits.R re-executed on IBEX with the same R 4.5.0, packages and seed gives kdp coef 0.18660 / P 0.54961 instead of 0.19163 / 0.54393 (the local re-run matches the shipped values to 1e-9); the Kdp phyloglm likelihood has two nearby optima (the unseeded primary run reports 0.187 / 0.550). No statement changes
+R-ibex-kdp_potassium-p	differs	as R-ibex-kdp_potassium-coef

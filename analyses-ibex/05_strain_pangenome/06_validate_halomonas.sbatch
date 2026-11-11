@@ -1,16 +1,16 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --partition=debug
 #SBATCH --job-name=roary_val_Halomonas
 #SBATCH --time=01:30:00
 #SBATCH --cpus-per-task=16
 #SBATCH --mem=32G
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/05_strain_pangenome/logs/roary_val_%j.out
-#SBATCH --error=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/05_strain_pangenome/logs/roary_val_%j.err
+#SBATCH --output=logs/roary_val_%j.out
+#SBATCH --error=logs/roary_val_%j.err
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
 
 set -euo pipefail
 module load roary/3.13.0 mafft/7.505-with-extensions
-BASE=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/05_strain_pangenome
+BASE=${EQ_WORK_DIR}/05_strain_pangenome
 R=$BASE/scripts
 
 # Halomonas is all WGS (9 genomes, prokka GFFs exist) -> validate full GFF-build + roary path now.

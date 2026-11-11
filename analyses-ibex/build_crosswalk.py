@@ -11,7 +11,11 @@ MAG microhabitat is parsed from the bin name (e.g. METAMDBG-CONCOCT-59-WR1_11 ->
 import csv, os, re
 
 WD = os.path.dirname(os.path.abspath(__file__))
-GAP = "/ibex/scratch/projects/c2014/rob/metagenomics/06_aquatic_scavenging/gapsmith_models"
+import os
+for _v in ('EQ_METAGENOMICS_SCRATCH',):
+    if _v not in os.environ:
+        raise SystemExit(f"set environment variable {_v} (see analyses-ibex/env.example.sh)")
+GAP = os.path.expandvars("${EQ_METAGENOMICS_SCRATCH}/06_aquatic_scavenging/gapsmith_models")
 
 def load_tsv(name):
     with open(os.path.join(WD, name)) as f:

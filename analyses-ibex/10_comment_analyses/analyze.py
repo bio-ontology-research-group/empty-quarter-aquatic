@@ -2,8 +2,12 @@
 import sys, csv, statistics
 from collections import defaultdict
 
-W="/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/10_comment_analyses"
-CW="/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/crosswalk.tsv"
+import os
+for _v in ('EQ_WORK_DIR',):
+    if _v not in os.environ:
+        raise SystemExit(f"set environment variable {_v} (see analyses-ibex/env.example.sh)")
+W=os.path.expandvars("${EQ_WORK_DIR}/10_comment_analyses")
+CW=os.path.expandvars("${EQ_WORK_DIR}/00_crosswalk/crosswalk.tsv")
 
 # ---- load crosswalk
 genomes=[]  # list of dict

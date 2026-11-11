@@ -1,0 +1,223 @@
+start	end	strand	gene	product
+136	1671	-	farB	Fatty acid resistance protein FarB
+1668	2873	-	emrA	Multidrug export protein EmrA
+2875	3441	-	slyA	Transcriptional regulator SlyA
+3530	3847	+		hypothetical protein
+3867	4424	+		hypothetical protein
+4400	4939	+		hypothetical protein
+4936	5454	+		hypothetical protein
+5491	6198	-	menH	2-succinyl-6-hydroxy-2%2C4-cyclohexadiene-1-carboxylate synthase
+6217	7320	-	rbsR	Ribose operon repressor
+7462	8559	+	yesR	Unsaturated rhamnogalacturonyl hydrolase YesR
+8564	9394	+	kduI	4-deoxy-L-threo-5-hexosulose-uronate ketol-isomerase
+9391	11913	+		hypothetical protein
+11996	13261	+		hypothetical protein
+13395	14420	+	melD	Melibiose/raffinose/stachyose import permease protein MelD
+14420	15472	+		hypothetical protein
+15483	16571	+	ugpC	sn-glycerol-3-phosphate import ATP-binding protein UgpC
+16624	17916	-	abo	4-methylaminobutanoate oxidase (formaldehyde-forming)
+17957	18379	-		hypothetical protein
+18468	19607	-	sbnB	N-((2S)-2-amino-2-carboxyethyl)-L-glutamate dehydrogenase
+19741	21186	-		hypothetical protein
+21314	22330	+	virS	HTH-type transcriptional regulator VirS
+22293	23261	-	dmlR	HTH-type transcriptional regulator DmlR
+23447	23797	+		hypothetical protein
+23794	24867	+	tfdF	Maleylacetate reductase
+24901	25743	+	npcC	Hydroxyquinol 1%2C2-dioxygenase
+25839	27347	+	styD	Phenylacetaldehyde dehydrogenase
+27551	29116	+	betA	Oxygen-dependent choline dehydrogenase
+29188	29754	-		hypothetical protein
+30287	31447	+	gatA	Glutamyl-tRNA(Gln) amidotransferase subunit A
+31452	32591	+		hypothetical protein
+32613	32978	+		hypothetical protein
+33017	34288	+	antA	Anthranilate 1%2C2-dioxygenase large subunit
+34285	34779	+		hypothetical protein
+34779	35540	+	tsaC1	4-formylbenzenesulfonate dehydrogenase TsaC1/TsaC2
+35550	36518	+	pobB	Phenoxybenzoate dioxygenase subunit beta
+36521	37033	+	rutF	FMN reductase (NADH) RutF
+37337	38347	+		Solute-binding protein
+38771	39271	+		hypothetical protein
+39273	40592	+	dctM	C4-dicarboxylate TRAP transporter large permease protein DctM
+40665	43772	-	mexB	Multidrug resistance protein MexB
+43785	44957	-	mdtE	Multidrug resistance protein MdtE
+45142	45831	+	srrA	Transcriptional regulatory protein SrrA
+45831	46889	+	sasA_1	Adaptive-response sensory-kinase SasA
+47048	48529	+	smvA	Methyl viologen resistance protein SmvA
+48635	48964	-		hypothetical protein
+49024	49803	-	fabG	3-oxoacyl-[acyl-carrier-protein] reductase FabG
+49969	50889	+	pgrR	HTH-type transcriptional regulator PgrR
+51212	52669	-	ald	3-succinoylsemialdehyde-pyridine dehydrogenase
+52666	53940	-	puuB	Gamma-glutamylputrescine oxidoreductase
+53885	53995	-		hypothetical protein
+53995	55173	-	dthadh	D-threo-3-hydroxyaspartate dehydratase
+55184	56044	-		hypothetical protein
+56305	57249	+		Delta(1)-pyrroline-2-carboxylate reductase
+57588	58256	-		hypothetical protein
+58574	59953	+	spuC	Putrescine--pyruvate aminotransferase
+60228	61838	+	hbpA	Heme-binding protein A
+61916	62866	+	gsiC	Glutathione transport system permease protein GsiC
+62863	63711	+	gsiD	Glutathione transport system permease protein GsiD
+63712	65358	+	gsiA	Glutathione import ATP-binding protein GsiA
+65462	66373	-	oxyR	Hydrogen peroxide-inducible genes activator
+66485	67567	+	ybhH	Putative isomerase YbhH
+67613	68611	+		hypothetical protein
+68631	69461	+	tauB	Taurine import ATP-binding protein TauB
+69445	70221	+	ssuC	Putative aliphatic sulfonates transport permease protein SsuC
+70283	71275	-		hypothetical protein
+71272	72486	-		hypothetical protein
+72809	73582	-	glnQ	Glutamine transport ATP-binding protein GlnQ
+73579	74271	-	glnM	putative glutamine ABC transporter permease protein GlnM
+74275	74946	-	yecS	L-cystine transport system permease protein YecS
+75032	75889	-	mltF	Membrane-bound lytic murein transglycosylase F
+75981	77465	-	ask	Aspartate kinase Ask_Ect
+77545	78474	-	ectD	Ectoine dioxygenase
+78514	78906	-	ectC	L-ectoine synthase
+78922	80217	-	ectB_1	Diaminobutyrate--2-oxoglutarate transaminase
+80268	80819	-	ectA	L-2%2C4-diaminobutyric acid acetyltransferase
+81100	81579	+		hypothetical protein
+81788	83017	-		hypothetical protein
+83171	84157	-		hypothetical protein
+84154	85353	-		hypothetical protein
+85698	85859	+		hypothetical protein
+86270	88315	+		hypothetical protein
+89051	89923	-	cmpR	HTH-type transcriptional activator CmpR
+90105	91139	+	fbp	Fructose-1%2C6-bisphosphatase class 1
+91153	92025	+	cfxP	Phosphoribulokinase%2C chromosomal
+92037	94043	+	tktB	Transketolase 2
+94047	94220	+	pgk	Phosphoglycerate kinase
+94223	95314	+	fbaA	Fructose-bisphosphate aldolase class 2
+95351	96730	+	cbbM	Ribulose bisphosphate carboxylase
+97151	97816	+	rpe	Ribulose-phosphate 3-epimerase
+97960	98907	+		Periplasmic [NiFeSe] hydrogenase small subunit
+98904	100343	+		Periplasmic [NiFeSe] hydrogenase large subunit
+100619	101701	+	hoxK	Uptake hydrogenase small subunit
+101721	103511	+	hoxL	Uptake hydrogenase large subunit
+103527	104246	+	hupC	putative Ni/Fe-hydrogenase B-type cytochrome subunit
+104248	104865	+	hyaD	Hydrogenase 1 maturation protease
+104862	105446	+		hypothetical protein
+105515	105811	+		hypothetical protein
+105982	106431	+		hypothetical protein
+106428	107276	+		hypothetical protein
+107273	107494	+	norV	Anaerobic nitric oxide reductase flavorubredoxin
+107494	108012	+	hybE	Hydrogenase-2 operon protein HybE
+108009	109121	+		hypothetical protein
+109114	109455	+	hypA	Hydrogenase maturation factor HypA
+109455	110312	+	hypB	Hydrogenase maturation factor HypB
+110316	112559	+	hypF	Carbamoyltransferase HypF
+112563	112790	+		hypothetical protein
+112787	113950	+	hypD	Hydrogenase maturation factor HypD
+113947	115002	+	hypE	Carbamoyl dehydratase HypE
+115015	116703	+	fmt	Methionyl-tRNA formyltransferase
+116700	118154	+	hupR1	Hydrogenase transcriptional regulatory protein hupR1
+118141	119496	+	fixL	Sensor protein FixL
+119661	120818	-	hcaE	3-phenylpropionate/cinnamic acid dioxygenase subunit alpha
+120967	122391	+		Putative cytochrome P450 132
+122388	123263	+	lpxL	Lipid A biosynthesis lauroyltransferase
+123271	124689	+	mshA_1	D-inositol-3-phosphate glycosyltransferase
+124798	125601	-		putative oxidoreductase
+126210	127529	+	mshA_2	D-inositol-3-phosphate glycosyltransferase
+127715	128317	-		hypothetical protein
+128485	128961	+	paoA	Aldehyde oxidoreductase iron-sulfur-binding subunit PaoA
+128958	129941	+	paoB	Aldehyde oxidoreductase FAD-binding subunit PaoB
+129938	132232	+	paoC	Aldehyde oxidoreductase molybdenum-binding subunit PaoC
+132591	133169	-		hypothetical protein
+133653	135272	+	sasA_2	Adaptive-response sensory-kinase SasA
+135288	135689	+	ntrC	DNA-binding transcriptional regulator NtrC
+135727	136398	-		hypothetical protein
+136654	138267	+	mppA	Periplasmic murein peptide-binding protein
+138376	139299	+	oppB	Oligopeptide transport system permease protein OppB
+139268	140230	+	oppC	Oligopeptide transport system permease protein OppC
+140232	141215	+	oppD	Oligopeptide transport ATP-binding protein OppD
+141212	142195	+	btuD_1	Vitamin B12 import ATP-binding protein BtuD
+142361	143107	-	frcA	Fructose import ATP-binding protein FrcA
+143100	144164	-	rbsC	Ribose import permease protein RbsC
+144269	145261	-	rbsB	Ribose import binding protein RbsB
+145619	146536	+	yihT	Sulfofructosephosphate aldolase
+146552	148003	+	nanK	N-acetylmannosamine kinase
+148037	148723	-	yieH	6-phosphogluconate phosphatase
+148770	149636	-	sorC	Sorbitol operon regulator
+150015	150713	-	lvr	Levodione reductase
+151000	152271	-		hypothetical protein
+152363	153109	+	ugpQ	Glycerophosphodiester phosphodiesterase%2C cytoplasmic
+153246	153920	+	mcbR	HTH-type transcriptional regulator McbR
+154013	154864	+	occT	Octopine-binding periplasmic protein
+154937	155650	+	occQ	Octopine transport system permease protein OccQ
+155647	156339	+	occM	Octopine transport system permease protein OccM
+156381	157976	+	ywrD	Glutathione hydrolase-like YwrD proenzyme
+158002	158544	-		hypothetical protein
+158522	159397	-		hypothetical protein
+159407	160243	-	cpdA	3'%2C5'-cyclic adenosine monophosphate phosphodiesterase CpdA
+160516	161787	-		hypothetical protein
+161856	162683	-	lacG	Lactose transport system permease protein LacG
+162683	163603	-	lacF	Lactose transport system permease protein LacF
+163587	164780	-	btuD_2	Vitamin B12 import ATP-binding protein BtuD
+165087	165836	+		hypothetical protein
+166076	166621	-	hin_1	DNA-invertase hin
+167106	167705	+		hypothetical protein
+167702	168685	+		hypothetical protein
+169023	170471	+		hypothetical protein
+170455	170991	+	rfaH	Transcription antitermination protein RfaH
+171119	172426	+	rkpK	UDP-glucose 6-dehydrogenase
+172537	173742	+		hypothetical protein
+173821	174600	+		hypothetical protein
+174815	177139	+		hypothetical protein
+177136	177993	+		hypothetical protein
+178051	179511	+		hypothetical protein
+179490	180296	+	apaH	Bis(5'-nucleosyl)-tetraphosphatase%2C symmetrical
+180357	180665	+		hypothetical protein
+180706	182133	+	algA	Alginate biosynthesis protein AlgA
+182334	183293	+		hypothetical protein
+183341	184534	+		hypothetical protein
+184473	185807	+		hypothetical protein
+185809	186267	+		hypothetical protein
+186267	187277	+	mshA_3	D-inositol-3-phosphate glycosyltransferase
+187326	188324	+		hypothetical protein
+188330	189493	+	mshA_4	D-inositol-3-phosphate glycosyltransferase
+189684	190778	+	mshA_5	D-inositol-3-phosphate glycosyltransferase
+190814	192133	+		hypothetical protein
+192240	193532	+		hypothetical protein
+193812	194060	+		hypothetical protein
+194057	195010	+		IS5 family transposase ISHph1
+195295	196257	+	cdhR	HTH-type transcriptional regulator CdhR
+196294	196551	+		hypothetical protein
+196447	196698	-		hypothetical protein
+196702	196905	+		hypothetical protein
+197018	197812	-		IS3 family transposase ISSusp2
+197839	198105	-		IS3 family transposase ISPbe1
+198184	198615	+		IS5 family transposase IS869
+198765	199856	-		hypothetical protein
+199843	201678	-	novN	Decarbamoylnovobiocin carbamoyltransferase
+201675	202277	-	rhtB	Homoserine/homoserine lactone efflux protein
+202316	204544	-		hypothetical protein
+204601	205815	-	yhjX	putative MFS-type transporter YhjX
+205952	206947	-		hypothetical protein
+206944	208251	-	mdeA	L-methionine gamma-lyase
+208278	209615	-	pvdA	L-ornithine N(5)-monooxygenase
+209661	210971	-	ectB_2	Diaminobutyrate--2-oxoglutarate transaminase
+211393	211926	-		IS3 family transposase ISRtr2
+212064	212393	-		Insertion element IS6110 uncharacterized 12.0 kDa protein
+212919	213341	-	fitB	Toxin FitB
+213338	213622	-		hypothetical protein
+213830	214513	-		IS6 family transposase ISPko6
+214648	215223	-		hypothetical protein
+215299	215991	+		hypothetical protein
+216070	216606	-		hypothetical protein
+216829	217512	+		IS6 family transposase ISPko6
+217408	217920	-		hypothetical protein
+218179	218445	-		IS3 family transposase ISPbe1
+218495	218641	-		hypothetical protein
+218596	218712	-		hypothetical protein
+218748	219755	-	rfaF	ADP-heptose--LPS heptosyltransferase 2
+219976	220218	-		IS3 family transposase ISMra4
+220327	220842	-		IS3 family transposase ISPbe1
+221250	221516	-		IS3 family transposase ISPbe1
+221729	222103	-		hypothetical protein
+222637	223059	-		hypothetical protein
+223225	223641	+		IS30 family transposase ISRssp4
+223853	224074	-		hypothetical protein
+224230	224793	+	hin_2	DNA-invertase hin
+225095	225382	-		IS630 family transposase ISSpo6
+225473	225802	+		Insertion element IS6110 uncharacterized 12.0 kDa protein
+225799	225897	+		hypothetical protein
+225972	226238	+		IS3 family transposase ISPbe1
+226646	227161	+		IS3 family transposase ISPbe1

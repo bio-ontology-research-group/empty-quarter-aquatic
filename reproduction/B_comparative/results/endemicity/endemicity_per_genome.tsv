@@ -1,0 +1,212 @@
+catalog_key	genome	source	site	qi_ani	qi_af	qi_class	qi_best_contig	genome_ani	genome_af	genome_class	fastani_ani	fastani_af	fastani_class
+19_MR59-1	MR59-1	WGS	S59	97.28	89.6	cosmopolitan	contig_1	97.02	88.2	cosmopolitan	96.91	90.5	cosmopolitan
+36_MR59-2	MR59-2	WGS	S59	96.26	76.3	cosmopolitan	contig_1	95.69	75.2	cosmopolitan	95.89	79.2	cosmopolitan
+01_MR59-3	MR59-3	WGS	S59	95.33	75.2	cosmopolitan	contig_1	94.75	74.7	regional	95.06	78.2	cosmopolitan
+02_MR59-4	MR59-4	WGS	S59	98.70	91.2	cosmopolitan	contig_1	98.58	91.2	cosmopolitan	98.49	92.6	cosmopolitan
+03_MR59-5	MR59-5	WGS	S59	98.33	87.7	cosmopolitan	contig_1	98.00	85.2	cosmopolitan	98.03	86.9	cosmopolitan
+35_MR59-6	MR59-6	WGS	S59	95.44	83.8	cosmopolitan	contig_1	94.87	83.8	regional	94.96	88.1	regional
+32_MR59-7	MR59-7	WGS	S59	100.00	24.8	regional	contig_2	89.67	53.4	regional	79.71	34.5	unmatched
+20_MR59-9	MR59-9	WGS	S59	99.41	93.7	cosmopolitan	contig_1	99.32	93.7	cosmopolitan	99.20	92.3	cosmopolitan
+37_MR59-10_bin1	MR59-10	WGS	S59	94.17	74.8	regional	contig_8	93.96	74.8	regional	93.95	83.4	regional
+30_MR59-13	MR59-13	WGS	S59	100.00	100.0	cosmopolitan	contig_10	91.87	58.5	regional	NA	NA	unmatched
+05_MR59-14	MR59-14	WGS	S59	91.24	61.3	regional	contig_1	90.99	61.3	regional	91.71	77.6	regional
+06_MR59-15-hifiasm	MR59-15	WGS	S59	98.28	40.4	cosmopolitan	ptg000003c	NA	NA	unmatched	79.94	29.3	unmatched
+07_MR59-16	MR59-16	WGS	S59	97.32	83.9	cosmopolitan	contig_3	97.22	82.7	cosmopolitan	97.19	85.0	cosmopolitan
+08_MR59-19	MR59-19	WGS	S59	99.37	93.1	cosmopolitan	contig_1	99.28	93.1	cosmopolitan	99.21	93.6	cosmopolitan
+09_MR59-20	MR59-20	WGS	S59	99.42	100.0	cosmopolitan	contig_4	98.34	82.1	cosmopolitan	98.12	83.1	cosmopolitan
+10_MR59-21	MR59-21	WGS	S59	97.69	83.1	cosmopolitan	contig_1	97.58	83.1	cosmopolitan	97.68	85.3	cosmopolitan
+21_MR59-22	MR59-22	WGS	S59	99.31	86.5	cosmopolitan	contig_1	99.18	86.5	cosmopolitan	99.00	87.5	cosmopolitan
+11_MR59-23	MR59-23	WGS	S59	99.39	92.8	cosmopolitan	contig_1	99.28	92.8	cosmopolitan	99.20	93.4	cosmopolitan
+12_MR59-24	MR59-24	WGS	S59	99.46	86.0	cosmopolitan	contig_1	99.41	85.7	cosmopolitan	99.18	81.9	cosmopolitan
+13_MR59-25	MR59-25	WGS	S59	98.31	90.1	cosmopolitan	contig_1	98.15	90.1	cosmopolitan	98.00	87.5	cosmopolitan
+17_MR59-26	MR59-26	WGS	S59	98.91	86.4	cosmopolitan	contig_1	98.76	82.9	cosmopolitan	98.64	84.6	cosmopolitan
+14_MR59-27	MR59-27	WGS	S59	98.31	90.2	cosmopolitan	contig_1	98.15	90.2	cosmopolitan	98.02	87.0	cosmopolitan
+15_MR59-28	MR59-28	WGS	S59	95.05	74.5	cosmopolitan	contig_1	94.65	74.5	regional	94.65	81.4	regional
+16_MR59-29	MR59-29	WGS	S59	100.00	100.0	cosmopolitan	contig_1	96.78	86.9	cosmopolitan	96.43	90.8	cosmopolitan
+31_MR59-30	MR59-30	WGS	S59	98.95	92.1	cosmopolitan	contig_1	98.86	92.1	cosmopolitan	98.78	92.4	cosmopolitan
+22_MR59-31	MR59-31	WGS	S59	98.74	87.7	cosmopolitan	contig_1	98.66	87.7	cosmopolitan	98.47	89.2	cosmopolitan
+18_MR59-34	MR59-34	WGS	S59	NA	NA	unmatched	NA	NA	NA	unmatched	NA	NA	unmatched
+19_MR59-35	MR59-35	WGS	S59	NA	NA	unmatched	NA	NA	NA	unmatched	NA	NA	unmatched
+20_MR59-37	MR59-37	WGS	S59	96.36	90.9	cosmopolitan	contig_1	95.71	90.9	cosmopolitan	96.01	93.7	cosmopolitan
+21_MR59-38	MR59-38	WGS	S59	96.14	88.0	cosmopolitan	contig_1	95.21	85.6	cosmopolitan	95.56	88.7	cosmopolitan
+22_MR59-39	MR59-39	WGS	S59	98.47	86.9	cosmopolitan	contig_1	98.32	86.9	cosmopolitan	98.12	87.6	cosmopolitan
+23_MR59-40	MR59-40	WGS	S59	100.00	100.0	cosmopolitan	contig_11	NA	NA	unmatched	82.50	62.8	regional
+24_MR59-43	MR59-43	WGS	S59	98.92	91.0	cosmopolitan	contig_1	98.86	91.0	cosmopolitan	98.65	92.3	cosmopolitan
+26_MR59-45	MR59-45	WGS	S59	95.14	86.4	cosmopolitan	contig_6	89.14	45.5	regional	89.55	71.3	regional
+27_MR59-46	MR59-46	WGS	S59	98.82	16.5	regional	contig_4	95.59	78.6	cosmopolitan	NA	NA	unmatched
+28_MR59-47	MR59-47	WGS	S59	98.95	91.3	cosmopolitan	contig_1	98.87	91.3	cosmopolitan	98.66	91.7	cosmopolitan
+29_MR59-48	MR59-48	WGS	S59	99.14	86.3	cosmopolitan	contig_1	99.03	86.2	cosmopolitan	99.15	86.7	cosmopolitan
+30_MR59-49	MR59-49	WGS	S59	NA	NA	unmatched	NA	NA	NA	unmatched	NA	NA	unmatched
+32_MR59-51	MR59-51	WGS	S59	97.16	86.5	cosmopolitan	contig_1	96.93	86.2	cosmopolitan	96.67	90.0	cosmopolitan
+34_MR59-53	MR59-53	WGS	S59	98.71	91.2	cosmopolitan	contig_1	98.58	91.2	cosmopolitan	98.49	92.9	cosmopolitan
+35_MR59-54	MR59-54	WGS	S59	98.31	91.5	cosmopolitan	contig_4	98.02	87.8	cosmopolitan	97.94	89.4	cosmopolitan
+36_MR59-55	MR59-55	WGS	S59	99.41	100.0	cosmopolitan	contig_2	98.23	90.1	cosmopolitan	98.18	91.7	cosmopolitan
+37_MR59-56	MR59-56	WGS	S59	98.10	90.1	cosmopolitan	contig_1	97.88	87.1	cosmopolitan	97.78	89.8	cosmopolitan
+38_MR59-57	MR59-57	WGS	S59	95.33	75.1	cosmopolitan	contig_1	94.75	74.7	regional	95.06	78.3	cosmopolitan
+39_MR59-58	MR59-58	WGS	S59	99.37	90.8	cosmopolitan	contig_1	99.28	90.8	cosmopolitan	99.31	90.4	cosmopolitan
+41_MR59-60	MR59-60	WGS	S59	98.10	99.5	cosmopolitan	contig_2	94.75	74.9	regional	95.03	78.7	cosmopolitan
+42_MR59-61	MR59-61	WGS	S59	NA	NA	unmatched	NA	NA	NA	unmatched	NA	NA	unmatched
+23_MR59-62	MR59-62	WGS	S59	99.41	85.2	cosmopolitan	contig_1	99.30	85.2	cosmopolitan	99.16	85.2	cosmopolitan
+33_MR59-63-1	MR59-63	WGS	S59	96.71	80.0	cosmopolitan	contig_1	96.25	79.9	cosmopolitan	96.16	82.7	cosmopolitan
+43_MR59-64	MR59-64	WGS	S59	98.98	93.1	cosmopolitan	contig_1	98.90	93.1	cosmopolitan	98.76	93.5	cosmopolitan
+44_MR59-65	MR59-65	WGS	S59	98.91	91.2	cosmopolitan	contig_1	98.81	91.2	cosmopolitan	98.73	91.8	cosmopolitan
+45_MR59-66	MR59-66	WGS	S59	98.95	86.6	cosmopolitan	contig_1	98.86	86.6	cosmopolitan	98.95	87.8	cosmopolitan
+01_MR59-67_bin2_metaflye	MR59-67	WGS	S59	98.61	83.1	cosmopolitan	contig_3	98.51	83.1	cosmopolitan	98.62	85.0	cosmopolitan
+02_MR59-68	MR59-68	WGS	S59	99.48	57.5	cosmopolitan	contig_3	99.09	88.3	cosmopolitan	99.30	89.0	cosmopolitan
+03_MR59-69	MR59-69	WGS	S59	99.41	94.1	cosmopolitan	contig_1	99.27	92.5	cosmopolitan	99.35	93.3	cosmopolitan
+04_MR59-70	MR59-70	WGS	S59	90.28	53.4	regional	contig_1	89.67	53.4	regional	89.64	65.0	regional
+05_MR59-71	MR59-71	WGS	S59	85.81	33.3	regional	contig_1	85.81	33.3	regional	85.12	79.0	regional
+06_MR59-72	MR59-72	WGS	S59	99.47	86.6	cosmopolitan	contig_1	99.37	86.6	cosmopolitan	99.26	82.1	cosmopolitan
+08_MR59-74	MR59-74	WGS	S59	98.71	91.2	cosmopolitan	contig_1	98.58	91.2	cosmopolitan	98.49	92.9	cosmopolitan
+09_MR59-75	MR59-75	WGS	S59	98.69	91.2	cosmopolitan	contig_1	98.57	91.2	cosmopolitan	98.43	93.3	cosmopolitan
+10_MR59-76	MR59-76	WGS	S59	95.38	69.0	cosmopolitan	contig_1	94.87	69.0	regional	94.81	76.1	regional
+29_MR59-77	MR59-77	WGS	S59	95.54	69.9	cosmopolitan	contig_1	94.96	65.5	regional	94.69	74.5	regional
+13_MR59-80	MR59-80	WGS	S59	98.33	91.6	cosmopolitan	contig_1	98.02	88.1	cosmopolitan	97.93	90.4	cosmopolitan
+14_MR59-81	MR59-81	WGS	S59	98.36	91.3	cosmopolitan	contig_1	98.17	88.5	cosmopolitan	97.88	90.8	cosmopolitan
+15_MR59-82	MR59-82	WGS	S59	98.66	94.9	cosmopolitan	contig_2	98.24	90.3	cosmopolitan	98.13	91.9	cosmopolitan
+16_MR59-83	MR59-83	WGS	S59	96.14	88.0	cosmopolitan	contig_2	95.21	85.6	cosmopolitan	95.51	89.1	cosmopolitan
+17_MR59-84	MR59-84	WGS	S59	99.28	88.9	cosmopolitan	contig_1	99.14	88.9	cosmopolitan	98.98	90.2	cosmopolitan
+18_MR59-85	MR59-85	WGS	S59	85.38	37.7	regional	contig_1	85.38	37.7	regional	85.44	78.7	regional
+19_MR59-87	MR59-87	WGS	S59	99.37	90.8	cosmopolitan	contig_3	99.28	90.7	cosmopolitan	99.31	90.5	cosmopolitan
+21_MR59-89	MR59-89	WGS	S59	98.86	91.3	cosmopolitan	contig_1	98.75	91.3	cosmopolitan	98.69	91.9	cosmopolitan
+23_MR59-91	MR59-91	WGS	S59	99.47	56.9	cosmopolitan	contig_5	99.18	88.1	cosmopolitan	99.31	88.5	cosmopolitan
+24_MR59-92	MR59-92	WGS	S59	94.55	70.4	regional	contig_2	89.57	53.7	regional	89.53	65.5	regional
+18_MR59-93	MR59-93	WGS	S59	98.70	91.2	cosmopolitan	contig_1	98.58	91.2	cosmopolitan	98.50	92.8	cosmopolitan
+25_MR59-94	MR59-94	WGS	S59	98.16	87.3	cosmopolitan	contig_2	97.76	84.0	cosmopolitan	97.83	86.1	cosmopolitan
+27_MR59-96	MR59-96	WGS	S59	95.33	75.1	cosmopolitan	contig_1	94.75	75.1	regional	95.05	78.4	cosmopolitan
+28_MR59-97	MR59-97	WGS	S59	98.88	90.7	cosmopolitan	contig_1	98.80	90.7	cosmopolitan	98.69	91.5	cosmopolitan
+30_MR59-99	MR59-99	WGS	S59	99.37	90.8	cosmopolitan	contig_1	99.28	90.8	cosmopolitan	99.37	89.9	cosmopolitan
+31_MR59-100	MR59-100	WGS	S59	98.95	90.7	cosmopolitan	contig_1	98.86	90.7	cosmopolitan	98.69	91.6	cosmopolitan
+32_MR59-101	MR59-101	WGS	S59	99.37	90.8	cosmopolitan	contig_1	99.28	90.8	cosmopolitan	99.26	90.6	cosmopolitan
+33_MR59-102	MR59-102	WGS	S59	98.97	91.2	cosmopolitan	contig_1	98.90	91.2	cosmopolitan	98.80	91.5	cosmopolitan
+34_MR59-103	MR59-103	WGS	S59	99.37	90.8	cosmopolitan	contig_1	99.28	90.8	cosmopolitan	99.35	89.7	cosmopolitan
+35_MR59-104	MR59-104	WGS	S59	99.37	90.8	cosmopolitan	contig_1	99.28	90.8	cosmopolitan	99.34	90.3	cosmopolitan
+36_MR59-105	MR59-105	WGS	S59	99.37	90.8	cosmopolitan	contig_1	99.28	90.8	cosmopolitan	99.31	90.3	cosmopolitan
+37_MR59-106	MR59-106	WGS	S59	99.37	90.8	cosmopolitan	contig_1	99.28	90.8	cosmopolitan	99.30	90.9	cosmopolitan
+38_MR59-107	MR59-107	WGS	S59	99.37	90.8	cosmopolitan	contig_1	99.28	90.8	cosmopolitan	99.35	89.7	cosmopolitan
+39_MR59-109	MR59-109	WGS	S59	95.33	75.2	cosmopolitan	contig_3	94.75	75.2	regional	95.01	79.3	cosmopolitan
+68_rh09	MR59-110	WGS	S59	90.28	53.4	regional	contig_1	89.67	53.4	regional	89.65	64.4	regional
+69_rh10	MR59-111	WGS	S59	99.42	95.7	cosmopolitan	contig_3	99.32	95.7	cosmopolitan	99.23	94.5	cosmopolitan
+70_rh11	MR59-112	WGS	S59	98.11	87.6	cosmopolitan	contig_3	97.82	84.2	cosmopolitan	97.74	87.1	cosmopolitan
+71_rh12	MR59-113	WGS	S59	98.36	93.0	cosmopolitan	contig_1	98.22	93.0	cosmopolitan	98.22	94.4	cosmopolitan
+75_rh16	MR59-116	WGS	S59	99.46	86.0	cosmopolitan	contig_1	99.36	86.0	cosmopolitan	99.17	82.0	cosmopolitan
+40_MR60-1	MR60-1	WGS	S60	97.89	86.4	cosmopolitan	contig_1	97.68	86.4	cosmopolitan	97.59	88.0	cosmopolitan
+41_MR60-2	MR60-2	WGS	S60	86.84	45.0	regional	contig_4	86.28	38.5	regional	86.66	75.1	regional
+42_MR60-3	MR60-3	WGS	S60	86.20	36.1	regional	contig_1	86.20	36.1	regional	86.04	74.5	regional
+43_MR60-3-2	MR60-3-2	WGS	S60	86.20	36.1	regional	contig_1	86.20	36.1	regional	86.07	72.4	regional
+44_MR60-4	MR60-4	WGS	S60	97.85	78.9	cosmopolitan	contig_1	97.30	78.9	cosmopolitan	96.85	72.8	cosmopolitan
+45_MR60-5	MR60-5	WGS	S60	98.62	93.2	cosmopolitan	contig_1	98.50	93.2	cosmopolitan	98.39	93.7	cosmopolitan
+24_MR60-6	MR60-6	WGS	S60	99.88	71.8	cosmopolitan	contig_2	95.70	87.2	cosmopolitan	94.80	80.3	regional
+25_MR60-7	MR60-7	WGS	S60	82.86	16.3	regional	contig_1	82.86	16.3	regional	82.66	60.4	regional
+46_MR60-8	MR60-8	WGS	S60	97.11	88.0	cosmopolitan	contig_3	96.86	88.0	cosmopolitan	96.69	90.2	cosmopolitan
+01_MR60-9	MR60-9	WGS	S60	99.15	100.0	cosmopolitan	contig_83	98.70	74.8	cosmopolitan	98.68	77.3	cosmopolitan
+47_MR60-10	MR60-10	WGS	S60	98.35	92.2	cosmopolitan	contig_1	98.30	89.6	cosmopolitan	98.26	91.3	cosmopolitan
+48_MR60-12	MR60-12	WGS	S60	96.84	89.5	cosmopolitan	contig_1	96.46	89.5	cosmopolitan	96.55	91.9	cosmopolitan
+02_MR60-13	MR60-13	WGS	S60	99.38	94.3	cosmopolitan	contig_1	99.28	94.3	cosmopolitan	99.19	93.0	cosmopolitan
+03_MR60-14	MR60-14	WGS	S60	99.03	89.2	cosmopolitan	contig_1	98.92	88.2	cosmopolitan	98.84	88.7	cosmopolitan
+27_MR60-15	MR60-15	WGS	S60	97.14	82.5	cosmopolitan	contig_4	96.99	79.8	cosmopolitan	97.09	83.6	cosmopolitan
+04_MR60-16	MR60-16	WGS	S60	95.93	78.9	cosmopolitan	contig_1	95.24	78.9	cosmopolitan	95.38	79.8	cosmopolitan
+28_MR60-17	MR60-17	WGS	S60	96.25	87.3	cosmopolitan	contig_1	95.70	87.3	cosmopolitan	95.89	90.8	cosmopolitan
+05_MR60-18	MR60-18	WGS	S60	NA	NA	unmatched	NA	NA	NA	unmatched	NA	NA	unmatched
+07_MR60-20	MR60-20	WGS	S60	97.93	84.3	cosmopolitan	contig_2	97.72	83.9	cosmopolitan	97.50	82.4	cosmopolitan
+08_MR60-21	MR60-21	WGS	S60	97.75	77.6	cosmopolitan	contig_1	97.18	77.6	cosmopolitan	96.81	71.2	cosmopolitan
+09_MR60-22	MR60-22	WGS	S60	99.15	91.1	cosmopolitan	contig_1	99.03	91.1	cosmopolitan	98.99	91.9	cosmopolitan
+10_MR60-24	MR60-24	WGS	S60	95.75	84.8	cosmopolitan	contig_1	95.18	84.8	cosmopolitan	95.44	89.6	cosmopolitan
+11_MR60-25	MR60-25	WGS	S60	98.91	89.0	cosmopolitan	contig_1	98.81	89.0	cosmopolitan	98.95	89.7	cosmopolitan
+12_MR60-26	MR60-26	WGS	S60	99.61	97.8	cosmopolitan	contig_3	99.02	93.5	cosmopolitan	98.86	94.1	cosmopolitan
+13_MR60-27	MR60-27	WGS	S60	94.24	81.6	regional	contig_1	93.90	81.6	regional	93.87	86.7	regional
+14_MR60-28	MR60-28	WGS	S60	86.84	45.0	regional	contig_2	86.28	38.5	regional	86.70	75.5	regional
+15_MR60-29	MR60-29	WGS	S60	87.17	44.6	regional	contig_2	87.21	44.0	regional	86.46	75.0	regional
+16_MR60-30	MR60-30	WGS	S60	90.65	48.1	regional	contig_1	90.20	48.1	regional	90.31	83.1	regional
+61_rh02	MR60-31	WGS	S60	100.00	76.3	cosmopolitan	contig_2	95.90	87.7	cosmopolitan	93.29	90.7	regional
+62_rh03	MR60-32	WGS	S60	96.84	89.5	cosmopolitan	contig_1	96.46	89.5	cosmopolitan	96.57	91.2	cosmopolitan
+63_rh04	MR60-33	WGS	S60	96.96	88.4	cosmopolitan	contig_1	96.63	88.4	cosmopolitan	96.55	90.5	cosmopolitan
+66_rh07	MR60-35	WGS	S60	94.24	81.6	regional	contig_1	93.90	81.6	regional	93.87	86.7	regional
+67_rh08	MR60-36	WGS	S60	97.75	77.6	cosmopolitan	contig_1	97.18	77.6	cosmopolitan	96.93	71.5	cosmopolitan
+METAMDBG-CONCOCT-59-WR1_11	EQ59_MAG01	MAG	S59	98.34	100.0	cosmopolitan	ctg840 length=14406 coverage=3.45 circular=no	94.73	74.7	regional	95.02	78.7	cosmopolitan
+METAMDBG-CONCOCT-59-WR1_13	EQ59_MAG02	MAG	S59	98.76	91.2	cosmopolitan	ctg1047 length=2743274 coverage=333.22 circular=yes	98.65	91.2	cosmopolitan	98.54	92.7	cosmopolitan
+METAMDBG-MaxBin2-59-WR1.006_sub	EQ59_MAG03	MAG	S59	98.69	96.3	cosmopolitan	ctg1044 length=576329 coverage=10.86 circular=no	97.88	87.8	cosmopolitan	97.86	89.7	cosmopolitan
+METAMDBG-MetaBAT2-59-WR1.6	EQ59_MAG04	MAG	S59	99.15	39.9	cosmopolitan	ctg854 length=11348 coverage=4.98 circular=no	94.80	67.8	regional	95.00	75.2	cosmopolitan
+FLYE-CONCOCT-59-WR2_2	EQ59_MAG05	MAG	S59	98.70	91.2	cosmopolitan	contig_181	98.58	91.2	cosmopolitan	98.49	92.6	cosmopolitan
+FLYE-MaxBin2-59-WR2.001	EQ59_MAG06	MAG	S59	95.84	92.9	cosmopolitan	contig_10	94.85	73.6	regional	95.05	77.5	cosmopolitan
+METAMDBG-CONCOCT-59-WR2_16	EQ59_MAG07	MAG	S59	97.20	69.1	cosmopolitan	ctg2272 length=11249 coverage=4.06 circular=no	94.86	57.9	regional	94.14	56.5	regional
+METAMDBG-MaxBin2-59-WR2.005_sub	EQ59_MAG08	MAG	S59	88.39	48.7	regional	ctg1877 length=7687 coverage=3.05 circular=no	NA	NA	unmatched	79.71	50.8	unmatched
+METAMDBG-MetaBAT2-59-WR2.11_sub	EQ59_MAG09	MAG	S59	98.78	99.2	cosmopolitan	ctg2241 length=12977 coverage=3.29 circular=no	94.44	67.7	regional	95.22	71.4	cosmopolitan
+FLYE-CONCOCT-59-MD1_38	EQ59_MAG10	MAG	S59	93.86	88.1	regional	contig_625	87.09	48.6	regional	87.14	80.4	regional
+FLYE-MaxBin2-59-MD1.001	EQ59_MAG11	MAG	S59	95.63	79.3	cosmopolitan	contig_620	94.95	78.8	regional	95.34	85.8	cosmopolitan
+FLYE-MaxBin2-59-MD1.005	EQ59_MAG12	MAG	S59	99.03	95.4	cosmopolitan	contig_1753	98.25	86.6	cosmopolitan	98.10	86.3	cosmopolitan
+FLYE-MaxBin2-59-MD1.008	EQ59_MAG13	MAG	S59	97.68	27.8	regional	contig_566	NA	NA	unmatched	82.02	54.0	regional
+FLYE-MaxBin2-59-MD1.009	EQ59_MAG14	MAG	S59	98.69	43.4	cosmopolitan	contig_37	NA	NA	unmatched	81.99	54.5	regional
+FLYE-MetaBAT2-59-MD1.2	EQ59_MAG15	MAG	S59	99.15	95.1	cosmopolitan	contig_2992	98.52	87.3	cosmopolitan	98.70	89.6	cosmopolitan
+METAMDBG-MaxBin2-59-MD1.002	EQ59_MAG16	MAG	S59	NA	NA	unmatched	NA	NA	NA	unmatched	NA	NA	unmatched
+METAMDBG-MaxBin2-59-MD1.003	EQ59_MAG17	MAG	S59	98.27	33.0	cosmopolitan	ctg10080 length=14225 coverage=12.03 circular=no	86.48	30.9	regional	87.18	63.2	regional
+METAMDBG-MaxBin2-59-MD1.007	EQ59_MAG18	MAG	S59	97.39	66.3	cosmopolitan	ctg10577 length=15749 coverage=16.74 circular=no	NA	NA	unmatched	NA	NA	unmatched
+METAMDBG-MaxBin2-59-MD1.010	EQ59_MAG19	MAG	S59	99.58	99.9	cosmopolitan	ctg9570 length=14022 coverage=3.12 circular=no	94.79	48.2	regional	94.46	49.8	regional
+METAMDBG-MaxBin2-59-MD1.016	EQ59_MAG20	MAG	S59	95.34	70.0	cosmopolitan	ctg11043 length=21670 coverage=4.26 circular=no	83.48	15.3	regional	82.78	67.4	regional
+METAMDBG-MaxBin2-59-MD1.019_sub	EQ59_MAG21	MAG	S59	98.18	100.0	cosmopolitan	ctg5234 length=3528 coverage=4.39 circular=no	NA	NA	unmatched	80.44	56.7	regional
+METAMDBG-MetaBAT2-59-MD1.16	EQ59_MAG22	MAG	S59	93.46	84.1	regional	ctg11516 length=30224 coverage=9.55 circular=no	87.86	51.6	regional	87.95	79.7	regional
+METAMDBG-MetaBAT2-59-MD1.22	EQ59_MAG23	MAG	S59	98.25	99.8	cosmopolitan	ctg9939 length=10975 coverage=6.91 circular=no	96.90	83.2	cosmopolitan	96.82	85.3	cosmopolitan
+FLYE-MaxBin2-59-MD2.002_sub	EQ59_MAG24	MAG	S59	100.00	100.0	cosmopolitan	contig_465	98.77	81.1	cosmopolitan	98.83	84.0	cosmopolitan
+FLYE-MetaBAT2-59-MD2.6_sub	EQ59_MAG25	MAG	S59	99.93	97.5	cosmopolitan	contig_602	97.74	79.0	cosmopolitan	97.51	80.6	cosmopolitan
+METAMDBG-CONCOCT-59-MD2_1	EQ59_MAG26	MAG	S59	95.54	78.8	cosmopolitan	ctg3749 length=5674167 coverage=0.00 circular=no	94.95	78.8	regional	95.34	84.8	cosmopolitan
+METAMDBG-CONCOCT-59-MD2_5	EQ59_MAG27	MAG	S59	96.14	61.9	cosmopolitan	ctg3746 length=478667 coverage=11.55 circular=no	94.87	57.0	regional	94.09	55.0	regional
+METAMDBG-MaxBin2-59-MD2.004	EQ59_MAG28	MAG	S59	NA	NA	unmatched	NA	NA	NA	unmatched	NA	NA	unmatched
+FLYE-CONCOCT-59-SR1-70_33	EQ59_MAG29	MAG	S59	89.83	60.9	regional	contig_403	NA	NA	unmatched	82.45	54.9	regional
+FLYE-MaxBin2-59-SR1-70.001	EQ59_MAG30	MAG	S59	98.64	80.4	cosmopolitan	contig_508	NA	NA	unmatched	NA	NA	unmatched
+FLYE-MaxBin2-59-SR1-70.003_sub	EQ59_MAG31	MAG	S59	100.00	100.0	cosmopolitan	contig_91	NA	NA	unmatched	NA	NA	unmatched
+FLYE-MaxBin2-59-SR1-70.006_sub	EQ59_MAG32	MAG	S59	99.29	23.8	regional	contig_388	86.16	37.2	regional	85.35	72.3	regional
+METAMDBG-MaxBin2-59-SR1-70.003	EQ59_MAG33	MAG	S59	98.98	85.8	cosmopolitan	ctg5441 length=13252 coverage=83.56 circular=yes	NA	NA	unmatched	NA	NA	unmatched
+METAMDBG-MaxBin2-59-SR1-70.006	EQ59_MAG34	MAG	S59	NA	NA	unmatched	NA	NA	NA	unmatched	NA	NA	unmatched
+METAMDBG-MaxBin2-59-SR1-70.008	EQ59_MAG35	MAG	S59	99.10	100.0	cosmopolitan	ctg5003 length=12889 coverage=1.97 circular=no	NA	NA	unmatched	NA	NA	unmatched
+FLYE-MaxBin2-59-SR1-150.001	EQ59_MAG36	MAG	S59	95.33	75.2	cosmopolitan	contig_1	94.73	74.4	regional	95.11	77.9	cosmopolitan
+FLYE-MaxBin2-59-SR1-150.002	EQ59_MAG37	MAG	S59	98.56	84.6	cosmopolitan	contig_40	98.48	83.7	cosmopolitan	98.30	84.9	cosmopolitan
+METAMDBG-MaxBin2-59-SR1-150.004	EQ59_MAG38	MAG	S59	97.58	68.7	cosmopolitan	ctg1380 length=6589 coverage=13.00 circular=no	NA	NA	unmatched	80.39	40.6	regional
+METAMDBG-MaxBin2-59-SR1-150.007	EQ59_MAG39	MAG	S59	100.00	23.4	regional	ctg1951 length=21805 coverage=9.41 circular=yes	NA	NA	unmatched	NA	NA	unmatched
+METAMDBG-MetaBAT2-59-SR1-150.1	EQ59_MAG40	MAG	S59	NA	NA	unmatched	NA	NA	NA	unmatched	NA	NA	unmatched
+FLYE-CONCOCT-60-WR1_0_sub	EQ60_MAG01	MAG	S60	98.60	34.2	cosmopolitan	contig_134	96.82	86.2	cosmopolitan	96.66	87.9	cosmopolitan
+FLYE-CONCOCT-60-WR1_8	EQ60_MAG02	MAG	S60	97.85	78.9	cosmopolitan	contig_143	97.30	78.9	cosmopolitan	96.85	72.9	cosmopolitan
+METAMDBG-CONCOCT-60-WR1_4	EQ60_MAG03	MAG	S60	86.84	45.0	regional	ctg1408 length=3489053 coverage=18.76 circular=no	86.28	38.6	regional	86.75	75.5	regional
+METAMDBG-MaxBin2-60-WR1.003	EQ60_MAG04	MAG	S60	94.92	86.2	regional	ctg1410 length=4474270 coverage=20.79 circular=yes	94.44	85.4	regional	94.49	89.3	regional
+FLYE-CONCOCT-60-MD1_26	EQ60_MAG05	MAG	S60	94.91	85.2	regional	contig_54	94.33	84.6	regional	94.37	89.7	regional
+FLYE-CONCOCT-60-MD1_3	EQ60_MAG06	MAG	S60	97.75	79.4	cosmopolitan	contig_699	97.18	79.4	cosmopolitan	96.81	73.0	cosmopolitan
+FLYE-MaxBin2-60-MD1.007	EQ60_MAG07	MAG	S60	98.38	87.2	cosmopolitan	contig_342	98.40	77.1	cosmopolitan	97.99	80.2	cosmopolitan
+FLYE-MaxBin2-60-MD1.010	EQ60_MAG08	MAG	S60	86.44	41.0	regional	contig_298	86.44	41.0	regional	87.07	73.4	regional
+FLYE-MetaBAT2-60-MD1.26	EQ60_MAG09	MAG	S60	96.99	23.0	regional	contig_296	95.00	65.2	cosmopolitan	95.04	69.6	cosmopolitan
+METAMDBG-CONCOCT-60-MD1_28	EQ60_MAG10	MAG	S60	100.00	100.0	cosmopolitan	ctg2104 length=3553 coverage=4.02 circular=no	NA	NA	unmatched	NA	NA	unmatched
+METAMDBG-CONCOCT-60-MD1_30	EQ60_MAG11	MAG	S60	98.24	99.4	cosmopolitan	ctg4248 length=177509 coverage=5.18 circular=yes	97.55	87.9	cosmopolitan	97.22	89.7	cosmopolitan
+METAMDBG-MaxBin2-60-MD1.007	EQ60_MAG12	MAG	S60	98.60	83.8	cosmopolitan	ctg4295 length=3957960 coverage=18.46 circular=yes	98.47	83.8	cosmopolitan	98.25	84.9	cosmopolitan
+METAMDBG-MaxBin2-60-MD1.008_sub	EQ60_MAG13	MAG	S60	87.04	45.4	regional	ctg4298 length=4548710 coverage=0.00 circular=yes	87.21	44.0	regional	86.51	74.8	regional
+METAMDBG-MaxBin2-60-MD1.012	EQ60_MAG14	MAG	S60	99.37	22.1	regional	ctg3924 length=45155 coverage=4.07 circular=no	98.37	92.5	cosmopolitan	98.35	94.0	cosmopolitan
+METAMDBG-MaxBin2-60-MD1.017	EQ60_MAG15	MAG	S60	99.25	56.8	cosmopolitan	ctg3464 length=19395 coverage=1.85 circular=no	89.74	46.1	regional	88.91	57.8	regional
+METAMDBG-MetaBAT2-60-MD1.10	EQ60_MAG16	MAG	S60	96.85	97.3	cosmopolitan	ctg3048 length=11784 coverage=1.51 circular=no	NA	NA	unmatched	80.93	53.9	regional
+METAMDBG-MetaBAT2-60-MD1.17	EQ60_MAG17	MAG	S60	93.09	27.0	regional	ctg4039 length=54935 coverage=3.90 circular=no	90.11	48.3	regional	90.20	84.1	regional
+METAMDBG-MetaBAT2-60-MD1.18	EQ60_MAG18	MAG	S60	96.47	16.9	regional	ctg2652 length=8179 coverage=3.69 circular=no	87.85	35.5	regional	87.88	71.8	regional
+METAMDBG-MetaBAT2-60-MD1.20	EQ60_MAG19	MAG	S60	85.89	25.9	regional	ctg4151 length=87680 coverage=5.10 circular=no	NA	NA	unmatched	82.22	67.1	regional
+METAMDBG-MetaBAT2-60-MD1.32	EQ60_MAG20	MAG	S60	86.34	16.7	regional	ctg3870 length=38151 coverage=1.95 circular=no	NA	NA	unmatched	82.95	57.1	regional
+METAMDBG-MetaBAT2-60-MD1.40	EQ60_MAG21	MAG	S60	90.27	29.2	regional	ctg3908 length=38622 coverage=4.62 circular=no	83.85	15.1	regional	81.74	31.9	regional
+METAMDBG-MetaBAT2-60-MD1.41	EQ60_MAG22	MAG	S60	96.82	24.2	regional	ctg2720 length=8031 coverage=2.07 circular=no	84.49	24.8	regional	84.46	71.2	regional
+METAMDBG-MetaBAT2-60-MD1.5	EQ60_MAG23	MAG	S60	89.63	62.0	regional	ctg4294 length=3699097 coverage=84.99 circular=yes	89.63	62.0	regional	89.01	71.5	regional
+METAMDBG-MetaBAT2-60-MD1.9	EQ60_MAG24	MAG	S60	95.57	73.2	cosmopolitan	ctg4293 length=3673968 coverage=247.41 circular=yes	94.70	73.2	regional	94.46	63.9	regional
+FLYE-CONCOCT-60-BF1_18	EQ60_MAG25	MAG	S60	81.93	17.6	regional	contig_398	81.93	17.6	regional	82.69	72.2	regional
+FLYE-CONCOCT-60-BF1_28	EQ60_MAG26	MAG	S60	89.29	56.0	regional	contig_1663	NA	NA	unmatched	82.45	74.8	regional
+FLYE-CONCOCT-60-BF1_37_sub	EQ60_MAG27	MAG	S60	85.13	12.8	regional	contig_573	85.13	12.8	regional	86.00	63.8	regional
+FLYE-MaxBin2-60-BF1.002	EQ60_MAG28	MAG	S60	84.45	23.0	regional	contig_574	84.45	23.0	regional	85.26	66.5	regional
+FLYE-MaxBin2-60-BF1.008	EQ60_MAG29	MAG	S60	98.92	90.2	cosmopolitan	contig_1194	98.37	86.8	cosmopolitan	98.31	88.3	cosmopolitan
+FLYE-MaxBin2-60-BF1.010	EQ60_MAG30	MAG	S60	98.07	100.0	cosmopolitan	contig_1665	97.44	84.5	cosmopolitan	97.02	87.9	cosmopolitan
+FLYE-MaxBin2-60-BF1.016	EQ60_MAG31	MAG	S60	94.20	66.5	regional	contig_673	92.24	76.2	regional	92.07	70.7	regional
+FLYE-MaxBin2-60-BF1.023	EQ60_MAG32	MAG	S60	86.75	21.2	regional	contig_553	NA	NA	unmatched	82.38	54.2	regional
+FLYE-MetaBAT2-60-BF1.11	EQ60_MAG33	MAG	S60	99.26	95.4	cosmopolitan	contig_395	97.65	90.0	cosmopolitan	97.39	94.2	cosmopolitan
+FLYE-MetaBAT2-60-BF1.9	EQ60_MAG34	MAG	S60	86.33	31.6	regional	contig_1445	NA	NA	unmatched	82.10	61.1	regional
+METAMDBG-CONCOCT-60-BF1_22_sub	EQ60_MAG35	MAG	S60	100.00	21.3	regional	ctg8705 length=31824 coverage=3.72 circular=no	97.64	89.8	cosmopolitan	87.08	80.1	regional
+METAMDBG-CONCOCT-60-BF1_43	EQ60_MAG36	MAG	S60	96.45	97.4	cosmopolitan	ctg8627 length=26276 coverage=4.47 circular=no	94.78	85.1	regional	94.98	89.9	regional
+METAMDBG-MaxBin2-60-BF1.001	EQ60_MAG37	MAG	S60	98.84	57.5	cosmopolitan	ctg9125 length=42870 coverage=2.82 circular=no	96.98	77.1	cosmopolitan	96.85	71.4	cosmopolitan
+METAMDBG-MaxBin2-60-BF1.002	EQ60_MAG38	MAG	S60	98.74	87.6	cosmopolitan	ctg9562 length=5198462 coverage=0.00 circular=yes	98.60	87.1	cosmopolitan	98.51	87.1	cosmopolitan
+METAMDBG-MaxBin2-60-BF1.004	EQ60_MAG39	MAG	S60	95.17	91.2	cosmopolitan	ctg9552 length=1521673 coverage=12.09 circular=no	94.33	84.8	regional	94.37	89.4	regional
+METAMDBG-MaxBin2-60-BF1.006	EQ60_MAG40	MAG	S60	98.73	27.1	regional	ctg8223 length=19120 coverage=2.42 circular=no	86.22	38.6	regional	86.31	75.1	regional
+METAMDBG-MaxBin2-60-BF1.008	EQ60_MAG41	MAG	S60	93.93	44.8	regional	ctg7859 length=13899 coverage=0.72 circular=no	91.63	42.5	regional	91.22	44.1	regional
+METAMDBG-MaxBin2-60-BF1.017	EQ60_MAG42	MAG	S60	99.51	16.6	regional	ctg7442 length=12926 coverage=2.76 circular=no	89.54	57.3	regional	77.80	27.0	unmatched
+METAMDBG-MaxBin2-60-BF1.018	EQ60_MAG43	MAG	S60	100.00	26.0	regional	ctg8679 length=28223 coverage=2.91 circular=no	82.96	15.5	regional	NA	NA	unmatched
+METAMDBG-MetaBAT2-60-BF1.13	EQ60_MAG44	MAG	S60	93.67	20.1	regional	ctg6439 length=8844 coverage=2.27 circular=no	NA	NA	unmatched	77.41	32.6	unmatched
+METAMDBG-MetaBAT2-60-BF1.14	EQ60_MAG45	MAG	S60	99.04	74.1	cosmopolitan	ctg5778 length=5931 coverage=6.65 circular=no	97.12	91.7	cosmopolitan	96.99	95.3	cosmopolitan
+METAMDBG-MetaBAT2-60-BF1.32	EQ60_MAG46	MAG	S60	97.64	94.5	cosmopolitan	ctg8890 length=30138 coverage=2.30 circular=no	96.60	69.1	cosmopolitan	96.19	66.3	cosmopolitan
+METAMDBG-MetaBAT2-60-BF1.39_sub	EQ60_MAG47	MAG	S60	98.86	58.6	cosmopolitan	ctg8017 length=15904 coverage=6.38 circular=no	87.71	51.2	regional	88.22	76.9	regional

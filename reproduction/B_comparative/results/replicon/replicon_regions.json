@@ -1,0 +1,48 @@
+{
+ "cbb_region": [
+  "89051",
+  "97816"
+ ],
+ "cbb_region_cds": 8,
+ "cbb_region_genes": [
+  "cmpR",
+  "fbp",
+  "cfxP",
+  "tktB",
+  "pgk",
+  "fbaA",
+  "cbbM",
+  "rpe"
+ ],
+ "hydrogenase_region": [
+  "97960",
+  "118154"
+ ],
+ "hydrogenase_region_cds": 21,
+ "hydrogenase_region_genes": [
+  "Periplasmic [NiFeSe] hydrogenase small subunit",
+  "Periplasmic [NiFeSe] hydrogenase large subunit",
+  "hoxK",
+  "hoxL",
+  "hupC",
+  "hyaD",
+  "hypothetical protein",
+  "hypothetical protein",
+  "hypothetical protein",
+  "hypothetical protein",
+  "norV",
+  "hybE",
+  "hypothetical protein",
+  "hypA",
+  "hypB",
+  "hypF",
+  "hypothetical protein",
+  "hypD",
+  "hypE",
+  "fmt",
+  "hupR1"
+ ],
+ "supercluster_kb": 29.1,
+ "cbbM_start_kb": 95.4,
+ "regulator_upstream_of_fbp": "cmpR HTH-type transcriptional activator CmpR"
+}

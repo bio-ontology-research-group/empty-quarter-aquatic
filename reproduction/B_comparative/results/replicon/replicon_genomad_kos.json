@@ -1,0 +1,16 @@
+{
+ "kos_per_replicon": {
+  "MR60-2": 49,
+  "MR60-28": 49,
+  "EQ60_MAG03": 50,
+  "EQ60_MAG40": 9
+ },
+ "shared_three": 49,
+ "conjscan_contig3": 0,
+ "conjscan_per_replicon": {
+  "MR60-2": 0,
+  "MR60-28": 0,
+  "EQ60_MAG03": 0,
+  "EQ60_MAG40": 0
+ }
+}

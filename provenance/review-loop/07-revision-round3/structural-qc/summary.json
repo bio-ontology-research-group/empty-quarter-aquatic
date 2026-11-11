@@ -3,7 +3,7 @@
     {
       "source": "iso",
       "subset": "any_unmapped",
-      "path": "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/tn_iso_any_unmapped_top1.fasta",
+      "path": "${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/tn_iso_any_unmapped_top1.fasta",
       "sha256": "317adbdc59c97a63ad6a6f396183ac0f8ef41b57f6b7e2d176250de9dd4d5170",
       "records": 60415,
       "unique_ids": 60415,
@@ -18,7 +18,7 @@
     {
       "source": "iso",
       "subset": "stru_only_mapped",
-      "path": "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/tn_iso_stru_only_mapped_top1.fasta",
+      "path": "${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/tn_iso_stru_only_mapped_top1.fasta",
       "sha256": "aa0274d3e8ec9e460354f4fb20ab7e9d2cc03d482b7df0ae1840dd9405c56f95",
       "records": 42890,
       "unique_ids": 42890,
@@ -33,7 +33,7 @@
     {
       "source": "mag",
       "subset": "any_unmapped",
-      "path": "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/tn_mag_any_unmapped_top1.fasta",
+      "path": "${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/tn_mag_any_unmapped_top1.fasta",
       "sha256": "e897b4b4668b35a1fcd1e3a3beb0759c3827cc1824fcd69a0e1f87d1519318ed",
       "records": 161602,
       "unique_ids": 161602,
@@ -48,7 +48,7 @@
     {
       "source": "mag",
       "subset": "stru_only_mapped",
-      "path": "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/tn_mag_stru_only_mapped_top1.fasta",
+      "path": "${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/tn_mag_stru_only_mapped_top1.fasta",
       "sha256": "e0b436903f6eee4f3d032ac4ab2a0ee1eaaff315154be956fe5d2232985e151c",
       "records": 306,
       "unique_ids": 306,
@@ -67,7 +67,7 @@
   },
   "mapping_checks": {
     "iso": {
-      "path": "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/target_mapping_stats_top1_full.tsv",
+      "path": "${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/target_mapping_stats_top1_full.tsv",
       "sha256": "ad8290acc7f2c7fe326f3a24baebc5095a97f2d618ab6cd1b997533f11dbab7f",
       "target_rows": 105064,
       "unique_targets": 105064,
@@ -78,7 +78,7 @@
       "structure_only_ids_absent_from_mapping_table": 0
     },
     "mag": {
-      "path": "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/magtarget_mapping_stats_top1_full.tsv",
+      "path": "${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result/magtarget_mapping_stats_top1_full.tsv",
       "sha256": "40c31c83ae6e05bdf1e974efd90b471512cb929f20414b6b95a4fbd7b0bbb2db",
       "target_rows": 337,
       "unique_targets": 337,

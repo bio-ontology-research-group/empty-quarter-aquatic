@@ -1,0 +1,15 @@
+column	provenance
+site,source,microhabitat	study design (data/genome_files.tsv)
+class	GTDB-Tk 2.5.2 / R226 re-run (gtdbtk_summary.tsv)
+umuC_tls	re-run: Prodigal 2.6.3 proteins, hmmsearch KOfam K03502, original thresholds and score types
+ectoine	re-run: Prodigal 2.6.3 proteins, hmmsearch KOfam K06720, original thresholds and score types
+kdp_potassium	re-run: Prodigal 2.6.3 proteins, hmmsearch KOfam K01547, original thresholds and score types
+taurine_dox	re-run: Prodigal 2.6.3 proteins, hmmsearch KOfam K03119, original thresholds and score types
+dsrAB	re-run: Prodigal 2.6.3 proteins, hmmsearch KOfam K11180|K11181, original thresholds and score types
+t4ss_conj	re-run: Prodigal 2.6.3 proteins, hmmsearch KOfam K03199|K03205, original thresholds and score types
+nir_denit	re-run: Prodigal 2.6.3 proteins, hmmsearch KOfam K00368|K15864, original thresholds and score types
+cysteate	NOT re-run in part A: copied from analyses-ibex/12_phylo_trait/trait_table.tsv (metabolic models, part C); MR59-10 has no model (archived value kept)
+sox_thiosulf	NOT re-run in part A: copied from analyses-ibex/12_phylo_trait/trait_table.tsv (metabolic models, part C); MR59-10 has no model (archived value kept)
+nif_nitrogenase	NOT re-run in part A: copied from analyses-ibex/12_phylo_trait/trait_table.tsv (metabolic models, part C); MR59-10 has no model (archived value kept)
+rubisco_cbb	NOT re-run in part A: copied from analyses-ibex/12_phylo_trait/trait_table.tsv (metabolic models, part C); MR59-10 has no model (archived value kept)
+hyd_nife	NOT re-run in part A: copied from analyses-ibex/12_phylo_trait/trait_table.tsv (metabolic models, part C); MR59-10 has no model (archived value kept)

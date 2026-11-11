@@ -5,7 +5,7 @@ Genome-scale metabolic models were reconstructed for $210$ assemblies in the aqu
 
 Flux-balance and flux-variability analyses were performed using \texttt{cobrapy} v0.31.1 with the GLPK linear programming solver \citep{ebrahim2013cobrapy}. To test whether an assembly could catabolize a specific environmental organosulfur substrate, the gap-filled model was evaluated on its inferred growth medium while holding biomass flux at $\ge 10\%$ of its unconstrained maximum so that every admissible flux state represented a viable, growing cell. Each candidate organosulfur compound (taurine, cysteate, isethionate, sulfolactate, dimethylsulfoniopropionate, dimethyl sulfide, sulfoquinovose, and short-chain alkanesulfonates) was supplied alongside an intracellular sink reaction. A compound was scored as functionally scavengeable when at least one SEED degradation reaction backed by a direct gene-level homology hit (excluding transporters and non-homologous gap-filled reactions) achieved a flux-variability maximum $>10^{-6}~\mathrm{mmol~gDW^{-1}~h^{-1}}$ under the biomass constraint. Under this viability-constrained test, overall organosulfur catabolism occurred in $108/130$ ($83.1\%$) Site~59 models and $67/80$ ($83.8\%$) Site~60 models; sulfoquinovose ($26$--$40\%$ by gene presence) and dimethylsulfoniopropionate ($4$--$10\%$) pathways carried zero feasible flux due to incomplete downstream steps, whereas cysteate (3-sulfo-L-alanine) degradation was supported by both gene homology and feasible flux in $29.2\%$ of Site~59 models versus $7.5\%$ of Site~60 models (Bacilli: $34\%$ versus $11\%$; Gammaproteobacteria: $32\%$ versus $6\%$).
 
-Autotrophic carbon fixation, diazotrophy, and inorganic sulfur oxidation were evaluated using viability-constrained loopless flux-balance tests ($\ge 10\%$ maximum biomass flux). Calvin--Benson--Bassham ($\mathrm{CBB}$) carbon fixation required retention of both Form~I or Form~II ribulose-1,5-bisphosphate carboxylase/oxygenase (RuBisCO; \textit{rbcL} or \textit{cbbM}) and phosphoribulokinase (\textit{prkB}) in the model together with nonzero loopless carboxylase flux; although permissive sequence-homology hits to RuBisCO-like proteins occurred in $80$ genomes and geNomad/Pfam \texttt{PF02788} domains occurred in $16$ genomes ($18$ copies), only $6$ modeled genomes (all from Site~60: \textit{Allorhizobium} \texttt{MR60-2}, \texttt{MR60-28}, \texttt{EQ60\_MAG03}, and \texttt{EQ60\_MAG40}, \textit{SZUA-611} \texttt{EQ60\_MAG24}, and \textit{Rhodobacter} \texttt{EQ60\_MAG26}) encoded both enzymes and supported loopless $\mathrm{CBB}$ flux. Nitrogen fixation required a gene-supported nitrogenase reaction carrying loopless ammonium-producing flux from $\mathrm{N_{2}}$; although nitrogenase-family reductase homologs occurred in $134$ genomes, loopless nitrogenase flux was confined to $3$ Site~60 assemblies (\textit{Hydrogenophaga} \texttt{EQ60\_MAG27} and \texttt{EQ60\_MAG28}, where a gene-supported $\mathrm{[NiFe]}$-hydrogenase carried coupled $\mathrm{H_{2}}$-recycling flux, and \textit{Rubrivivax} \texttt{EQ60\_MAG18}). Inorganic sulfur oxidation required a gene-supported sulfide:quinone oxidoreductase or Sox thiosulfate-oxidizing reaction carrying loopless flux with sulfide or thiosulfate supplied, which occurred in $19/80$ ($23.8\%$) Site~60 models and $15/130$ ($11.5\%$) Site~59 models.
+Autotrophic carbon fixation, diazotrophy, and inorganic sulfur oxidation were evaluated using viability-constrained loopless flux-balance tests ($\ge 10\%$ maximum biomass flux). Calvin--Benson--Bassham ($\mathrm{CBB}$) carbon fixation required retention of both Form~I or Form~II ribulose-1,5-bisphosphate carboxylase/oxygenase (RuBisCO; \textit{rbcL} or \textit{cbbM}) and phosphoribulokinase (\textit{prkB}) in the model together with nonzero loopless carboxylase flux; although permissive sequence-homology hits to RuBisCO-like proteins occurred in $80$ genomes and geNomad/Pfam \texttt{PF02788} domains occurred in $16$ genomes ($18$ copies), only $6$ modeled genomes (all from Site~60: \textit{Allorhizobium} \texttt{MR60-2}, \texttt{MR60-28}, \texttt{EQ60\_MAG03}, and \texttt{EQ60\_MAG40}, \textit{SZUA-611} \texttt{EQ60\_MAG24}, and \textit{Rhodobacter} \texttt{EQ60\_MAG26}) encoded both enzymes and supported loopless $\mathrm{CBB}$ flux. Nitrogen fixation required a gene-supported nitrogenase reaction carrying loopless ammonium-producing flux from $\mathrm{N_{2}}$; although nitrogenase-family reductase homologs occurred in $134$ genomes, loopless nitrogenase flux was confined to $3$ Site~60 assemblies (\textit{Hydrogenophaga} \texttt{EQ60\_MAG27} and \texttt{EQ60\_MAG28}, and \textit{Rubrivivax} \texttt{EQ60\_MAG18}). Flux variability analysis with nitrogenase flux held at $\ge 50\%$ of its loopless value and biomass flux at $\ge 10\%$ of its maximum showed that a gene-supported $\mathrm{[NiFe]}$-hydrogenase can carry $\mathrm{H_{2}}$-recycling flux in all three models and that this flux is obligatory in \texttt{EQ60\_MAG27}. Inorganic sulfur oxidation required a gene-supported sulfide:quinone oxidoreductase or Sox thiosulfate-oxidizing reaction carrying loopless flux with sulfide or thiosulfate supplied, which occurred in $19/80$ ($23.8\%$) Site~60 models and $15/130$ ($11.5\%$) Site~59 models.
 
 \subsection*{Text S2. Sequence- and structure-based annotation of protein families}
 
@@ -57,7 +57,7 @@ Each protein-family representative was subjected to sequence- and structure-base
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth,height=0.48\textheight,keepaspectratio]{figures/clean/figS5_endemicity.pdf}
-\caption{\textbf{Global reference similarity of the desert aquatic genome catalog against GTDB release~226.} \textbf{a}, Distribution of best-hit fastANI identity ($\%$) across $210$ evaluated assemblies against $143{,}614$ GTDB R226 species representatives, stratified by site and colored by Cosmopolitan ($\mathrm{ANI}\ge 95\%$, aligned fraction $\ge 30\%$; $n=150$, $71.4\%$), Regional ($80\%\le\mathrm{ANI}<95\%$; $n=51$, $24.3\%$), and Unmatched ($<80\%$ ANI detection threshold; $n=9$, $4.3\%$) categories. \textbf{b}, Proportions of Cosmopolitan, Regional, and Unmatched assemblies stratified by sampling site (Site~59 versus Site~60) and genome recovery source (Isolate WGS versus Enrichment MAGs).}
+\caption{\textbf{Global reference similarity of the desert aquatic genome catalog against GTDB release~226.} \textbf{a}, Distribution of best-hit fastANI identity ($\%$) across $210$ evaluated assemblies against $143{,}614$ GTDB R226 species representatives, stratified by site and colored by Cosmopolitan ($\mathrm{ANI}\ge 95\%$, aligned fraction $\ge 30\%$; $n=122$, $58.1\%$), Regional ($80\%\le\mathrm{ANI}<95\%$; $n=64$, $30.5\%$), and Unmatched ($<80\%$ ANI detection threshold; $n=24$, $11.4\%$) categories. \textbf{b}, Proportions of Cosmopolitan, Regional, and Unmatched assemblies stratified by sampling site (Site~59 versus Site~60) and genome recovery source (Isolate WGS versus Enrichment MAGs).}
 \label{fig:S5}
 \end{figure}
 
@@ -298,7 +298,7 @@ GTDB class & Site~59 ($n$) & Site~60 ($n$) & Total WGS ($n$) & Mean CheckM2 comp
 Bacilli & 45 & 17 & 62 & 99.98 (99.5) & 4.39 & 15 (24.2\%) \\
 Gammaproteobacteria & 43 & 9 & 52 & 99.98 (99.4) & 3.64 & 13 (25.0\%) \\
 Actinomycetes & 2 & 4 & 6 & 99.83 (99.5) & 3.92 & 3 (50.0\%) \\
-Alphaproteobacteria & 0 & 3 & 3 & 99.88 (96.8) & 4.74 & 3 (100.0\%) \\
+Alphaproteobacteria & 0 & 3 & 3 & 99.94 (96.8) & 4.74 & 3 (100.0\%) \\
 Bacteroidia & 1 & 0 & 1 & 100.00 (100.0) & 5.16 & 1 (100.0\%) \\
 \midrule
 Total / overall & 91 & 33 & 124 & 99.97 (99.4 CheckM / 98.1 EvalG) & 4.20 & 35 (28.2\%) \\
@@ -317,15 +317,15 @@ Total / overall & 91 & 33 & 124 & 99.97 (99.4 CheckM / 98.1 EvalG) & 4.20 & 35 (
 \toprule
 GTDB class & Site~59 ($n$) & Site~60 ($n$) & Total MAGs ($n$) & Mean completeness ($\%$) & Median size ($\mathrm{Mb}$) & Unassigned species ($n$, $\%$) \\
 \midrule
-Alphaproteobacteria & 4 & 32 & 36 & 87.9 & 3.65 & 26 (72.2\%) \\
-Gammaproteobacteria & 22 & 9 & 31 & 93.4 & 4.25 & 20 (64.5\%) \\
-Bacteroidia & 7 & 1 & 8 & 89.0 & 3.78 & 8 (100.0\%) \\
-Bacilli & 5 & 2 & 7 & 92.9 & 4.33 & 4 (57.1\%) \\
-Bradymonadia & 1 & 1 & 2 & 77.7 & 5.28 & 2 (100.0\%) \\
-Rhodothermia & 1 & 1 & 2 & 95.3 & 4.59 & 2 (100.0\%) \\
-Actinomycetes & 0 & 1 & 1 & 85.6 & 2.62 & 1 (100.0\%) \\
+Alphaproteobacteria & 4 & 32 & 36 & 87.4 & 3.65 & 26 (72.2\%) \\
+Gammaproteobacteria & 22 & 9 & 31 & 93.3 & 4.25 & 20 (64.5\%) \\
+Bacteroidia & 7 & 1 & 8 & 88.9 & 3.78 & 8 (100.0\%) \\
+Bacilli & 5 & 2 & 7 & 93.1 & 4.33 & 4 (57.1\%) \\
+Bradymonadia & 1 & 1 & 2 & 77.9 & 5.28 & 2 (100.0\%) \\
+Rhodothermia & 1 & 1 & 2 & 95.0 & 4.59 & 2 (100.0\%) \\
+Actinomycetes & 0 & 1 & 1 & 85.2 & 2.62 & 1 (100.0\%) \\
 \midrule
-Total / overall & 40 & 47 & 87 & 90.3 & 3.96 & 63 (72.4\%) \\
+Total / overall & 40 & 47 & 87 & 90.0 & 3.96 & 63 (72.4\%) \\
 \bottomrule
 \end{tabular}%
 }

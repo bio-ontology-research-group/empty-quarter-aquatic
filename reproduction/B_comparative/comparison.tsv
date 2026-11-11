@@ -1,0 +1,397 @@
+id	quantity	manuscript_location	manuscript_value	original_output_value	reproduced_value	status	note
+phy-model	tree inference model (FastTree 2)	sections/02_methods.tex:38	WAG+CAT	LG+CAT20 with Gamma20 rescaling (-lg -gamma; original fasttree.log on IBEX)	LG+CAT20 with Gamma20 rescaling	differs	the original FastTree log records LG, not WAG
+phy-markers	bac120 marker alignment retained for all genomes	sections/02_methods.tex:38	211	211 (gtdbtk.bac120.user_msa)	211	reproduced	
+phy-msa-identical	rebuilt GTDB-Tk 2.5.2 bac120 MSA identical to the shipped MSA	sections/02_methods.tex:38	yes		yes	reproduced	
+phy-rf-rebuilt_lg_gamma	normalized Robinson-Foulds distance, shipped tree vs rebuilt_lg_gamma	Fig. 3a; sections/02_methods.tex:38	0		0	reproduced	manuscript implies one tree; 0 = identical topology. Tolerance 0.05 = up to 5% of bipartitions differ
+phy-clades-rebuilt_lg_gamma	clade memberships (classes, named genera, SGCs, SC_134 replicon trio) monophyletic in shipped tree but not in rebuilt_lg_gamma	Fig. 3a, Fig. 6, sections/03_results.tex:165	0		0	reproduced	
+phy-rf-rebuilt_wag_cat	normalized Robinson-Foulds distance, shipped tree vs rebuilt_wag_cat	Fig. 3a; sections/02_methods.tex:38	0		0.0266	reproduced within tolerance	manuscript implies one tree; 0 = identical topology. Tolerance 0.05 = up to 5% of bipartitions differ; tolerance: |difference| <= 0.05
+phy-clades-rebuilt_wag_cat	clade memberships (classes, named genera, SGCs, SC_134 replicon trio) monophyletic in shipped tree but not in rebuilt_wag_cat	Fig. 3a, Fig. 6, sections/03_results.tex:165	0		0	reproduced	
+T4-umuC_tls-prevS59	umuC_tls prevalence S59 (primary trait table, n=211)	sections/03_results.tex:179 (Table 4)	0.244	0.244	0.244275	reproduced	
+T4-umuC_tls-prevS60	umuC_tls prevalence S60 (primary trait table, n=211)	sections/03_results.tex:179 (Table 4)	0.000	0.000	0.000000	reproduced	
+T4-umuC_tls-ordP	umuC_tls ordinary glm: complete separation (absent at one site)	sections/03_results.tex:179 (Table 4)	sep.	glm P 0.988 (separation)	0.000000	reproduced	
+T4-umuC_tls-coef	umuC_tls phyloglm site coefficient (primary run)	sections/03_results.tex:179 (Table 4)	-3.220	-3.220	-3.22..-3.22	reproduced	primary run (phylo_stats2.R) sets no seed; multi2di resolves polytomies at random; tolerance: range over seeds -3.22 to -3.22
+T4-umuC_tls-phyP	umuC_tls phyloglm P (primary run)	sections/03_results.tex:179 (Table 4)	0.184	0.184	0.184..0.184	reproduced	primary run sets no seed; range over 50 seeds; tolerance: range over seeds 0.184 to 0.184
+T4-umuC_tls-D	umuC_tls Fritz-Purvis D	sections/03_results.tex:179 (Table 4)	-0.255	-0.255	-0.271..-0.243	reproduced within tolerance	1,000 permutations, no seed in the original; range over 50 seeds; tolerance: range over seeds -0.271 to -0.243
+T4-umuC_tls-PB	umuC_tls D P_Brownian	sections/03_results.tex:179 (Table 4)	0.945	0.945	0.934..0.967	reproduced within tolerance	range over 50 seeds; tolerance: range over seeds 0.934 to 0.967
+T4-umuC_tls-Prand	umuC_tls D P_random < 0.001	sections/03_results.tex:165, 170 (Table 4 caption)	<0.001	0	0	reproduced	seed 20261012 run; over 50 seeds the maximum is in seed_ranges.tsv
+T4-ectoine-prevS59	ectoine prevalence S59 (primary trait table, n=211)	sections/03_results.tex:180 (Table 4)	0.473	0.473	0.473282	reproduced	
+T4-ectoine-prevS60	ectoine prevalence S60 (primary trait table, n=211)	sections/03_results.tex:180 (Table 4)	0.225	0.225	0.225000	reproduced	
+T4-ectoine-ordP	ectoine ordinary glm P (site)	sections/03_results.tex:180 (Table 4)	4.1e-4	0.000412	0.000412	reproduced	
+T4-ectoine-classP	ectoine class-adjusted glm P (site), fit_traits.R	sections/03_results.tex:180 (Table 4)	9.1e-6	9.1257714435052e-06	9.12577144350566e-06	reproduced	
+T4-ectoine-coef	ectoine phyloglm site coefficient (primary run)	sections/03_results.tex:180 (Table 4)	-0.001	-0.001	-0.001..-0.001	reproduced	primary run (phylo_stats2.R) sets no seed; multi2di resolves polytomies at random; tolerance: range over seeds -0.001 to -0.001
+T4-ectoine-phyP	ectoine phyloglm P (primary run)	sections/03_results.tex:180 (Table 4)	0.995	0.995	0.995..0.995	reproduced	primary run sets no seed; range over 50 seeds; tolerance: range over seeds 0.995 to 0.995
+T4-ectoine-D	ectoine Fritz-Purvis D	sections/03_results.tex:180 (Table 4)	-0.029	-0.029	-0.037..-0.016	reproduced within tolerance	1,000 permutations, no seed in the original; range over 50 seeds; tolerance: range over seeds -0.037 to -0.016
+T4-ectoine-PB	ectoine D P_Brownian	sections/03_results.tex:180 (Table 4)	0.621	0.621	0.562..0.647	reproduced within tolerance	range over 50 seeds; tolerance: range over seeds 0.562 to 0.647
+T4-ectoine-Prand	ectoine D P_random < 0.001	sections/03_results.tex:165, 170 (Table 4 caption)	<0.001	0	0	reproduced	seed 20261012 run; over 50 seeds the maximum is in seed_ranges.tsv
+T4-kdp_potassium-prevS59	kdp_potassium prevalence S59 (primary trait table, n=211)	sections/03_results.tex:181 (Table 4)	0.053	0.053	0.053435	reproduced	
+T4-kdp_potassium-prevS60	kdp_potassium prevalence S60 (primary trait table, n=211)	sections/03_results.tex:181 (Table 4)	0.400	0.400	0.400000	reproduced	
+T4-kdp_potassium-ordP	kdp_potassium ordinary glm P (site)	sections/03_results.tex:181 (Table 4)	4.3e-8	4.26e-08	4.26e-08	reproduced	
+T4-kdp_potassium-classP	kdp_potassium class-adjusted glm P (site), fit_traits.R	sections/03_results.tex:181 (Table 4)	6.2e-8	6.21358995158829e-08	6.21358995158718e-08	reproduced	
+T4-kdp_potassium-coef	kdp_potassium phyloglm site coefficient (primary run)	sections/03_results.tex:181 (Table 4)	0.187	0.187	0.186..0.192	reproduced within tolerance	primary run (phylo_stats2.R) sets no seed; multi2di resolves polytomies at random; tolerance: range over seeds 0.186 to 0.192
+T4-kdp_potassium-phyP	kdp_potassium phyloglm P (primary run)	sections/03_results.tex:181 (Table 4)	0.550	0.55	0.544..0.55	reproduced within tolerance	primary run sets no seed; range over 50 seeds; tolerance: range over seeds 0.544 to 0.55
+T4-kdp_potassium-D	kdp_potassium Fritz-Purvis D	sections/03_results.tex:181 (Table 4)	0.132	0.132	0.118..0.138	reproduced within tolerance	1,000 permutations, no seed in the original; range over 50 seeds; tolerance: range over seeds 0.118 to 0.138
+T4-kdp_potassium-PB	kdp_potassium D P_Brownian	sections/03_results.tex:181 (Table 4)	0.175	0.175	0.164..0.22	reproduced within tolerance	range over 50 seeds; tolerance: range over seeds 0.164 to 0.22
+T4-kdp_potassium-Prand	kdp_potassium D P_random < 0.001	sections/03_results.tex:165, 170 (Table 4 caption)	<0.001	0	0	reproduced	seed 20261012 run; over 50 seeds the maximum is in seed_ranges.tsv
+T4-cysteate-prevS59	cysteate prevalence S59 (primary trait table, n=211)	sections/03_results.tex:182 (Table 4)	0.290	0.290	0.290076	reproduced	caption says model-derived prevalences use n=130 at Site 59 (complete case); value computed on the n=211 primary table and on the n=210 table in the next row
+T4-cysteate-prevS59-cc	cysteate prevalence S59 (complete-case trait table, n=210)	sections/03_results.tex:182 (Table 4)	0.290		0.292308	differs	
+T4-cysteate-prevS60	cysteate prevalence S60 (primary trait table, n=211)	sections/03_results.tex:182 (Table 4)	0.075	0.075	0.075000	reproduced	
+T4-cysteate-ordP	cysteate ordinary glm P (site)	sections/03_results.tex:182 (Table 4)	5.2e-4	0.000521	0.000521	reproduced	
+T4-cysteate-classP	cysteate class-adjusted glm P (site), fit_traits.R	sections/03_results.tex:182 (Table 4)	7.5e-3	0.0075487264055844	0.00754872640558609	reproduced	
+T4-cysteate-coef	cysteate phyloglm site coefficient (primary run)	sections/03_results.tex:182 (Table 4)	0.000	-0.000	-0..-0	reproduced	primary run (phylo_stats2.R) sets no seed; multi2di resolves polytomies at random; tolerance: range over seeds -0 to -0
+T4-cysteate-phyP	cysteate phyloglm P (primary run)	sections/03_results.tex:182 (Table 4)	1.000	1	1..1	reproduced	primary run sets no seed; range over 50 seeds; tolerance: range over seeds 1 to 1
+T4-cysteate-D	cysteate Fritz-Purvis D	sections/03_results.tex:182 (Table 4)	0.191	0.191	0.175..0.19	differs	1,000 permutations, no seed in the original; range over 50 seeds; outside seed range 0.175 to 0.19
+T4-cysteate-PB	cysteate D P_Brownian	sections/03_results.tex:182 (Table 4)	0.076	0.076	0.069..0.103	reproduced within tolerance	range over 50 seeds; tolerance: range over seeds 0.069 to 0.103
+T4-cysteate-Prand	cysteate D P_random < 0.001	sections/03_results.tex:165, 170 (Table 4 caption)	<0.001	0	0	reproduced	seed 20261012 run; over 50 seeds the maximum is in seed_ranges.tsv
+T4-taurine_dox-prevS59	taurine_dox prevalence S59 (primary trait table, n=211)	sections/03_results.tex:183 (Table 4)	0.031	0.031	0.030534	reproduced	
+T4-taurine_dox-prevS60	taurine_dox prevalence S60 (primary trait table, n=211)	sections/03_results.tex:183 (Table 4)	0.037	0.037	0.037500	reproduced	
+T4-taurine_dox-ordP	taurine_dox ordinary glm P (site)	sections/03_results.tex:183 (Table 4)	0.784	0.784	0.784	reproduced	
+T4-taurine_dox-classP	taurine_dox class-adjusted glm P (site), fit_traits.R	sections/03_results.tex:183 (Table 4)	0.768	0.768369884738551	0.768369884738553	reproduced	
+T4-taurine_dox-coef	taurine_dox phyloglm site coefficient (primary run)	sections/03_results.tex:183 (Table 4)	0.000	0.000	0..0	reproduced	primary run (phylo_stats2.R) sets no seed; multi2di resolves polytomies at random; tolerance: range over seeds 0 to 0
+T4-taurine_dox-phyP	taurine_dox phyloglm P (primary run)	sections/03_results.tex:183 (Table 4)	1.000	1	1..1	reproduced	primary run sets no seed; range over 50 seeds; tolerance: range over seeds 1 to 1
+T4-taurine_dox-D	taurine_dox Fritz-Purvis D	sections/03_results.tex:183 (Table 4)	-0.038	-0.038	-0.066..-0.012	reproduced within tolerance	1,000 permutations, no seed in the original; range over 50 seeds; tolerance: range over seeds -0.066 to -0.012
+T4-taurine_dox-PB	taurine_dox D P_Brownian	sections/03_results.tex:183 (Table 4)	0.561	0.561	0.514..0.592	reproduced within tolerance	range over 50 seeds; tolerance: range over seeds 0.514 to 0.592
+T4-taurine_dox-Prand	taurine_dox D P_random < 0.001	sections/03_results.tex:165, 170 (Table 4 caption)	<0.001	0	0	reproduced	seed 20261012 run; over 50 seeds the maximum is in seed_ranges.tsv
+T4-dsrAB-prevS59	dsrAB prevalence S59 (primary trait table, n=211)	sections/03_results.tex:184 (Table 4)	0.000	0.000	0.000000	reproduced	
+T4-dsrAB-prevS60	dsrAB prevalence S60 (primary trait table, n=211)	sections/03_results.tex:184 (Table 4)	0.013	0.013	0.012500	reproduced	
+T4-dsrAB-npos	dsrAB positive genomes (untestable)	sections/03_results.tex:184 (Table 4)	1	1	1	reproduced	
+T4-sox_thiosulf-prevS59	sox_thiosulf prevalence S59 (primary trait table, n=211)	sections/03_results.tex:185 (Table 4)	0.462	0.466	0.465649	differs	caption says model-derived prevalences use n=130 at Site 59 (complete case); value computed on the n=211 primary table and on the n=210 table in the next row
+T4-sox_thiosulf-prevS59-cc	sox_thiosulf prevalence S59 (complete-case trait table, n=210)	sections/03_results.tex:185 (Table 4)	0.462		0.461538	reproduced	
+T4-sox_thiosulf-prevS60	sox_thiosulf prevalence S60 (primary trait table, n=211)	sections/03_results.tex:185 (Table 4)	0.412	0.412	0.412500	reproduced	
+T4-sox_thiosulf-ordP	sox_thiosulf ordinary glm P (site)	sections/03_results.tex:185 (Table 4)	0.451	0.451	0.451	reproduced	
+T4-sox_thiosulf-classP	sox_thiosulf class-adjusted glm P (site), fit_traits.R	sections/03_results.tex:185 (Table 4)	0.055	0.0550033251645173	0.0550033251645247	reproduced	
+T4-sox_thiosulf-coef	sox_thiosulf phyloglm site coefficient (primary run)	sections/03_results.tex:185 (Table 4)	-0.063	-0.063	-0.063..-0.063	reproduced	primary run (phylo_stats2.R) sets no seed; multi2di resolves polytomies at random; tolerance: range over seeds -0.063 to -0.063
+T4-sox_thiosulf-phyP	sox_thiosulf phyloglm P (primary run)	sections/03_results.tex:185 (Table 4)	0.784	0.784	0.784..0.784	reproduced	primary run sets no seed; range over 50 seeds; tolerance: range over seeds 0.784 to 0.784
+T4-sox_thiosulf-D	sox_thiosulf Fritz-Purvis D	sections/03_results.tex:185 (Table 4)	0.141	0.141	0.133..0.147	reproduced within tolerance	1,000 permutations, no seed in the original; range over 50 seeds; tolerance: range over seeds 0.133 to 0.147
+T4-sox_thiosulf-PB	sox_thiosulf D P_Brownian	sections/03_results.tex:185 (Table 4)	0.103	0.103	0.081..0.125	reproduced within tolerance	range over 50 seeds; tolerance: range over seeds 0.081 to 0.125
+T4-sox_thiosulf-Prand	sox_thiosulf D P_random < 0.001	sections/03_results.tex:165, 170 (Table 4 caption)	<0.001	0	0	reproduced	seed 20261012 run; over 50 seeds the maximum is in seed_ranges.tsv
+T4-nif_nitrogenase-prevS59	nif_nitrogenase prevalence S59 (primary trait table, n=211)	sections/03_results.tex:186 (Table 4)	0.000	0.000	0.000000	reproduced	caption says model-derived prevalences use n=130 at Site 59 (complete case); value computed on the n=211 primary table and on the n=210 table in the next row
+T4-nif_nitrogenase-prevS59-cc	nif_nitrogenase prevalence S59 (complete-case trait table, n=210)	sections/03_results.tex:186 (Table 4)	0.000		0.000000	reproduced	
+T4-nif_nitrogenase-prevS60	nif_nitrogenase prevalence S60 (primary trait table, n=211)	sections/03_results.tex:186 (Table 4)	0.037	0.037	0.037500	reproduced	
+T4-nif_nitrogenase-ordP	nif_nitrogenase ordinary glm: complete separation (absent at one site)	sections/03_results.tex:186 (Table 4)	sep.	glm P 0.994 (separation)	0.000000	reproduced	
+T4-nif_nitrogenase-coef	nif_nitrogenase phyloglm site coefficient (primary run)	sections/03_results.tex:186 (Table 4)	-0.001	-0.001	-0.001..-0	reproduced within tolerance	primary run (phylo_stats2.R) sets no seed; multi2di resolves polytomies at random; tolerance: range over seeds -0.001 to -0
+T4-nif_nitrogenase-phyP	nif_nitrogenase phyloglm P (primary run)	sections/03_results.tex:186 (Table 4)	0.998	0.998	0.998..1	reproduced within tolerance	primary run sets no seed; range over 50 seeds; tolerance: range over seeds 0.998 to 1
+T4-nif_nitrogenase-D	nif_nitrogenase Fritz-Purvis D	sections/03_results.tex:186 (Table 4)	-1.558	-1.558	-1.619..-1.393	reproduced within tolerance	1,000 permutations, no seed in the original; range over 50 seeds; tolerance: range over seeds -1.619 to -1.393
+T4-nif_nitrogenase-PB	nif_nitrogenase D P_Brownian	sections/03_results.tex:186 (Table 4)	0.993	0.993	0.982..0.998	reproduced within tolerance	range over 50 seeds; tolerance: range over seeds 0.982 to 0.998
+T4-nif_nitrogenase-Prand	nif_nitrogenase D P_random < 0.001	sections/03_results.tex:165, 170 (Table 4 caption)	<0.001	0	0	reproduced	seed 20261012 run; over 50 seeds the maximum is in seed_ranges.tsv
+T4-rubisco_cbb-prevS59	rubisco_cbb prevalence S59 (primary trait table, n=211)	sections/03_results.tex:187 (Table 4)	0.000	0.000	0.000000	reproduced	caption says model-derived prevalences use n=130 at Site 59 (complete case); value computed on the n=211 primary table and on the n=210 table in the next row
+T4-rubisco_cbb-prevS59-cc	rubisco_cbb prevalence S59 (complete-case trait table, n=210)	sections/03_results.tex:187 (Table 4)	0.000		0.000000	reproduced	
+T4-rubisco_cbb-prevS60	rubisco_cbb prevalence S60 (primary trait table, n=211)	sections/03_results.tex:187 (Table 4)	0.075	0.075	0.075000	reproduced	
+T4-rubisco_cbb-ordP	rubisco_cbb ordinary glm: complete separation (absent at one site)	sections/03_results.tex:187 (Table 4)	sep.	glm P 0.994 (separation)	0.000000	reproduced	
+T4-rubisco_cbb-phyP	rubisco_cbb phyloglm not testable (boundary under separation)	sections/03_results.tex:187 (Table 4)	n.t.	phyloglm error (primary run)	0.999..1	differs	seed-dependent: the fit fails (n.t.) in most seeds and returns P~1 in the rest (n_runs column of seed_ranges.tsv); seed 20261012 returns P=1
+T4-rubisco_cbb-D	rubisco_cbb Fritz-Purvis D	sections/03_results.tex:187 (Table 4)	-0.571	-0.571	-0.628..-0.556	reproduced within tolerance	1,000 permutations, no seed in the original; range over 50 seeds; tolerance: range over seeds -0.628 to -0.556
+T4-rubisco_cbb-PB	rubisco_cbb D P_Brownian	sections/03_results.tex:187 (Table 4)	0.913	0.913	0.892..0.943	reproduced within tolerance	range over 50 seeds; tolerance: range over seeds 0.892 to 0.943
+T4-rubisco_cbb-Prand	rubisco_cbb D P_random < 0.001	sections/03_results.tex:165, 170 (Table 4 caption)	<0.001	0	0	reproduced	seed 20261012 run; over 50 seeds the maximum is in seed_ranges.tsv
+T4-hyd_nife-prevS59	hyd_nife prevalence S59 (primary trait table, n=211)	sections/03_results.tex:188 (Table 4)	0.153	0.153	0.152672	reproduced	caption says model-derived prevalences use n=130 at Site 59 (complete case); value computed on the n=211 primary table and on the n=210 table in the next row
+T4-hyd_nife-prevS59-cc	hyd_nife prevalence S59 (complete-case trait table, n=210)	sections/03_results.tex:188 (Table 4)	0.153		0.153846	differs	
+T4-hyd_nife-prevS60	hyd_nife prevalence S60 (primary trait table, n=211)	sections/03_results.tex:188 (Table 4)	0.362	0.362	0.362500	reproduced	
+T4-hyd_nife-ordP	hyd_nife ordinary glm P (site)	sections/03_results.tex:188 (Table 4)	6.3e-4	0.000632	0.000632	reproduced	
+T4-hyd_nife-classP	hyd_nife class-adjusted glm P (site), fit_traits.R	sections/03_results.tex:188 (Table 4)	0.577	0.576785634431423	0.576785634431426	reproduced	
+T4-hyd_nife-coef	hyd_nife phyloglm site coefficient (primary run)	sections/03_results.tex:188 (Table 4)	0.165	0.165	0.165..0.165	reproduced	primary run (phylo_stats2.R) sets no seed; multi2di resolves polytomies at random; tolerance: range over seeds 0.165 to 0.165
+T4-hyd_nife-phyP	hyd_nife phyloglm P (primary run)	sections/03_results.tex:188 (Table 4)	0.513	0.513	0.513..0.513	reproduced	primary run sets no seed; range over 50 seeds; tolerance: range over seeds 0.513 to 0.513
+T4-hyd_nife-D	hyd_nife Fritz-Purvis D	sections/03_results.tex:188 (Table 4)	0.260	0.260	0.256..0.27	reproduced within tolerance	1,000 permutations, no seed in the original; range over 50 seeds; tolerance: range over seeds 0.256 to 0.27
+T4-hyd_nife-PB	hyd_nife D P_Brownian	sections/03_results.tex:188 (Table 4)	0.027	0.027	0.007..0.027	reproduced within tolerance	range over 50 seeds; tolerance: range over seeds 0.007 to 0.027
+T4-hyd_nife-Prand	hyd_nife D P_random < 0.001	sections/03_results.tex:165, 170 (Table 4 caption)	<0.001	0	0	reproduced	seed 20261012 run; over 50 seeds the maximum is in seed_ranges.tsv
+T4-t4ss_conj-prevS59	t4ss_conj prevalence S59 (primary trait table, n=211)	sections/03_results.tex:189 (Table 4)	0.023	0.023	0.022901	reproduced	
+T4-t4ss_conj-prevS60	t4ss_conj prevalence S60 (primary trait table, n=211)	sections/03_results.tex:189 (Table 4)	0.175	0.175	0.175000	reproduced	
+T4-t4ss_conj-ordP	t4ss_conj ordinary glm P (site)	sections/03_results.tex:189 (Table 4)	7.6e-4	0.000756	0.000756	reproduced	
+T4-t4ss_conj-classP	t4ss_conj class-adjusted glm P (site), fit_traits.R	sections/03_results.tex:189 (Table 4)	0.160	0.160362863625451	0.160362863625447	reproduced	
+T4-t4ss_conj-coef	t4ss_conj phyloglm site coefficient (primary run)	sections/03_results.tex:189 (Table 4)	1.398	1.398	1.398..1.398	reproduced	primary run (phylo_stats2.R) sets no seed; multi2di resolves polytomies at random; tolerance: range over seeds 1.398 to 1.398
+T4-t4ss_conj-phyP	t4ss_conj phyloglm P (primary run)	sections/03_results.tex:189 (Table 4)	0.0131	0.0131	0.0131..0.0131	reproduced	primary run sets no seed; range over 50 seeds; tolerance: range over seeds 0.0131 to 0.0131
+T4-t4ss_conj-D	t4ss_conj Fritz-Purvis D	sections/03_results.tex:189 (Table 4)	0.501	0.501	0.495..0.507	reproduced within tolerance	1,000 permutations, no seed in the original; range over 50 seeds; tolerance: range over seeds 0.495 to 0.507
+T4-t4ss_conj-PB	t4ss_conj D P_Brownian	sections/03_results.tex:189 (Table 4)	0.004	0.004	0.003..0.019	reproduced within tolerance	range over 50 seeds; tolerance: range over seeds 0.003 to 0.019
+T4-t4ss_conj-Prand	t4ss_conj D P_random < 0.001	sections/03_results.tex:165, 170 (Table 4 caption)	<0.001	0	0	reproduced	seed 20261012 run; over 50 seeds the maximum is in seed_ranges.tsv
+T4-nir_denit-prevS59	nir_denit prevalence S59 (primary trait table, n=211)	sections/03_results.tex:190 (Table 4)	0.260	0.260	0.259542	reproduced	
+T4-nir_denit-prevS60	nir_denit prevalence S60 (primary trait table, n=211)	sections/03_results.tex:190 (Table 4)	0.200	0.200	0.200000	reproduced	
+T4-nir_denit-ordP	nir_denit ordinary glm P (site)	sections/03_results.tex:190 (Table 4)	0.325	0.325	0.325	reproduced	
+T4-nir_denit-classP	nir_denit class-adjusted glm P (site), fit_traits.R	sections/03_results.tex:190 (Table 4)	0.152	0.151538232446297	0.15153823244627	reproduced	
+T4-nir_denit-coef	nir_denit phyloglm site coefficient (primary run)	sections/03_results.tex:190 (Table 4)	0.114	0.114	0.114..0.114	reproduced	primary run (phylo_stats2.R) sets no seed; multi2di resolves polytomies at random; tolerance: range over seeds 0.114 to 0.114
+T4-nir_denit-phyP	nir_denit phyloglm P (primary run)	sections/03_results.tex:190 (Table 4)	0.695	0.695	0.695..0.695	reproduced	primary run sets no seed; range over 50 seeds; tolerance: range over seeds 0.695 to 0.695
+T4-nir_denit-D	nir_denit Fritz-Purvis D	sections/03_results.tex:190 (Table 4)	0.280	0.280	0.272..0.286	reproduced within tolerance	1,000 permutations, no seed in the original; range over 50 seeds; tolerance: range over seeds 0.272 to 0.286
+T4-nir_denit-PB	nir_denit D P_Brownian	sections/03_results.tex:190 (Table 4)	0.014	0.014	0.003..0.019	reproduced within tolerance	range over 50 seeds; tolerance: range over seeds 0.003 to 0.019
+T4-nir_denit-Prand	nir_denit D P_random < 0.001	sections/03_results.tex:165, 170 (Table 4 caption)	<0.001	0	0	reproduced	seed 20261012 run; over 50 seeds the maximum is in seed_ranges.tsv
+S12-t4ss_conj-coef	t4ss_conj phyloglm coefficient, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	1.398	1.398	1.3976079470615	reproduced	
+S12-t4ss_conj-p	t4ss_conj phyloglm P, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.0131	0.0131	0.0131236273848163	reproduced	
+S12-t4ss_conj-q	t4ss_conj BH q across the 11 finite fits	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.144	0.144	0.144359901232979	reproduced	
+S12-umuC_tls-coef	umuC_tls phyloglm coefficient, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	-3.220	-3.220	-3.21995571703804	reproduced	
+S12-umuC_tls-p	umuC_tls phyloglm P, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.1837	0.1837	0.183716505237112	reproduced	
+S12-umuC_tls-q	umuC_tls BH q across the 11 finite fits	sections/supplement.tex:426-436 (Table S12, complete-case columns)	1.000	1.000	0.999908748517025	reproduced	
+S12-hyd_nife-coef	hyd_nife phyloglm coefficient, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.165	0.165	0.164592103393475	reproduced	
+S12-hyd_nife-p	hyd_nife phyloglm P, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.5152	0.5152	0.515194292259992	reproduced	
+S12-hyd_nife-q	hyd_nife BH q across the 11 finite fits	sections/supplement.tex:426-436 (Table S12, complete-case columns)	1.000	1.000	0.999908748517025	reproduced	
+S12-kdp_potassium-coef	kdp_potassium phyloglm coefficient, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.192	0.192	0.191630968324051	reproduced	
+S12-kdp_potassium-p	kdp_potassium phyloglm P, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.5439	0.5439	0.543931510872542	reproduced	
+S12-kdp_potassium-q	kdp_potassium BH q across the 11 finite fits	sections/supplement.tex:426-436 (Table S12, complete-case columns)	1.000	1.000	0.999908748517025	reproduced	
+S12-nir_denit-coef	nir_denit phyloglm coefficient, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.114	0.114	0.114385118331338	reproduced	
+S12-nir_denit-p	nir_denit phyloglm P, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.6949	0.6949	0.694881328825877	reproduced	
+S12-nir_denit-q	nir_denit BH q across the 11 finite fits	sections/supplement.tex:426-436 (Table S12, complete-case columns)	1.000	1.000	0.999908748517025	reproduced	
+S12-sox_thiosulf-coef	sox_thiosulf phyloglm coefficient, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	-0.062	-0.062	-0.0615272144417635	reproduced	
+S12-sox_thiosulf-p	sox_thiosulf phyloglm P, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.7889	0.7889	0.78890855558164	reproduced	
+S12-sox_thiosulf-q	sox_thiosulf BH q across the 11 finite fits	sections/supplement.tex:426-436 (Table S12, complete-case columns)	1.000	1.000	0.999908748517025	reproduced	
+S12-ectoine-coef	ectoine phyloglm coefficient, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	-0.001	-0.001	-0.000601675666146065	reproduced	
+S12-ectoine-p	ectoine phyloglm P, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.9947	0.9947	0.994672323586688	reproduced	
+S12-ectoine-q	ectoine BH q across the 11 finite fits	sections/supplement.tex:426-436 (Table S12, complete-case columns)	1.000	1.000	0.999908748517025	reproduced	
+S12-nif_nitrogenase-coef	nif_nitrogenase phyloglm coefficient, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.000	-0.000	2.7190936473789e-05	reproduced	
+S12-nif_nitrogenase-p	nif_nitrogenase phyloglm P, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.9999	0.9999	0.999908748517025	reproduced	boundary fit (estimate ~0)
+S12-nif_nitrogenase-q	nif_nitrogenase BH q across the 11 finite fits	sections/supplement.tex:426-436 (Table S12, complete-case columns)	1.000	1.000	0.999908748517025	reproduced	
+S12-cysteate-coef	cysteate phyloglm coefficient, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.000	-0.000	-0.000292440426522803	reproduced	
+S12-cysteate-p	cysteate phyloglm P, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.9991	0.9991	0.999117560531911	reproduced	
+S12-cysteate-q	cysteate BH q across the 11 finite fits	sections/supplement.tex:426-436 (Table S12, complete-case columns)	1.000	1.000	0.999908748517025	reproduced	
+S12-taurine_dox-coef	taurine_dox phyloglm coefficient, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.000	0.000	0.000102160773042894	reproduced	
+S12-taurine_dox-p	taurine_dox phyloglm P, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.9995	0.9995	0.999526786498516	reproduced	
+S12-taurine_dox-q	taurine_dox BH q across the 11 finite fits	sections/supplement.tex:426-436 (Table S12, complete-case columns)	1.000	1.000	0.999908748517025	reproduced	
+S12-rubisco_cbb-coef	rubisco_cbb phyloglm coefficient, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.000	-0.000	0.00010962699517389	reproduced	
+S12-rubisco_cbb-p	rubisco_cbb phyloglm P, complete-case seeded run	sections/supplement.tex:426-436 (Table S12, complete-case columns)	0.9995	0.9995	0.999781682853006	differs	boundary fit (estimate ~0)
+S12-rubisco_cbb-q	rubisco_cbb BH q across the 11 finite fits	sections/supplement.tex:426-436 (Table S12, complete-case columns)	1.000	1.000	0.999908748517025	reproduced	
+S12-t4ss-q10	t4ss_conj BH q across the 10 converged fits	sections/03_results.tex:165; sections/supplement.tex:439	0.131	0.131	0.131	reproduced	family of 10 finite tests as in the original (RuBisCO fit fails in the original run); with seed 20261012 the RuBisCO fit is finite and the 11-test q is 0.144
+S12-t4ss-q12	t4ss_conj BH q across 12 planned tests	sections/supplement.tex:439	0.157	0.157	0.157483528617796	reproduced	
+S12-sox-npos-cc	sox_thiosulf positives with MR59-10 masked	sections/supplement.tex:438	93	93	93	reproduced	
+txt-finite-tests	converged finite phylogenetic tests (primary run; seed 20261012)	sections/02_methods.tex:46	10	10	11	differs	
+txt-D-min	lowest D across testable traits	sections/03_results.tex:165	-1.558	-1.558	-1.619..-1.393	reproduced within tolerance	tolerance: range over seeds -1.619 to -1.393
+txt-D-max	highest D across testable traits	sections/03_results.tex:165; Fig. 6b caption (:161)	0.501	0.501	0.495..0.507	reproduced within tolerance	tolerance: range over seeds 0.495 to 0.507
+txt-four-lose	ectoine, Kdp, cysteate, [NiFe]-hydrogenase: phyloglm P > 0.05 (site effect lost)	sections/00_abstract.tex:2; sections/03_results.tex:165; sections/04_discussion.tex:7	yes	yes (P 0.513-1.000)	yes	reproduced	
+txt-four-ordP-range	ordinary P of those four traits, maximum	sections/03_results.tex:165	6.3e-4	6.32e-4	0.000632	reproduced	
+txt-four-ordP-min	ordinary P of those four traits, minimum	sections/03_results.tex:165	4.3e-8	4.26e-8	4.26e-08	reproduced	
+txt-four-phyP-min	phyloglm P of those four traits, minimum	sections/03_results.tex:165	0.51	0.513	0.513	reproduced	
+txt-t4ss-only	t4ss_conj is the only trait with phyloglm P < 0.05	sections/03_results.tex:165	yes	yes	yes	reproduced	
+R-ibex-t4ss_conj-coef	fit_traits.R re-executed on IBEX, t4ss_conj coef	provenance/review-loop/05-revision-round2/reproduction/diagnostic-tests.tsv	1.39760794704753	1.39760794704753	1.39760794705181	reproduced within tolerance	same R, package versions and seed as the shipped run (job 55478725); tolerance: |difference| <= 1e-06
+R-ibex-t4ss_conj-p	fit_traits.R re-executed on IBEX, t4ss_conj p	provenance/review-loop/05-revision-round2/reproduction/diagnostic-tests.tsv	0.0131236273852248	0.0131236273852248	0.0131236273852902	reproduced within tolerance	same R, package versions and seed as the shipped run (job 55478725); tolerance: |difference| <= 1e-06
+R-ibex-kdp_potassium-coef	fit_traits.R re-executed on IBEX, kdp_potassium coef	provenance/review-loop/05-revision-round2/reproduction/diagnostic-tests.tsv	0.19163095396338	0.19163095396338	0.186596029448212	differs	same R, package versions and seed as the shipped run (job 55478725); tolerance: |difference| <= 1e-06
+R-ibex-kdp_potassium-p	fit_traits.R re-executed on IBEX, kdp_potassium p	provenance/review-loop/05-revision-round2/reproduction/diagnostic-tests.tsv	0.543931533566069	0.543931533566069	0.549611866987246	differs	same R, package versions and seed as the shipped run (job 55478725); tolerance: |difference| <= 1e-06
+R-ibex-ectoine-class_p	fit_traits.R re-executed on IBEX, ectoine class_p	provenance/review-loop/05-revision-round2/reproduction/diagnostic-tests.tsv	9.1257714435052e-06	9.1257714435052e-06	9.1257714435052e-06	reproduced	same R, package versions and seed as the shipped run (job 55478725)
+RB-rebuilt_lg_gamma-umuC_tls-phyP	umuC_tls phyloglm P on rebuilt_lg_gamma tree (seed 20261012)	sections/03_results.tex:179 (Table 4)	0.184	0.184	0.184	reproduced	tolerance 0.05 on P; what matters is the side of 0.05
+RB-rebuilt_lg_gamma-umuC_tls-D	umuC_tls D on rebuilt_lg_gamma tree	sections/03_results.tex:179 (Table 4)	-0.255	-0.255	-0.264	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_lg_gamma-ectoine-phyP	ectoine phyloglm P on rebuilt_lg_gamma tree (seed 20261012)	sections/03_results.tex:180 (Table 4)	0.995	0.995	0.995	reproduced	tolerance 0.05 on P; what matters is the side of 0.05
+RB-rebuilt_lg_gamma-ectoine-D	ectoine D on rebuilt_lg_gamma tree	sections/03_results.tex:180 (Table 4)	-0.029	-0.029	-0.031	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_lg_gamma-kdp_potassium-phyP	kdp_potassium phyloglm P on rebuilt_lg_gamma tree (seed 20261012)	sections/03_results.tex:181 (Table 4)	0.550	0.55	0.544	reproduced within tolerance	tolerance 0.05 on P; what matters is the side of 0.05; tolerance: |difference| <= 0.05
+RB-rebuilt_lg_gamma-kdp_potassium-D	kdp_potassium D on rebuilt_lg_gamma tree	sections/03_results.tex:181 (Table 4)	0.132	0.132	0.128	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_lg_gamma-cysteate-phyP	cysteate phyloglm P on rebuilt_lg_gamma tree (seed 20261012)	sections/03_results.tex:182 (Table 4)	1.000	1	1	reproduced	tolerance 0.05 on P; what matters is the side of 0.05
+RB-rebuilt_lg_gamma-cysteate-D	cysteate D on rebuilt_lg_gamma tree	sections/03_results.tex:182 (Table 4)	0.191	0.191	0.181	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_lg_gamma-taurine_dox-phyP	taurine_dox phyloglm P on rebuilt_lg_gamma tree (seed 20261012)	sections/03_results.tex:183 (Table 4)	1.000	1	1	reproduced	tolerance 0.05 on P; what matters is the side of 0.05
+RB-rebuilt_lg_gamma-taurine_dox-D	taurine_dox D on rebuilt_lg_gamma tree	sections/03_results.tex:183 (Table 4)	-0.038	-0.038	-0.040	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_lg_gamma-sox_thiosulf-phyP	sox_thiosulf phyloglm P on rebuilt_lg_gamma tree (seed 20261012)	sections/03_results.tex:185 (Table 4)	0.784	0.784	0.784	reproduced	tolerance 0.05 on P; what matters is the side of 0.05
+RB-rebuilt_lg_gamma-sox_thiosulf-D	sox_thiosulf D on rebuilt_lg_gamma tree	sections/03_results.tex:185 (Table 4)	0.141	0.141	0.144	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_lg_gamma-nif_nitrogenase-phyP	nif_nitrogenase phyloglm P on rebuilt_lg_gamma tree (seed 20261012)	sections/03_results.tex:186 (Table 4)	0.998	0.998	1	reproduced within tolerance	tolerance 0.05 on P; what matters is the side of 0.05; tolerance: |difference| <= 0.05
+RB-rebuilt_lg_gamma-nif_nitrogenase-D	nif_nitrogenase D on rebuilt_lg_gamma tree	sections/03_results.tex:186 (Table 4)	-1.558	-1.558	-1.472	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.12
+RB-rebuilt_lg_gamma-hyd_nife-phyP	hyd_nife phyloglm P on rebuilt_lg_gamma tree (seed 20261012)	sections/03_results.tex:188 (Table 4)	0.513	0.513	0.513	reproduced	tolerance 0.05 on P; what matters is the side of 0.05
+RB-rebuilt_lg_gamma-hyd_nife-D	hyd_nife D on rebuilt_lg_gamma tree	sections/03_results.tex:188 (Table 4)	0.260	0.260	0.262	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_lg_gamma-t4ss_conj-phyP	t4ss_conj phyloglm P on rebuilt_lg_gamma tree (seed 20261012)	sections/03_results.tex:189 (Table 4)	0.0131	0.0131	0.0131	reproduced	tolerance 0.05 on P; what matters is the side of 0.05
+RB-rebuilt_lg_gamma-t4ss_conj-D	t4ss_conj D on rebuilt_lg_gamma tree	sections/03_results.tex:189 (Table 4)	0.501	0.501	0.504	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_lg_gamma-nir_denit-phyP	nir_denit phyloglm P on rebuilt_lg_gamma tree (seed 20261012)	sections/03_results.tex:190 (Table 4)	0.695	0.695	0.695	reproduced	tolerance 0.05 on P; what matters is the side of 0.05
+RB-rebuilt_lg_gamma-nir_denit-D	nir_denit D on rebuilt_lg_gamma tree	sections/03_results.tex:190 (Table 4)	0.280	0.280	0.280	reproduced	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives)
+RB-rebuilt_lg_gamma-t4ss-coef	t4ss_conj phyloglm coefficient on rebuilt_lg_gamma tree	sections/03_results.tex:165	1.398	1.398	1.398	reproduced	
+RB-rebuilt_lg_gamma-four-lose	four traits lose site effect on rebuilt_lg_gamma tree	sections/00_abstract.tex:2; sections/03_results.tex:165	yes	yes	yes	reproduced	
+RB-rebuilt_lg_gamma-t4ss-only	t4ss_conj only nominal phyloglm P < 0.05 on rebuilt_lg_gamma tree	sections/03_results.tex:165	yes	yes	yes	reproduced	
+RB-rebuilt_lg_gamma-t4ss-q10	t4ss_conj BH q (10 finite) on rebuilt_lg_gamma tree	sections/03_results.tex:165	0.131	0.131	0.131	reproduced	family of 10 finite tests
+RB-rebuilt_lg_gamma-allclumped	all testable traits reject random dispersion (P_random < 0.001) on rebuilt_lg_gamma tree	sections/03_results.tex:165	yes	yes	yes	reproduced	
+RB-rebuilt_lg_gamma-classP-t4ss	t4ss_conj complete-case phyloglm P (fit_traits.R) on rebuilt_lg_gamma tree	sections/supplement.tex:426	0.0131	0.0131	0.0131236273848163	reproduced within tolerance	tolerance: |difference| <= 0.01
+RB-rebuilt_wag_cat-umuC_tls-phyP	umuC_tls phyloglm P on rebuilt_wag_cat tree (seed 20261012)	sections/03_results.tex:179 (Table 4)	0.184	0.184	0.184	reproduced	tolerance 0.05 on P; what matters is the side of 0.05
+RB-rebuilt_wag_cat-umuC_tls-D	umuC_tls D on rebuilt_wag_cat tree	sections/03_results.tex:179 (Table 4)	-0.255	-0.255	-0.271	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-ectoine-phyP	ectoine phyloglm P on rebuilt_wag_cat tree (seed 20261012)	sections/03_results.tex:180 (Table 4)	0.995	0.995	1	reproduced within tolerance	tolerance 0.05 on P; what matters is the side of 0.05; tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-ectoine-D	ectoine D on rebuilt_wag_cat tree	sections/03_results.tex:180 (Table 4)	-0.029	-0.029	-0.038	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-kdp_potassium-phyP	kdp_potassium phyloglm P on rebuilt_wag_cat tree (seed 20261012)	sections/03_results.tex:181 (Table 4)	0.550	0.55	0.563	reproduced within tolerance	tolerance 0.05 on P; what matters is the side of 0.05; tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-kdp_potassium-D	kdp_potassium D on rebuilt_wag_cat tree	sections/03_results.tex:181 (Table 4)	0.132	0.132	0.117	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-cysteate-phyP	cysteate phyloglm P on rebuilt_wag_cat tree (seed 20261012)	sections/03_results.tex:182 (Table 4)	1.000	1	0.998	reproduced within tolerance	tolerance 0.05 on P; what matters is the side of 0.05; tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-cysteate-D	cysteate D on rebuilt_wag_cat tree	sections/03_results.tex:182 (Table 4)	0.191	0.191	0.165	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-taurine_dox-phyP	taurine_dox phyloglm P on rebuilt_wag_cat tree (seed 20261012)	sections/03_results.tex:183 (Table 4)	1.000	1	1	reproduced	tolerance 0.05 on P; what matters is the side of 0.05
+RB-rebuilt_wag_cat-taurine_dox-D	taurine_dox D on rebuilt_wag_cat tree	sections/03_results.tex:183 (Table 4)	-0.038	-0.038	-0.052	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-sox_thiosulf-phyP	sox_thiosulf phyloglm P on rebuilt_wag_cat tree (seed 20261012)	sections/03_results.tex:185 (Table 4)	0.784	0.784	0.783	reproduced within tolerance	tolerance 0.05 on P; what matters is the side of 0.05; tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-sox_thiosulf-D	sox_thiosulf D on rebuilt_wag_cat tree	sections/03_results.tex:185 (Table 4)	0.141	0.141	0.137	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-nif_nitrogenase-phyP	nif_nitrogenase phyloglm P on rebuilt_wag_cat tree (seed 20261012)	sections/03_results.tex:186 (Table 4)	0.998	0.998	1	reproduced within tolerance	tolerance 0.05 on P; what matters is the side of 0.05; tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-nif_nitrogenase-D	nif_nitrogenase D on rebuilt_wag_cat tree	sections/03_results.tex:186 (Table 4)	-1.558	-1.558	-1.543	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.12
+RB-rebuilt_wag_cat-hyd_nife-phyP	hyd_nife phyloglm P on rebuilt_wag_cat tree (seed 20261012)	sections/03_results.tex:188 (Table 4)	0.513	0.513	0.516	reproduced within tolerance	tolerance 0.05 on P; what matters is the side of 0.05; tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-hyd_nife-D	hyd_nife D on rebuilt_wag_cat tree	sections/03_results.tex:188 (Table 4)	0.260	0.260	0.264	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-t4ss_conj-phyP	t4ss_conj phyloglm P on rebuilt_wag_cat tree (seed 20261012)	sections/03_results.tex:189 (Table 4)	0.0131	0.0131	0.0204	reproduced within tolerance	tolerance 0.05 on P; what matters is the side of 0.05; tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-t4ss_conj-D	t4ss_conj D on rebuilt_wag_cat tree	sections/03_results.tex:189 (Table 4)	0.501	0.501	0.505	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-nir_denit-phyP	nir_denit phyloglm P on rebuilt_wag_cat tree (seed 20261012)	sections/03_results.tex:190 (Table 4)	0.695	0.695	0.69	reproduced within tolerance	tolerance 0.05 on P; what matters is the side of 0.05; tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-nir_denit-D	nir_denit D on rebuilt_wag_cat tree	sections/03_results.tex:190 (Table 4)	0.280	0.280	0.288	reproduced within tolerance	single seed; permutation noise on the shipped tree is about +-0.03 (+-0.12 for nitrogenase, 3 positives); tolerance: |difference| <= 0.05
+RB-rebuilt_wag_cat-t4ss-coef	t4ss_conj phyloglm coefficient on rebuilt_wag_cat tree	sections/03_results.tex:165	1.398	1.398	1.287	differs	tolerance: |difference| <= 0.1
+RB-rebuilt_wag_cat-four-lose	four traits lose site effect on rebuilt_wag_cat tree	sections/00_abstract.tex:2; sections/03_results.tex:165	yes	yes	yes	reproduced	
+RB-rebuilt_wag_cat-t4ss-only	t4ss_conj only nominal phyloglm P < 0.05 on rebuilt_wag_cat tree	sections/03_results.tex:165	yes	yes	yes	reproduced	
+RB-rebuilt_wag_cat-t4ss-q10	t4ss_conj BH q (10 finite) on rebuilt_wag_cat tree	sections/03_results.tex:165	0.131	0.131	0.204	differs	family of 10 finite tests; tolerance: |difference| <= 0.02
+RB-rebuilt_wag_cat-allclumped	all testable traits reject random dispersion (P_random < 0.001) on rebuilt_wag_cat tree	sections/03_results.tex:165	yes	yes	yes	reproduced	
+RB-rebuilt_wag_cat-classP-t4ss	t4ss_conj complete-case phyloglm P (fit_traits.R) on rebuilt_wag_cat tree	sections/supplement.tex:426	0.0131	0.0131	0.0203584817105579	reproduced within tolerance	tolerance: |difference| <= 0.01
+A-A_traits_shipped_tree	Table 4 regression on agent A's re-run trait table (A_traits_shipped_tree)	sections/03_results.tex:165-190				not re-run	not re-run: agent A's reproduced trait table was not in repro-20261111/shared/ when part B finished
+A-A_traits_rebuilt_tree	Table 4 regression on agent A's re-run trait table (A_traits_rebuilt_tree)	sections/03_results.tex:165-190				not re-run	not re-run: agent A's reproduced trait table was not in repro-20261111/shared/ when part B finished
+lin-genera	named genera in the catalog	sections/03_results.tex:132	84	84	84	reproduced	
+lin-onesite	named genera restricted to one site	sections/03_results.tex:132	79	79	79	reproduced	
+lin-onesite-pct	percentage of named genera restricted to one site	sections/00_abstract.tex:2; sections/03_results.tex:132,165; sections/04_discussion.tex:7	94.0	94.0	94	reproduced	
+lin-five-genera	Site 59 genera with >= 5 genomes	sections/02_methods.tex:48	5	7 (Bacillus 14 and Metabacillus 6 also qualify)	7	differs	Methods says five; the pangenome set is the five halophilic Gammaproteobacteria genera (as Results :196 states)
+lin-sgc-both	SGCs with genomes from both sites (not stated; supports lineage replacement)	not stated			4	informational (not stated in manuscript)	4 of 122 SGCs span both sites
+end-qi-cosmo	genomes with ANI >= 95% and AF >= 30% (qi)	sections/03_results.tex:128; Fig. S5 (sections/supplement.tex:60)	150	150	150	reproduced	original procedure: skani --qi (each contig a separate query, best contig per genome), 210 genomes
+end-qi-regional	genomes with best ANI 80-95% (qi)	sections/03_results.tex:128	51	51	51	reproduced	original procedure: skani --qi (each contig a separate query, best contig per genome), 210 genomes
+end-qi-unmatched	genomes without a hit >= 80% ANI (qi)	sections/03_results.tex:128	9	9	9	reproduced	original procedure: skani --qi (each contig a separate query, best contig per genome), 210 genomes
+end-qi-nospecies	genomes lacking a species-level match (qi)	sections/03_results.tex:128	60	60	60	reproduced	original procedure: skani --qi (each contig a separate query, best contig per genome), 210 genomes
+end-qi-nospecies-pct	percentage lacking a species-level match (qi)	sections/03_results.tex:128	28.6	28.6	28.6	reproduced	original procedure: skani --qi (each contig a separate query, best contig per genome), 210 genomes
+end-qi-S60	Site 60 genomes lacking a species match (qi)	sections/03_results.tex:128; sections/04_discussion.tex:5	37	37	37	reproduced	original procedure: skani --qi (each contig a separate query, best contig per genome), 210 genomes
+end-qi-S60-pct	Site 60 percentage lacking a species match (qi)	sections/03_results.tex:128; sections/04_discussion.tex:5	46.2	46.2	46.2	reproduced	original procedure: skani --qi (each contig a separate query, best contig per genome), 210 genomes
+end-qi-S59	Site 59 genomes lacking a species match (qi)	sections/03_results.tex:128	23	23	23	reproduced	original procedure: skani --qi (each contig a separate query, best contig per genome), 210 genomes
+end-qi-S59-pct	Site 59 percentage lacking a species match (qi)	sections/03_results.tex:128	17.7	17.7	17.7	reproduced	original procedure: skani --qi (each contig a separate query, best contig per genome), 210 genomes
+end-fastani-cosmo	genomes with ANI >= 95% and AF >= 30% (fastani)	sections/03_results.tex:128; Fig. S5 (sections/supplement.tex:60)	150	150	122	differs	fastANI (the tool named in Methods) on the genome, 10 best skani candidates, 210 genomes
+end-fastani-regional	genomes with best ANI 80-95% (fastani)	sections/03_results.tex:128	51	51	64	differs	fastANI (the tool named in Methods) on the genome, 10 best skani candidates, 210 genomes
+end-fastani-unmatched	genomes without a hit >= 80% ANI (fastani)	sections/03_results.tex:128	9	9	24	differs	fastANI (the tool named in Methods) on the genome, 10 best skani candidates, 210 genomes
+end-fastani-nospecies	genomes lacking a species-level match (fastani)	sections/03_results.tex:128	60	60	88	differs	fastANI (the tool named in Methods) on the genome, 10 best skani candidates, 210 genomes
+end-fastani-nospecies-pct	percentage lacking a species-level match (fastani)	sections/03_results.tex:128	28.6	28.6	41.9	differs	fastANI (the tool named in Methods) on the genome, 10 best skani candidates, 210 genomes
+end-fastani-S60	Site 60 genomes lacking a species match (fastani)	sections/03_results.tex:128; sections/04_discussion.tex:5	37	37	44	differs	fastANI (the tool named in Methods) on the genome, 10 best skani candidates, 210 genomes
+end-fastani-S60-pct	Site 60 percentage lacking a species match (fastani)	sections/03_results.tex:128; sections/04_discussion.tex:5	46.2	46.2	55	differs	fastANI (the tool named in Methods) on the genome, 10 best skani candidates, 210 genomes
+end-fastani-S59	Site 59 genomes lacking a species match (fastani)	sections/03_results.tex:128	23	23	44	differs	fastANI (the tool named in Methods) on the genome, 10 best skani candidates, 210 genomes
+end-fastani-S59-pct	Site 59 percentage lacking a species match (fastani)	sections/03_results.tex:128	17.7	17.7	33.8	differs	fastANI (the tool named in Methods) on the genome, 10 best skani candidates, 210 genomes
+end-tool	ANI tool used for the GTDB R226 comparison	sections/02_methods.tex:38; sections/03_results.tex:128	fastANI	skani 0.3.1 --qi (07_endemicity/RESULTS.md)	skani 0.3.1 --qi	differs	
+end-n211-nospecies	all 211 genomes lacking a species match, fastANI (MR59-10 included)	sections/02_methods.tex:38			89	informational (not stated in manuscript)	the MR59-10 omission was a crosswalk key collision, not a tool limitation; included here
+pan-Salinivibrio-n	Salinivibrio genomes in pangenome	sections/02_methods.tex:48; sections/03_results.tex:196	12	12	12	reproduced	
+pan-Salinivibrio-core90-panaroo	Salinivibrio core families (>= 90%), panaroo	sections/02_methods.tex:48 (definition; counts not stated)			2236	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Salinivibrio-acc-panaroo	Salinivibrio shell (15-90%) families, panaroo	sections/02_methods.tex:48 (counts not stated)			2415	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Salinivibrio-core90-original_roary	Salinivibrio core families (>= 90%), original_roary	sections/02_methods.tex:48 (definition; counts not stated)			717	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Salinivibrio-acc-original_roary	Salinivibrio shell (15-90%) families, original_roary	sections/02_methods.tex:48 (counts not stated)			5669	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Idiomarina-n	Idiomarina genomes in pangenome	sections/02_methods.tex:48; sections/03_results.tex:196	10	10	10	reproduced	
+pan-Idiomarina-core90-panaroo	Idiomarina core families (>= 90%), panaroo	sections/02_methods.tex:48 (definition; counts not stated)			1003	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Idiomarina-acc-panaroo	Idiomarina shell (15-90%) families, panaroo	sections/02_methods.tex:48 (counts not stated)			3051	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Idiomarina-core90-original_roary	Idiomarina core families (>= 90%), original_roary	sections/02_methods.tex:48 (definition; counts not stated)			280	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Idiomarina-acc-original_roary	Idiomarina shell (15-90%) families, original_roary	sections/02_methods.tex:48 (counts not stated)			4481	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Halomonas-n	Halomonas genomes in pangenome	sections/02_methods.tex:48; sections/03_results.tex:196	9	9	9	reproduced	
+pan-Halomonas-core90-panaroo	Halomonas core families (>= 90%), panaroo	sections/02_methods.tex:48 (definition; counts not stated)			3243	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Halomonas-acc-panaroo	Halomonas shell (15-90%) families, panaroo	sections/02_methods.tex:48 (counts not stated)			1	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Halomonas-core90-original_roary	Halomonas core families (>= 90%), original_roary	sections/02_methods.tex:48 (definition; counts not stated)			3237	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Halomonas-acc-original_roary	Halomonas shell (15-90%) families, original_roary	sections/02_methods.tex:48 (counts not stated)			8	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Vreelandella-n	Vreelandella genomes in pangenome	sections/02_methods.tex:48; sections/03_results.tex:196	8	8	8	reproduced	
+pan-Vreelandella-core90-panaroo	Vreelandella core families (>= 90%), panaroo	sections/02_methods.tex:48 (definition; counts not stated)			3842	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Vreelandella-acc-panaroo	Vreelandella shell (15-90%) families, panaroo	sections/02_methods.tex:48 (counts not stated)			94	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Vreelandella-core90-original_roary	Vreelandella core families (>= 90%), original_roary	sections/02_methods.tex:48 (definition; counts not stated)			3829	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Vreelandella-acc-original_roary	Vreelandella shell (15-90%) families, original_roary	sections/02_methods.tex:48 (counts not stated)			99	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Marinobacter-n	Marinobacter genomes in pangenome	sections/02_methods.tex:48; sections/03_results.tex:196	5	5	5	reproduced	
+pan-Marinobacter-core90-panaroo	Marinobacter core families (>= 90%), panaroo	sections/02_methods.tex:48 (definition; counts not stated)			54	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Marinobacter-acc-panaroo	Marinobacter shell (15-90%) families, panaroo	sections/02_methods.tex:48 (counts not stated)			12145	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Marinobacter-core90-original_roary	Marinobacter core families (>= 90%), original_roary	sections/02_methods.tex:48 (definition; counts not stated)			26	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Marinobacter-acc-original_roary	Marinobacter shell (15-90%) families, original_roary	sections/02_methods.tex:48 (counts not stated)			14432	informational (not stated in manuscript)	count not stated in the manuscript
+pan-Halomonas-umuC-panaroo	Halomonas: fraction of genomes carrying umuC (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-umuC-original_roary	Halomonas: fraction of genomes carrying umuC (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-umuD-panaroo	Halomonas: fraction of genomes carrying umuD (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		0.0	differs	
+pan-Halomonas-umuD-original_roary	Halomonas: fraction of genomes carrying umuD (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		0.0	differs	
+pan-Halomonas-dinB-panaroo	Halomonas: fraction of genomes carrying dinB (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-dinB-original_roary	Halomonas: fraction of genomes carrying dinB (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-recA-panaroo	Halomonas: fraction of genomes carrying recA (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-recA-original_roary	Halomonas: fraction of genomes carrying recA (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-lexA-panaroo	Halomonas: fraction of genomes carrying lexA (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-lexA-original_roary	Halomonas: fraction of genomes carrying lexA (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-ectA-panaroo	Halomonas: fraction of genomes carrying ectA (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-ectA-original_roary	Halomonas: fraction of genomes carrying ectA (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-ectB-panaroo	Halomonas: fraction of genomes carrying ectB (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-ectB-original_roary	Halomonas: fraction of genomes carrying ectB (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-ectC-panaroo	Halomonas: fraction of genomes carrying ectC (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Halomonas-ectC-original_roary	Halomonas: fraction of genomes carrying ectC (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-umuC-panaroo	Vreelandella: fraction of genomes carrying umuC (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-umuC-original_roary	Vreelandella: fraction of genomes carrying umuC (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-umuD-panaroo	Vreelandella: fraction of genomes carrying umuD (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-umuD-original_roary	Vreelandella: fraction of genomes carrying umuD (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-dinB-panaroo	Vreelandella: fraction of genomes carrying dinB (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-dinB-original_roary	Vreelandella: fraction of genomes carrying dinB (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-recA-panaroo	Vreelandella: fraction of genomes carrying recA (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-recA-original_roary	Vreelandella: fraction of genomes carrying recA (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-lexA-panaroo	Vreelandella: fraction of genomes carrying lexA (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-lexA-original_roary	Vreelandella: fraction of genomes carrying lexA (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-ectA-panaroo	Vreelandella: fraction of genomes carrying ectA (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-ectA-original_roary	Vreelandella: fraction of genomes carrying ectA (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-ectB-panaroo	Vreelandella: fraction of genomes carrying ectB (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-ectB-original_roary	Vreelandella: fraction of genomes carrying ectB (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-ectC-panaroo	Vreelandella: fraction of genomes carrying ectC (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Vreelandella-ectC-original_roary	Vreelandella: fraction of genomes carrying ectC (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Salinivibrio-umuC-panaroo	Salinivibrio: fraction of genomes carrying umuC (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.0	reproduced	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Salinivibrio-umuC-original_roary	Salinivibrio: fraction of genomes carrying umuC (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.0	reproduced	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Salinivibrio-umuD-panaroo	Salinivibrio: fraction of genomes carrying umuD (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.0	reproduced	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Salinivibrio-umuD-original_roary	Salinivibrio: fraction of genomes carrying umuD (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.0	reproduced	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Salinivibrio-imuA-panaroo	Salinivibrio: fraction of genomes carrying imuA (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		0.0	differs	
+pan-Salinivibrio-imuA-original_roary	Salinivibrio: fraction of genomes carrying imuA (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		0.0	differs	
+pan-Salinivibrio-imuB-panaroo	Salinivibrio: fraction of genomes carrying imuB (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Salinivibrio-imuB-original_roary	Salinivibrio: fraction of genomes carrying imuB (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Idiomarina-recA-panaroo	Idiomarina: fraction of genomes carrying recA (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Idiomarina-recA-original_roary	Idiomarina: fraction of genomes carrying recA (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Idiomarina-lexA-panaroo	Idiomarina: fraction of genomes carrying lexA (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Idiomarina-lexA-original_roary	Idiomarina: fraction of genomes carrying lexA (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Idiomarina-dinB-panaroo	Idiomarina: fraction of genomes carrying dinB (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Idiomarina-dinB-original_roary	Idiomarina: fraction of genomes carrying dinB (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Marinobacter-recA-panaroo	Marinobacter: fraction of genomes carrying recA (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Marinobacter-recA-original_roary	Marinobacter: fraction of genomes carrying recA (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		0.8	differs	
+pan-Marinobacter-lexA-panaroo	Marinobacter: fraction of genomes carrying lexA (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Marinobacter-lexA-original_roary	Marinobacter: fraction of genomes carrying lexA (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Marinobacter-dinB-panaroo	Marinobacter: fraction of genomes carrying dinB (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Marinobacter-dinB-original_roary	Marinobacter: fraction of genomes carrying dinB (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	1.0		1.0	reproduced	
+pan-Idiomarina-umuC-panaroo	Idiomarina: fraction of genomes carrying umuC (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.0	reproduced	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Idiomarina-umuC-original_roary	Idiomarina: fraction of genomes carrying umuC (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.0	reproduced	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Idiomarina-imuB-panaroo	Idiomarina: fraction of genomes carrying imuB (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.3	differs	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Idiomarina-imuB-original_roary	Idiomarina: fraction of genomes carrying imuB (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.2	differs	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Idiomarina-ectC-panaroo	Idiomarina: fraction of genomes carrying ectC (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.0	reproduced	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Idiomarina-ectC-original_roary	Idiomarina: fraction of genomes carrying ectC (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.0	reproduced	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Marinobacter-umuC-panaroo	Marinobacter: fraction of genomes carrying umuC (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.0	reproduced	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Marinobacter-umuC-original_roary	Marinobacter: fraction of genomes carrying umuC (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.0	reproduced	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Marinobacter-imuB-panaroo	Marinobacter: fraction of genomes carrying imuB (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		1.0	differs	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Marinobacter-imuB-original_roary	Marinobacter: fraction of genomes carrying imuB (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		1.0	differs	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Marinobacter-ectC-panaroo	Marinobacter: fraction of genomes carrying ectC (panaroo)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.8	differs	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-Marinobacter-ectC-original_roary	Marinobacter: fraction of genomes carrying ectC (original_roary)	sections/03_results.tex:196; sections/04_discussion.tex:7; Fig. 6c	0.0		0.8	differs	0.0 rows encode 'lacked' / 'retained only recA, lexA and dinB'
+pan-tool	pangenome tool	sections/02_methods.tex:48	Panaroo v1.5.2 --clean-mode strict	Roary 3.13.0 -i 95 -cd 95 (05_strain_pangenome/03_roary.sbatch)	Roary 3.13.0 -i 95 -cd 95	differs	
+gn-version	geNomad version	sections/02_methods.tex:50	1.11.1	1.12.0 (original logs)	1.12.0	differs	
+gn-rbcL-genomes	genomes with a PF02788 RuBisCO large-chain gene	sections/03_results.tex:217	16	16	16	reproduced	
+gn-rbcL-copies	PF02788 RuBisCO gene copies	sections/03_results.tex:217; Fig. 9c	18	18	18	reproduced	
+gn-rbcL-S59	Site 59 genomes with PF02788	sections/03_results.tex:217	5	5	5	reproduced	
+gn-rbcL-S60	Site 60 genomes with PF02788	sections/03_results.tex:217	11	11	11	reproduced	
+gn-rbcL-S59-chrom	Site 59 PF02788 copies chromosomal	sections/03_results.tex:217	5	5	5	reproduced	
+gn-rbcL-plasmid	plasmid-borne PF02788 copies	sections/04_discussion.tex:9; sections/replicon-details.tex:2	4	4	4	reproduced	
+gn-rbcL-chrom	chromosomal PF02788 copies	Fig. 9c	14	14	14	reproduced	
+gn-sox-total	soxABXYZ copies localized	sections/replicon-details.tex:2	93	81 (target_gene_contig_class.tsv)	81	differs	
+gn-sox-chrom	chromosomal soxABXYZ copies	sections/replicon-details.tex:2	92	80	80	differs	
+gn-nifD	nifD copies chromosomal (all)	sections/replicon-details.tex:2	6	6	6	reproduced	manuscript: every nifD copy chromosomal; count from original output
+gn-conj-total	conjugation/T4SS (ConjScan) marker genes catalogue-wide	sections/replicon-details.tex:2	780	760 (210 genomes, MR59-10 not run)	765	differs	
+gn-conj-plasmid	ConjScan genes on plasmid contigs	sections/replicon-details.tex:2	209		195	differs	
+gn-conj-chrom	ConjScan genes on chromosomal contigs	sections/replicon-details.tex:2	571		570	differs	
+rep-len-MR60-2	MR60-2 contig_3 length (bp)	Fig. 9a caption (sections/03_results.tex:231); sections/replicon-details.tex:2	233985	233985	233985	reproduced	
+rep-len-MR60-28	MR60-28 contig_1 length (bp)	Fig. 9a caption (sections/03_results.tex:231); sections/replicon-details.tex:2	233987	233987	233987	reproduced	
+rep-len-EQ60_MAG03	EQ60_MAG03 ctg1401 length (bp)	Fig. 9a caption (sections/03_results.tex:231); sections/replicon-details.tex:2	233984	233984	233984	reproduced	
+rep-score-min	geNomad plasmid score, lowest of the three	sections/replicon-details.tex:2	0.970	0.9705	0.9705	reproduced within tolerance	0.9705 rounds to 0.971; tolerance: |difference| <= 0.001
+rep-score-max	geNomad plasmid score, highest of the three	sections/replicon-details.tex:2	0.972	0.9717	0.9717	reproduced	
+rep-216	open reading frames shared by the three replicons	sections/replicon-details.tex:2	216	216 = geNomad n_genes of MR60-2 contig_3 and MR60-28 contig_1 (219 on ctg1401)	232	differs	reproduced value = reciprocal best hits between MR60-2 and MR60-28 package proteins; the manuscript number equals geNomad's gene count of one replicon, not a shared-ORF count
+rep-49	KEGG orthologs shared by the three replicons (geNomad marker annotation)	sections/03_results.tex:231; sections/replicon-details.tex:2	49		49	reproduced	with KofamScan 1.0a on the package proteins the three replicons share 115 KOs (replicon_summary.json)
+rep-collinear	MR60-28 replicon aligns collinearly to MR60-2 in two same-strand blocks (circular permutation)	sections/03_results.tex:235	2		2	reproduced	
+rep-collinear-MAG	EQ60_MAG03 replicon aligns collinearly to MR60-2 in two same-strand blocks	sections/03_results.tex:235	2		2	reproduced	
+rep-cbbM-start	cbbM start on MR60-2 contig_3 (kb)	Fig. 9b caption (sections/03_results.tex:231)	95.4		95.4	reproduced	region 89.1-118.2 kb = -6.3 to +22.8 kb from the cbbM start, so cbbM starts at 95.4 kb
+rep-K01601	cbbM KOfam K01601 E-value	sections/replicon-details.tex:2	1.3e-108		2e-109	differs	KofamScan 1.0a with the project KOfam profiles
+rep-noconj	ConjScan conjugation genes on MR60-2 contig_3	sections/03_results.tex:235; sections/04_discussion.tex:9	0		0	reproduced	
+rep-depth-MR60-2-rep	MR60-2 replicon read depth	sections/replicon-details.tex:4	138		137.7	reproduced within tolerance	minimap2 map-ont + samtools coverage, not the Flye estimate; tolerance: |difference| <= 5
+rep-depth-MR60-2-chr	MR60-2 chromosome read depth	sections/replicon-details.tex:4	136		134.4	reproduced within tolerance	tolerance: |difference| <= 5
+rep-depth-MR60-28-rep	MR60-28 replicon read depth	sections/replicon-details.tex:4	175		170.4	reproduced within tolerance	tolerance: |difference| <= 5
+rep-depth-MR60-28-chr	MR60-28 chromosome read depth	sections/replicon-details.tex:4	178		176.7	reproduced within tolerance	tolerance: |difference| <= 5
+rep-depth-MAG03-rep	EQ60_MAG03 replicon depth (metaMDBG header coverage)	sections/replicon-details.tex:4	18.0	17.98 (ctg1401 header)	17.98	reproduced	read from the package FASTA header, not recomputed; read mapping to the bin gives 23.1
+rep-depth-MAG03-chr	EQ60_MAG03 chromosome depth (metaMDBG header coverage)	sections/replicon-details.tex:4	18.8	18.76 (ctg1408 header)	18.76	reproduced	read mapping to the bin gives 27.9
+rep-junction	reads spanning the end-to-start junction of MR60-2 contig_3 (circularity)	sections/03_results.tex:235 (circularly permuted)			97	informational (not stated in manuscript)	not stated; 97 reads (MR60-28: 224; MAG03: 12) span the junction
+rak-MR60-2-contig	RAK-PR hifiasm contig length containing MR60-2 replicon	sections/replicon-details.tex:4	298539	298539	298539	reproduced	
+rak-MR60-28-contig	RAK-PR hifiasm contig length containing MR60-28 replicon	sections/replicon-details.tex:4	296630	296630	296630	reproduced	
+rak-MR60-28-ident	identical aligned bases, MR60-28 replicon vs hifiasm	sections/replicon-details.tex:4	233977	233977	233977	reproduced	
+rak-MR60-2-a1	MR60-2 alignment block 1 (bp)	sections/replicon-details.tex:4	191360	191360	191360	reproduced	
+rak-MR60-2-a2	MR60-2 alignment block 2 (bp)	sections/replicon-details.tex:4	107179	107179	107179	reproduced	
+rep-MAG40-len	EQ60_MAG40 ctg8311 length (kb)	sections/replicon-details.tex:2	20720	20720	20720	reproduced	
+rep-MAG40-plasmid	EQ60_MAG40 ctg8311 classified as plasmid	sections/replicon-details.tex:2	plasmid	plasmid	plasmid	reproduced	
+rep-hyd-genes	genes in the [NiFe]-hydrogenase region of MR60-2 contig_3 (97.96-118.15 kb)	sections/03_results.tex:231; sections/replicon-details.tex:2	21		21	reproduced	
+rep-cbb-genes	genes in the CBB operon of MR60-2 contig_3 (89.05-97.82 kb)	sections/03_results.tex:231	8		8	reproduced	
+rep-super-kb	CBB + hydrogenase supercluster span (kb)	sections/03_results.tex:231; sections/replicon-details.tex:2	29.1		29.1	reproduced	
+mob-median59	Site 59 median defence systems per genome	sections/03_results.tex:198	7.0	7	7	reproduced	
+mob-median60	Site 60 median defence systems per genome	sections/03_results.tex:198	6.5	6.5	6.5	reproduced	
+mob-P-all	Mann-Whitney P, defence systems, all genomes	sections/03_results.tex:198	0.011	0.0109	0.0109	reproduced	
+mob-isolates-n_defense_systems	Mann-Whitney P, n_defense_systems, isolates: within the stated range 0.065-0.420 (sites similar)	sections/03_results.tex:198	0.065-0.420	0.2092	0.2092	reproduced	statement 'similar between sites (P=0.065-0.420)' tested as P >= 0.065
+mob-isolates-n_crispr_arrays	Mann-Whitney P, n_crispr_arrays, isolates: within the stated range 0.065-0.420 (sites similar)	sections/03_results.tex:198	0.065-0.420	0.42	0.42	reproduced	statement 'similar between sites (P=0.065-0.420)' tested as P >= 0.065
+mob-isolates-n_spacers	Mann-Whitney P, n_spacers, isolates: within the stated range 0.065-0.420 (sites similar)	sections/03_results.tex:198	0.065-0.420	0.1747	0.1747	reproduced	statement 'similar between sites (P=0.065-0.420)' tested as P >= 0.065
+mob-iso_Gammaproteobacteria-n_defense_systems	Mann-Whitney P, n_defense_systems, iso_Gammaproteobacteria: within the stated range 0.065-0.420 (sites similar)	sections/03_results.tex:198	0.065-0.420	0.3471	0.3471	reproduced	statement 'similar between sites (P=0.065-0.420)' tested as P >= 0.065
+mob-iso_Gammaproteobacteria-n_crispr_arrays	Mann-Whitney P, n_crispr_arrays, iso_Gammaproteobacteria: within the stated range 0.065-0.420 (sites similar)	sections/03_results.tex:198	0.065-0.420	0.007473	0.007473	differs	statement 'similar between sites (P=0.065-0.420)' tested as P >= 0.065
+mob-iso_Gammaproteobacteria-n_spacers	Mann-Whitney P, n_spacers, iso_Gammaproteobacteria: within the stated range 0.065-0.420 (sites similar)	sections/03_results.tex:198	0.065-0.420	0.02537	0.02537	differs	statement 'similar between sites (P=0.065-0.420)' tested as P >= 0.065
+mob-iso_Bacilli-n_defense_systems	Mann-Whitney P, n_defense_systems, iso_Bacilli: within the stated range 0.065-0.420 (sites similar)	sections/03_results.tex:198	0.065-0.420	0.06457	0.06457	reproduced	statement 'similar between sites (P=0.065-0.420)' tested as P >= 0.065
+mob-iso_Bacilli-n_crispr_arrays	Mann-Whitney P, n_crispr_arrays, iso_Bacilli: within the stated range 0.065-0.420 (sites similar)	sections/03_results.tex:198	0.065-0.420	0.201	0.201	reproduced	statement 'similar between sites (P=0.065-0.420)' tested as P >= 0.065
+mob-iso_Bacilli-n_spacers	Mann-Whitney P, n_spacers, iso_Bacilli: within the stated range 0.065-0.420 (sites similar)	sections/03_results.tex:198	0.065-0.420	0.2576	0.2576	reproduced	statement 'similar between sites (P=0.065-0.420)' tested as P >= 0.065
+inv-perm59	PERMANOVA R2 / P, ES-IC-EC Jaccard, Site 59	sections/03_results.tex:54	R2=0.393, P=0.0001	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)
+inv-disp59	PERMDISP P, Site 59	sections/03_results.tex:54	0.326	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)
+inv-perm60	PERMANOVA R2 / P, Site 60	sections/03_results.tex:54	R2=0.531, P=0.0032	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)
+inv-disp60	PERMDISP P, Site 60	sections/03_results.tex:54	0.744	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)
+inv-ES	ES genera (phyla) Site 59 / Site 60	sections/03_results.tex:65 (Table 2)	1,331 (42) / 512 (47)	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)
+inv-IC	IC genera (phyla) Site 59 / Site 60	sections/03_results.tex:66 (Table 2); :54	27 (4) / 22 (3)	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)
+inv-EC	EC Kraken2/Bracken genera (phyla) Site 59 / Site 60	sections/03_results.tex:67 (Table 2); :54	1,255 (36) / 841 (27)	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)
+inv-shared	genera shared ES and EC	sections/03_results.tex:68 (Table 2)	272 / 64	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)
+inv-EConly	EC genera absent from ES (fraction; ratio)	sections/03_results.tex:69-71 (Table 2); :54	983 (78.3%; 0.74) / 777 (92.4%; 1.52)	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)
+inv-phyla	EC-only genera of Methanobacteriota, Thermodesulfobacteriota, Halobacteriota, Mycoplasmatota	sections/03_results.tex:72-75 (Table 2)	32/5, 20/12, -/5, -/3	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)
+inv-pseudo	Pseudomonadota and Actinomycetota genera ES/EC	sections/03_results.tex:76-77 (Table 2)	344/642, 91/529; 13/102	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)
+gcf-site	GCFs restricted to one site	sections/03_results.tex:132	780 of 836 (93.3%)	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)
+gcf-class	GCFs restricted to one class / one genus	sections/03_results.tex:132	834 (99.8%) / 822 (98.3%)	no original output in the package or on IBEX		not re-run	not re-run: inputs missing (see REPORT.md)

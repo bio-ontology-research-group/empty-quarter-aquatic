@@ -1,0 +1,7 @@
+key	tax	objective	nif_rxn	nif_lb	hyd_rxns	max_abs_hyd_at_opt	min_abs_hyd_at_opt	coupled_possible	coupled_obligatory
+FLYE-CONCOCT-60-BF1_37_sub	Hydrogenophaga sp.	dem123_objective	rxn06874_c0	0.2548	rxn90057_c0	7.904	1.012	1	1
+FLYE-CONCOCT-60-BF1_37_sub	Hydrogenophaga sp.	biomass_objective	rxn06874_c0	0.2548	rxn90057_c0	1.05	1.05	1	1
+FLYE-MaxBin2-60-BF1.002	Hydrogenophaga sp.	dem123_objective	rxn06874_c0	1.394	rxn05887_c0,rxn06557_c0	49.6	0	1	0
+FLYE-MaxBin2-60-BF1.002	Hydrogenophaga sp.	biomass_objective	rxn06874_c0	1.394	rxn05887_c0,rxn06557_c0	32.67	0.04074	1	1
+METAMDBG-MetaBAT2-60-MD1.18	Rubrivivax sp.	dem123_objective	rxn06874_c0	0.0225	rxn05887_c0,rxn06557_c0,rxn90057_c0	1.325	0	1	0
+METAMDBG-MetaBAT2-60-MD1.18	Rubrivivax sp.	biomass_objective	rxn06874_c0	0.0225	rxn05887_c0,rxn06557_c0,rxn90057_c0	0.5998	0.5998	1	1

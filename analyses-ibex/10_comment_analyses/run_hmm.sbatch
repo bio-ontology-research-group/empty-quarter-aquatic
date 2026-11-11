@@ -1,16 +1,16 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --partition=batch
 #SBATCH --job-name=aq_ko
 #SBATCH --time=02:00:00
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=16G
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/10_comment_analyses/hmm_%j.log
+#SBATCH --output=logs/hmm_%j.log
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
 
 set -euo pipefail
 module load hmmer/3.3.2
-W=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/10_comment_analyses
-CW=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/crosswalk.tsv
+W=${EQ_WORK_DIR}/10_comment_analyses
+CW=${EQ_WORK_DIR}/00_crosswalk/crosswalk.tsv
 cd $W
 mkdir -p domtbl
 hmmpress -f target.hmm

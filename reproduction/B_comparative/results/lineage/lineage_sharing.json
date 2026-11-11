@@ -1,0 +1,62 @@
+{
+  "genomes": 211,
+  "genomes_without_genus": 5,
+  "named_genera": 84,
+  "named_genera_one_site": 79,
+  "named_genera_one_site_pct": 94.0,
+  "named_genera_shared": {
+    "Bacillus": {
+      "S59": 14,
+      "S60": 11
+    },
+    "Metabacillus": {
+      "S59": 6,
+      "S60": 1
+    },
+    "Bisbaumannia": {
+      "S59": 2,
+      "S60": 1
+    },
+    "Pseudomonas_E": {
+      "S59": 1,
+      "S60": 4
+    },
+    "Roseovarius": {
+      "S59": 1,
+      "S60": 2
+    }
+  },
+  "site59_genera_ge5_genomes": [
+    [
+      "Bacillus",
+      14
+    ],
+    [
+      "Salinivibrio",
+      12
+    ],
+    [
+      "Idiomarina",
+      10
+    ],
+    [
+      "Halomonas",
+      9
+    ],
+    [
+      "Vreelandella",
+      8
+    ],
+    [
+      "Metabacillus",
+      6
+    ],
+    [
+      "Marinobacter",
+      5
+    ]
+  ],
+  "site59_genera_ge5_count": 7,
+  "sgc_total": 122,
+  "sgc_both_sites": 4
+}

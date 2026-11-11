@@ -1,0 +1,37 @@
+models analyzed: 211
+
+=== gene-supported organosulfur degradation reactions PRESENT (fraction of genomes) ===
+category           S59 S60
+DMS                0.000 0.000
+DMSP               0.099 0.037
+choline-sulfate    0.000 0.000
+cysteate           0.237 0.062
+isethionate        0.000 0.000
+methanethiol       0.000 0.000
+sulfoacetaldehyde  0.962 0.988
+sulfoacetate       0.000 0.000
+sulfolactate       0.870 0.925
+sulfonate          0.000 0.000
+sulfoquinovose     0.260 0.400
+taurine            0.733 0.688
+
+=== FBA flux-TRIGGERED while viable (biomass>=10% max), gene-supported (fraction of genomes) ===
+category           S59 S60
+DMS                0.000 0.000
+DMSP               0.000 0.000
+choline-sulfate    0.000 0.000
+cysteate           0.206 0.050
+isethionate        0.000 0.000
+methanethiol       0.000 0.000
+sulfoacetaldehyde  0.809 0.875
+sulfoacetate       0.000 0.000
+sulfolactate       0.710 0.800
+sulfonate          0.000 0.000
+sulfoquinovose     0.000 0.000
+taurine            0.695 0.637
+
+=== any environmental-organosulfur scavenging (excl. internal intermediates) ===
+Site59: 115/131 = 0.878   Site60: 70/80 = 0.875
+
+wrote results/fba_scav2.tsv
+EXIT=0

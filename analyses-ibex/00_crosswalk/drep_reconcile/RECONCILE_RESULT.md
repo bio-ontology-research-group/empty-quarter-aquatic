@@ -1,7 +1,7 @@
 # dRep species-cluster reconciliation (Site-59/60 aquatic catalog)
 
-Slurm job 47759025 (account pi-hohndor, partition batch), node cn504-03, COMPLETED.
-Output: /ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/drep_reconcile/drep_out
+Slurm job 47759025 (partition batch), node cn504-03, COMPLETED.
+Output: ${EQ_WORK_DIR}/00_crosswalk/drep_reconcile/drep_out
 
 ## Definitive answer
 - dRep dereplicate, CheckM2 v1.1.0 --genomeInfo, dRep v3.6.2
@@ -31,7 +31,7 @@ The 211 vs 210 gap is a crosswalk duplicate-key bug, not a QC exclusion.
 
 ## run211 (canonical, after crosswalk fix) -- Slurm job 47762231 COMPLETED
 The crosswalk was fixed: MR59-10's real assembly is 37_MR59-10_bin1
-(/ibex/.../assemblies_tiannyu_2025/assembly_fasta/37_MR59-10_bin1_assembly.fa).
+(${IBEX_SCRATCH}/.../assemblies_tiannyu_2025/assembly_fasta/37_MR59-10_bin1_assembly.fa).
 Added it to the 210-genome set -> 211 distinct assemblies. CheckM2 on MR59-10 only,
 appended to the validated 210-genome genomeInfo. Same dRep params (-pa 0.9 -sa 0.95
 -nc 0.30 --S_algorithm ANImf -comp 50 -con 10).
@@ -41,7 +41,7 @@ appended to the validated 210-genome genomeInfo. Same dRep params (-pa 0.9 -sa 0
   (Cdb unique = 122; Wdb representatives = 122; Bdb = 211).
 - MR59-10 (37_MR59-10_bin1.fa) forms its OWN singleton species cluster (18_0), a
   Kineococcus, so adding it adds exactly one cluster: 121 -> 122.
-Output: /ibex/.../00_crosswalk/drep_reconcile/run211/drep_out
+Output: ${EQ_WORK_DIR}/00_crosswalk/drep_reconcile/run211/drep_out
 
 DEFINITIVE 211-genome count (canonical, post crosswalk fix): **211 genomes -> 122 species clusters**.
 The 210->121 run is retained intact in .../drep_out for comparison.

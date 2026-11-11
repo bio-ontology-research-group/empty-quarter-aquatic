@@ -3,7 +3,7 @@
 .libPaths(c("~/Rlibs", .libPaths()))
 suppressWarnings(suppressMessages({library(ape);library(caper);library(phylolm);library(phangorn)}))
 
-W <- "/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/12_phylo_trait"
+W <- file.path(Sys.getenv("EQ_WORK_DIR"), "12_phylo_trait")
 tr  <- read.tree(file.path(W,"aquatic_bac120.tree"))
 dat <- read.delim(file.path(W,"trait_table.tsv"), stringsAsFactors=FALSE)
 rownames(dat) <- dat$catalog_key

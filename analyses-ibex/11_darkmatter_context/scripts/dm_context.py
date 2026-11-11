@@ -8,12 +8,16 @@ genes annotated to a gap-flagged theme. Checkpoints every stage.
 """
 import os, sys, glob, re, json, collections
 
-BASE = "/ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025"
+import os
+for _v in ('EQ_METAGENOMICS_SCRATCH', 'EQ_WORK_DIR', 'IBEX_SCRATCH'):
+    if _v not in os.environ:
+        raise SystemExit(f"set environment variable {_v} (see analyses-ibex/env.example.sh)")
+BASE = os.path.expandvars("${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025")
 HYPO = os.path.join(BASE, "hypo_proteins")
 PROKKA = os.path.join(BASE, "WGS_assembly_data_final/prokka")
-GAPDIR = "/ibex/scratch/projects/c2014/rob/metagenomics/06_aquatic_scavenging/gapsmith_models"
-CROSSWALK = "/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/00_crosswalk/crosswalk.tsv"
-OUT = "/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/11_darkmatter_context"
+GAPDIR = os.path.expandvars("${EQ_METAGENOMICS_SCRATCH}/06_aquatic_scavenging/gapsmith_models")
+CROSSWALK = os.path.expandvars("${EQ_WORK_DIR}/00_crosswalk/crosswalk.tsv")
+OUT = os.path.expandvars("${EQ_WORK_DIR}/11_darkmatter_context")
 MCL = os.path.join(HYPO, "mcl_clusters_all2npfam2.0.txt")
 
 os.makedirs(OUT, exist_ok=True)

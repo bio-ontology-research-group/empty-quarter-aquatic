@@ -53,6 +53,13 @@ Per-isolate values are written to `provenance/rakpr-concordance.tsv`.
   osmotic-homeostasis markers, replicon classification, within-genus pangenomes, endemicity, metabolic
   cross-feeding, marker HMM searches, structural annotation, phylogenetic trait regression, mobile-element
   contrast and RAK-PR concordance).
+  Scripts take their site-specific locations from environment variables (`IBEX_PROJECT`, `IBEX_SCRATCH`,
+  `EQ_WORK_DIR`, `EQ_METAGENOMICS_SCRATCH`, `EQ_METAGENOMICS_PROJECT`, `EQ_RAKPR_DIR`, `CONDA_ROOT`,
+  `GTDBTK_REFERENCE`, `CCTYPER_DB`); see `analyses-ibex/env.example.sh`. The same placeholders (for example
+  `${IBEX_SCRATCH}/EmptyQuarter_Data/...`) replace the cluster prefixes in the path columns of the provenance
+  tables and in the job records; `.domtbl` files and `*.paf` outputs are verbatim tool outputs and keep the
+  paths printed by the tools. Slurm logs are written to `logs/` of the submission directory and the account
+  is taken from `SBATCH_ACCOUNT`.
 - `provenance/review-loop/`: the seeded phylogenetic regression (`fit_traits.R`, trait table, tree and
   results behind Table 4) and the structural-annotation quality control.
 - `Supplementary_Tables_S1_to_S15.xlsx`: the supplementary workbook.
@@ -69,6 +76,24 @@ Per-isolate values are written to `provenance/rakpr-concordance.tsv`.
 | Fig. 6, Fig. 9, Fig. S5, Fig. S6, Fig. S10 | `scripts/generate_clean_figures.py` from the tables in this repository |
 | Fig. S8b | `analyses-ibex/figures/FigB_mobilome_contrast.pdf` from `analyses-ibex/13_mobilome_contrast/` |
 | Figs. 2 to 5, 7, 8, S1 to S4, S7, S8a, S9 | author-drawn panels supplied as images; the underlying values are in the supplementary workbook |
+
+## Re-executed analyses
+
+`reproduction/` holds a re-execution of the analyses from the genomes in this package, run on
+2026-11-11. Each part has a `REPORT.md`, a `comparison.tsv` with one row per manuscript quantity
+(manuscript value, archived value, re-run value, status), an `expected_differences.tsv` that gives the
+cause of every difference, the scripts, the tool versions and the result tables.
+
+| Part | Analyses | Quantities | Reproduced (exact or within tolerance) |
+|---|---|---|---|
+| `A_genomes` | gene prediction, KOfam, CheckM2, GTDB-Tk, dRep, assembly statistics | 259 | 191 of the 212 compared |
+| `B_comparative` | phylogeny, trait regression, endemicity, replicons, mobile elements, defence systems | 396 | 313 of the 358 compared |
+| `C_models` | metabolic models, flux tests, SMETANA, structural annotation | 102 | 62 of the 99 compared on the shipped models |
+
+The `manuscript_value` column records the text as it stood before the re-execution; the manuscript in
+this package reports the values supported by the re-runs. Inputs that are absent from the package
+and were therefore not re-run are listed in each report: the taxonomic profiles behind Table 2 and
+Fig. 2, the biosynthetic gene cluster families, BV-BRC annotations and CheckM v1.
 
 ## Running the checks
 

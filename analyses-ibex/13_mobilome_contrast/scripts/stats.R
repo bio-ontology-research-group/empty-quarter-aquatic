@@ -1,5 +1,5 @@
 #!/usr/bin/env Rscript
-W <- "/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/13_mobilome_contrast"
+W <- file.path(Sys.getenv("EQ_WORK_DIR"), "13_mobilome_contrast")
 d <- read.delim(file.path(W,"per_genome_metrics.tsv"), stringsAsFactors=FALSE)
 d$genome_size_mbp <- suppressWarnings(as.numeric(d$genome_size_mbp))
 d$completeness <- suppressWarnings(as.numeric(d$completeness))

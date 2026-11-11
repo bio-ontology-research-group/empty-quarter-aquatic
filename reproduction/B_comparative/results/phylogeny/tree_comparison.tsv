@@ -1,0 +1,4 @@
+tree	n_tips	splits_shipped	splits_rebuilt	shared_splits	RF	normalized_RF	shipped_splits_SH90	rebuilt_splits_SH90	shared_SH90	SH90_shipped_absent_in_rebuilt	identical_topology
+rebuilt_lg_gamma	211	188	188	188	0	0	143	143	143	0	TRUE
+rebuilt_wag_cat	211	188	188	183	10	0.0266	143	142	140	1	FALSE
+shippedmsa_lg_gamma	211	188	188	188	0	0	143	143	143	0	TRUE

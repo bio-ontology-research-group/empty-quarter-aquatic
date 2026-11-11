@@ -1,22 +1,23 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --partition=batch
 #SBATCH --job-name=osmo_kpfp
 #SBATCH --time=6:00:00
 #SBATCH --cpus-per-task=32
 #SBATCH --mem=400G
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/02_salinity/logs/kpfp_%j.out
-#SBATCH --error=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/02_salinity/logs/kpfp_%j.err
+#SBATCH --output=logs/kpfp_%j.out
+#SBATCH --error=logs/kpfp_%j.err
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
+: "${IBEX_SCRATCH:?set IBEX_SCRATCH; see analyses-ibex/env.example.sh}"
 
 set -euo pipefail
 module load kraken2/2.1.3/gnu-12.2.0
 module load bracken/2.8
 
-BASE=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/02_salinity
-DB=/ibex/scratch/projects/c2014/EmptyQuarter_Data/soil/databases/kraken
+BASE=${EQ_WORK_DIR}/02_salinity
+DB=${IBEX_SCRATCH}/EmptyQuarter_Data/soil/databases/kraken
 OUT=$BASE/kraken_pfp
 mkdir -p $OUT
-CULT=/ibex/scratch/projects/c2014/EmptyQuarter_Data/processed/sequencing-results/cultures
+CULT=${IBEX_SCRATCH}/EmptyQuarter_Data/processed/sequencing-results/cultures
 declare -A R
 R[70]=$CULT/08_59-SR1-70/fastq/08_59-SR1-70.fastq.gz
 R[150]=$CULT/09_59-SR1-150/fastq/09_59-SR1-150.fastq.gz

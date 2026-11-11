@@ -19,6 +19,19 @@ for r in m:
  # Same named-genus operational count as the manuscript; unassigned genera are excluded.
  if genus:genera[genus].add(r['sample origin'].split('-')[0])
 assert len(genera)==84 and sum(len(s)==1 for s in genera.values())==79
+# Genome-level fastANI vs GTDB R226 species representatives (210 evaluated genomes, MR59-10 omitted)
+with (ROOT/'analyses-ibex/07_endemicity/results/endemicity_per_genome_fastani.tsv').open() as f:
+ en=list(csv.DictReader(f,delimiter='\t'))
+assert len(en)==210
+def _cls(r):
+ a=None if r['best_ani']=='NA' else float(r['best_ani']);af=0 if r['best_af_query']=='NA' else float(r['best_af_query'])
+ return 'unmatched' if a is None or a<80 else ('cosmopolitan' if a>=95 and af>=30 else 'regional')
+assert all(_cls(r)==r['endemicity'] for r in en)
+ec=collections.Counter(r['endemicity'] for r in en)
+assert (ec['cosmopolitan'],ec['regional'],ec['unmatched'])==(122,64,24)
+assert 210-ec['cosmopolitan']==88
+for _site,_n,_k in [('S60',80,44),('S59',130,44)]:
+ ss=[r for r in en if r['site']==_site];assert len(ss)==_n and sum(r['endemicity']!='cosmopolitan' for r in ss)==_k
 cw={r['catalog_key']:r for r in rows('crosswalk.tsv')}
 c=rows('drep-clusters.csv',','); w=rows('drep-representatives.csv',',')
 assert len(c)==211 and len({r['genome'] for r in c})==211
@@ -97,6 +110,17 @@ for log_name in ['main.log','supplement.log']:
  if log.exists():
   content=log.read_text()
   assert not re.search(r'undefined|multiply defined|Fatal error|^!',content,re.M),f'Error in {log_name}'
+# Fig. 6c / Results: genus gene presence by KOfam assignment (Site 59 genera)
+with (ROOT/'analyses-ibex/05_strain_pangenome/genus_gene_presence_kofam.tsv').open() as f:
+ gp={(r['genus'],r['gene']):(int(r['n_present']),int(r['n_total'])) for r in csv.DictReader(f,delimiter='\t')}
+assert {g:gp[(g,'recA')][1] for g in ['Salinivibrio','Idiomarina','Halomonas','Vreelandella','Marinobacter']}=={'Salinivibrio':12,'Idiomarina':10,'Halomonas':9,'Vreelandella':8,'Marinobacter':5}
+full=lambda g,gs:all(gp[(g,x)][0]==gp[(g,x)][1] for x in gs)
+none=lambda g,gs:all(gp[(g,x)][0]==0 for x in gs)
+for g in ['Halomonas','Vreelandella']:assert full(g,['umuC','umuD','ectA','ectB','ectC'])
+for g in ['Salinivibrio','Idiomarina','Marinobacter']:assert none(g,['umuC','umuD']) and full(g,['imuA','imuB','dnaE2'])
+assert [gp[('Salinivibrio',x)] for x in ['ectA','ectB','ectC']]==[(12,12)]*3
+assert [gp[('Marinobacter',x)][0] for x in ['ectA','ectB','ectC']]==[5,5,4]
+assert none('Idiomarina',['ectA','ectB','ectC'])
 report={'species_assignment':counts,'genera':{'total':84,'one_site':79},'species_clusters':122,'cluster_provenance':dict(provenance),'representative_classes_from_taxonomy':dict(classes),'representative_habitats':habitats,'phylogenetic_tests':{'planned':12,'finite':10,'t4ss_nominal_p':.0131,'BH_ten_finite':q['t4ss_conj'],'BH_twelve_planned_sensitivity':.0131*12},'GCF_one_site_fraction':780/836,'MAG_no_match_fraction':161602/255763,'WGS_no_match_fraction':60415/243591,'WGS_structure_only':157024-114134,'MAG_structure_only':337-31,'rakpr_crosswalk':{'total_wgs':len(rakpr_cw),'in_rakpr_122':len(in_rakpr),'rakpr_sc_clusters':len(rakpr_clusters)},'figure_order':expected,'bibtex_entries':len(keys),'validation':'All assertions passed'}
 (ROOT/'provenance/audit-results.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps(report,indent=2))

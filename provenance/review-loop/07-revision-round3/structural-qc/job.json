@@ -1,4 +1,4 @@
 {
   "job_id": "53628130",
-  "remote_root": "/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/reproducibility/review-loop-20261012/structural-qc/mapping-check"
+  "remote_root": "${EQ_WORK_DIR}/reproducibility/review-loop-20261012/structural-qc/mapping-check"
 }

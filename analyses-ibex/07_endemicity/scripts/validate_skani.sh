@@ -1,9 +1,11 @@
 #!/bin/bash
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
+: "${GTDBTK_REFERENCE:?set GTDBTK_REFERENCE; see analyses-ibex/env.example.sh}"
 # Validation: confirm skani runs and produces ANI for a few EQ genomes vs a small GTDB ref slice.
 set -uo pipefail
-SK=/ibex/sw/rl9c/gtdb-tk/2.5.2/rl9.4_conda3/Miniconda3/envs/gtdbtk_v2.5.2/bin/skani
-WD=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/07_endemicity
-GPDIR=/ibex/reference/KSL/gtdb-tk/release226/skani
+SK=${SKANI:-skani}
+WD=${EQ_WORK_DIR}/07_endemicity
+GPDIR=${GTDBTK_REFERENCE}/release226/skani
 cd $WD
 
 echo "skani: $($SK --version 2>&1 | head -1)"

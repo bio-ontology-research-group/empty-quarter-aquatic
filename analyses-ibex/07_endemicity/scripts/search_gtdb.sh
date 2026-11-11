@@ -1,9 +1,10 @@
 #!/bin/bash
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
 # Stage 1b: query all 211 EQ genomes against the GTDB r226 sketch DB.
 # Outputs best-hit ANI per query genome.
 set -uo pipefail
-SK=/ibex/sw/rl9c/gtdb-tk/2.5.2/rl9.4_conda3/Miniconda3/envs/gtdbtk_v2.5.2/bin/skani
-WD=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/07_endemicity
+SK=${SKANI:-skani}
+WD=${EQ_WORK_DIR}/07_endemicity
 DB=$WD/gtdb226_skani_db
 T=${SLURM_CPUS_PER_TASK:-32}
 

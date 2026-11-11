@@ -1,14 +1,14 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --partition=batch
 #SBATCH --job-name=smetana_run
 #SBATCH --time=2-00:00:00
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=48G
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/09_metabolic_complementarity/logs/run_all_%j.out
-#SBATCH --error=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/09_metabolic_complementarity/logs/run_all_%j.err
+#SBATCH --output=logs/run_all_%j.out
+#SBATCH --error=logs/run_all_%j.err
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
 set -e
-ROOT=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/09_metabolic_complementarity
+ROOT=${EQ_WORK_DIR}/09_metabolic_complementarity
 MAMBA=$ROOT/micromamba/envs/metabolism
 export PATH=$MAMBA/bin:$PATH
 export SMETANA_BIN=$MAMBA/bin/smetana

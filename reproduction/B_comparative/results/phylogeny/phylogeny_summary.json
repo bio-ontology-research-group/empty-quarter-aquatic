@@ -1,0 +1,16 @@
+{
+ "original_model": "LG+CAT20 with Gamma20 rescaling",
+ "msa_identical_to_shipped": "yes",
+ "msa_sequences": 211,
+ "tree_files_byte_identical_to_shipped": {
+  "rebuilt_lg_gamma.tree": true,
+  "rebuilt_wag_cat.tree": false,
+  "shippedmsa_lg_gamma.tree": true
+ },
+ "monophyly_groups": 80,
+ "monophyly_lost": {
+  "rebuilt_lg_gamma": 0,
+  "rebuilt_wag_cat": 0,
+  "shippedmsa_lg_gamma": 0
+ }
+}

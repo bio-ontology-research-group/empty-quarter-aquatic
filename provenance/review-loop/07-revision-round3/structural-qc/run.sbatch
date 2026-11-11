@@ -1,10 +1,11 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --partition=batch
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=2G
 #SBATCH --time=00:15:00
 #SBATCH --job-name=aquatic-output-qc
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/reproducibility/review-loop-20261012/structural-qc/slurm-%j.out
+#SBATCH --output=logs/slurm-%j.out
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
+: "${IBEX_SCRATCH:?set IBEX_SCRATCH; see analyses-ibex/env.example.sh}"
 set -euo pipefail
-python3 /ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/reproducibility/review-loop-20261012/structural-qc/structural_output_qc.py --input /ibex/scratch/projects/c2014/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result --output /ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/reproducibility/review-loop-20261012/structural-qc
+python3 ${EQ_WORK_DIR}/reproducibility/review-loop-20261012/structural-qc/structural_output_qc.py --input ${IBEX_SCRATCH}/EmptyQuarter_Data/cultures/assemblies/assemblies_tiannyu_2025/analysis_result --output ${EQ_WORK_DIR}/reproducibility/review-loop-20261012/structural-qc

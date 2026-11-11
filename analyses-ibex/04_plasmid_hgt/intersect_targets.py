@@ -14,7 +14,11 @@ import re
 import sys
 import glob
 
-BASE = "/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/04_plasmid_hgt"
+import os
+for _v in ('EQ_WORK_DIR',):
+    if _v not in os.environ:
+        raise SystemExit(f"set environment variable {_v} (see analyses-ibex/env.example.sh)")
+BASE = os.path.expandvars("${EQ_WORK_DIR}/04_plasmid_hgt")
 GENOMAD = os.path.join(BASE, "genomad_out")
 MANIFEST = os.path.join(BASE, "manifest.tsv")
 OUT = os.path.join(BASE, "target_gene_contig_class.tsv")

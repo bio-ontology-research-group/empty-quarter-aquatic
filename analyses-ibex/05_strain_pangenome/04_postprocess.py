@@ -20,7 +20,11 @@ Outputs <genus>_function_summary.tsv with columns:
 """
 import csv, sys, os, re, glob
 
-BASE = "/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/05_strain_pangenome"
+import os
+for _v in ('EQ_WORK_DIR',):
+    if _v not in os.environ:
+        raise SystemExit(f"set environment variable {_v} (see analyses-ibex/env.example.sh)")
+BASE = os.path.expandvars("${EQ_WORK_DIR}/05_strain_pangenome")
 TARGETS = os.path.join(BASE, "target_genomes.tsv")
 CORE_CUTOFF = 0.95
 

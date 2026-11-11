@@ -4,12 +4,14 @@
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=4G
 #SBATCH --output=%x-%j.out
-W=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/reproducibility/package-20261110
+: "${EQ_RAKPR_DIR:?set EQ_RAKPR_DIR; see analyses-ibex/env.example.sh}"
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
+W=${EQ_WORK_DIR}/reproducibility/package-20261110
 cd $W
 python3 - <<'PY'
 import csv,os,re
 KOS=['K06720','K01547','K11180','K11181','K03119','K03502','K03199','K03205','K00368','K15864','K01601','K01602','K00855','K06281','K06282','K02588','K02586','K02591','K17222','K17223','K17224','K17226','K17227','K06718','K06719','K01546','K01548']
-E='/ibex/project/c2014/alelopezv/eqmgc/results/annotation/eggnog'
+E=os.environ["EQ_RAKPR_DIR"]+"/results/annotation/eggnog"
 ids=sorted({r['rakpr_genome_id'] for r in csv.DictReader(open('xw.tsv'),delimiter='\t') if r['rakpr_genome_id']})
 o=open('rakpr_eggnog_ko.tsv','w');print('rakpr_genome_id','eggnog_found',*KOS,sep='\t',file=o)
 for g in ids:

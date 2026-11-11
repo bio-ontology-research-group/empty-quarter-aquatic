@@ -1,8 +1,9 @@
 #!/bin/bash
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
 # Contingency: finish the metabolism env without the stalling pyscipopt download.
 # CPLEX/Gurobi are our MILP solvers, so pyscipopt (SCIP) is optional for reframed.
 set -e
-ROOT=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/09_metabolic_complementarity
+ROOT=${EQ_WORK_DIR}/09_metabolic_complementarity
 MAMBA=$ROOT/micromamba/envs/metabolism
 PIP=$MAMBA/bin/pip
 # install smetana + reframed WITHOUT deps, then satisfy hard deps from conda where possible.

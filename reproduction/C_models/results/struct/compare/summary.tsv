@@ -1,0 +1,6 @@
+subset	n	archived_hit	any_hit	A_hit	B_hit	status_agree_A	status_agree_B	same_target_A	same_target_B	same_target_verbatim_B	archived_target_in_hit_list	archived_target_passes
+iso_both	250	250	250	171	186	171	186	133	141	141	176	164
+iso_stru_only	250	250	249	154	165	154	165	128	134	134	166	147
+iso_unmapped	250	0	229	56	63	194	187	0	0	0	0	0
+mag_stru_only	306	306	306	221	250	221	250	158	173	173	248	226
+mag_unmapped	200	0	191	64	73	136	127	0	0	0	0	0

@@ -1,0 +1,9 @@
+subset	site	n	mean_defsys	median_defsys	mean_types	mean_defpermbp	pct_with_crispr	mean_arrays	mean_spacers	pct_cas	mean_completeness	mean_mbp
+all	S59	131	8.89	7	7.69	2.229	43.5	0.85	25.44	100	96.8	4.1
+all	S60	80	6.95	6.5	6.36	1.615	35	1.02	22.56	100	94.4	4.16
+isolates	S59	91	8.11	7	7.24	2.042	40.7	0.91	21.6	100	100	4.16
+isolates	S60	33	7.15	6	6.73	1.562	27.3	1.09	16.76	100	100	4.56
+MAGs	S59	40	10.68	9	8.7	2.648	50	0.72	34.15	100	89.5	3.95
+MAGs	S60	47	6.81	7	6.11	1.652	40.4	0.98	26.64	100	90.4	3.88
+iso_Gamma	S59	43	9.63	8	8.49	2.662	69.8	1.58	39.05	100	100	3.7
+iso_Gamma	S60	9	11	12	10.89	2.393	22.2	0.22	11.78	100	100	4.59

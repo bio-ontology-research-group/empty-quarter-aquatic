@@ -1,14 +1,15 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --partition=debug
 #SBATCH --job-name=smetana_val
 #SBATCH --time=01:30:00
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=16G
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/09_metabolic_complementarity/logs/validate_%j.out
-#SBATCH --error=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/09_metabolic_complementarity/logs/validate_%j.err
+#SBATCH --output=logs/validate_%j.out
+#SBATCH --error=logs/validate_%j.err
+: "${EQ_METAGENOMICS_SCRATCH:?set EQ_METAGENOMICS_SCRATCH; see analyses-ibex/env.example.sh}"
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
 set -e
-ROOT=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/09_metabolic_complementarity
+ROOT=${EQ_WORK_DIR}/09_metabolic_complementarity
 MAMBA=$ROOT/micromamba/envs/metabolism
 export PATH=$MAMBA/bin:$PATH
 SMETANA_BIN=$MAMBA/bin/smetana
@@ -27,9 +28,9 @@ $MAMBA/bin/python define_communities.py crosswalk.tsv communities
 $MAMBA/bin/python build_media.py crosswalk.tsv communities
 
 echo "=== validation: Allorhizobium(rubisco) + Hydrogenophaga(nif) + Allorhizobium pair (S60) ==="
-A=/ibex/scratch/projects/c2014/rob/metagenomics/06_aquatic_scavenging/gapsmith_models/41_MR60-2/41_MR60-2-filled.xml
-B=/ibex/scratch/projects/c2014/rob/metagenomics/06_aquatic_scavenging/gapsmith_models/FLYE-MaxBin2-60-BF1.002/FLYE-MaxBin2-60-BF1.002-filled.xml
-C=/ibex/scratch/projects/c2014/rob/metagenomics/06_aquatic_scavenging/gapsmith_models/14_MR60-28/14_MR60-28-filled.xml
+A=${EQ_METAGENOMICS_SCRATCH}/06_aquatic_scavenging/gapsmith_models/41_MR60-2/41_MR60-2-filled.xml
+B=${EQ_METAGENOMICS_SCRATCH}/06_aquatic_scavenging/gapsmith_models/FLYE-MaxBin2-60-BF1.002/FLYE-MaxBin2-60-BF1.002-filled.xml
+C=${EQ_METAGENOMICS_SCRATCH}/06_aquatic_scavenging/gapsmith_models/14_MR60-28/14_MR60-28-filled.xml
 
 echo "--- global mode (MRO/MIP) ---"
 $SMETANA_BIN --flavor fbc2 --mediadb communities/media_db.tsv -m AQ \

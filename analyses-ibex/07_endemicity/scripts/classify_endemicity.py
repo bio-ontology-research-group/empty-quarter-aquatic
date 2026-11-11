@@ -13,7 +13,11 @@ Bins (per query, using best-hit ANI; AF must be >= AF_MIN to count as a species-
 import csv, sys, os
 from collections import defaultdict
 
-WD = "/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/07_endemicity"
+import os
+for _v in ('EQ_WORK_DIR',):
+    if _v not in os.environ:
+        raise SystemExit(f"set environment variable {_v} (see analyses-ibex/env.example.sh)")
+WD = os.path.expandvars("${EQ_WORK_DIR}/07_endemicity")
 SKANI = os.path.join(WD, "results", "eq_vs_gtdb226.tsv")
 CW = os.path.join(WD, "scripts", "crosswalk.tsv")
 AF_MIN = 30.0          # alignment fraction (query) threshold for a real species match

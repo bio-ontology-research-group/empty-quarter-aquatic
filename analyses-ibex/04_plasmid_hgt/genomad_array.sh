@@ -1,20 +1,22 @@
 #!/bin/bash
-#SBATCH --account=pi-hohndor
 #SBATCH --job-name=genomad_aq
-#SBATCH --output=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/04_plasmid_hgt/logs/genomad_%A_%a.out
-#SBATCH --error=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/04_plasmid_hgt/logs/genomad_%A_%a.err
+#SBATCH --output=logs/genomad_%A_%a.out
+#SBATCH --error=logs/genomad_%A_%a.err
 #SBATCH --time=02:00:00
 #SBATCH --cpus-per-task=16
 #SBATCH --mem=48G
+: "${CONDA_ROOT:?set CONDA_ROOT; see analyses-ibex/env.example.sh}"
+: "${EQ_METAGENOMICS_SCRATCH:?set EQ_METAGENOMICS_SCRATCH; see analyses-ibex/env.example.sh}"
+: "${EQ_WORK_DIR:?set EQ_WORK_DIR; see analyses-ibex/env.example.sh}"
 set -euo pipefail
 
-BASE=/ibex/scratch/projects/c2014/rob/metagenomics/07_aquatic_paper/04_plasmid_hgt
+BASE=${EQ_WORK_DIR}/04_plasmid_hgt
 MAN=$BASE/manifest.tsv
-DB=/ibex/scratch/projects/c2014/rob/metagenomics/06_phage/db/genomad_db
+DB=${EQ_METAGENOMICS_SCRATCH}/06_phage/db/genomad_db
 OUTROOT=$BASE/genomad_out
 mkdir -p "$OUTROOT" "$BASE/logs"
 
-source /ibex/scratch/projects/c2014/rob/miniconda3/etc/profile.d/conda.sh
+source ${CONDA_ROOT}/etc/profile.d/conda.sh
 conda activate genomad-env
 
 # Pick the manifest row for this array task (1-based).
