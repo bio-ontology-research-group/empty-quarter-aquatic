@@ -611,10 +611,6 @@ Q = [
     ("X11", "heme / L-cysteine donations in the focal community (EQ60_MAG40 -> EQ60_MAG28)", f"{R}:239", "cpd00028:METAMDBG-MaxBin2-60-BF1.006->FLYE-MaxBin2-60-BF1.002;cpd00084:METAMDBG-MaxBin2-60-BF1.006->FLYE-MaxBin2-60-BF1.002", q_heme_cys_donors, None),
     ("X12", "directed interactions with SMETANA>=0.10, three focal communities", "Table S13 Part B / Fig. 9d", "(not stated)",
      q_detailed_rows, None),
-    ("D1", "recurring unannotated families (>=3 genomes) linked to model gaps: recurring", f"{S1}:17", "57", q_dm("recurring"), None),
-    ("D2", "families within 10 genes of a model pathway gap", f"{S1}:17", "15", q_dm("linked"), None),
-    ("D3", "of these, sulfur-linked families", f"{S1}:17", "11", q_dm("sulfur"), None),
-    ("D4", "top-ranked family", f"{S1}:17", "NPF0086 12 genomes S59 12", q_dm("top"), None),
 ]
 
 

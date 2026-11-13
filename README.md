@@ -100,9 +100,10 @@ text with the tables.
 
 | Part | Analyses | Manuscript items |
 |---|---|---|
-| `D_profiles` | Kraken 2/Bracken profiles of the enrichment metagenomes, nf-core/ampliseq on the 16S amplicons, genus inventories, PERMANOVA | Table 2, Fig. 2, Fig. S4 |
+| `D_profiles` | Kraken 2/Bracken profiles of the enrichment metagenomes, nf-core/ampliseq on the 16S amplicons, genus inventories, PERMANOVA, amplicon diversity | Table 2, Table S5, Fig. 2, Fig. S3, Fig. S4 |
 | `E_bgc` | antiSMASH regions, BiG-SCAPE gene cluster families | Fig. 4 and the GCF counts |
 | `F_structure` | MMseqs2 protein families, Swiss-Prot search, ProstT5/Foldseek search against AFDB50 | Text S2, Table S14, Fig. S10 |
+| `G_candidate_families` | Prokka annotation, DIAMOND search against novel metagenome protein families, MCL clustering, gene-context linkage | Text S2, Table S14 part B |
 
 BV-BRC annotations and CheckM v1 were not re-run. The metagenome and amplicon reads are not part of the
 package; the scripts read them from the locations set in `reproduction/env.example.sh`.

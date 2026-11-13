@@ -1,0 +1,21 @@
+quantity	value
+isolate genomes with a gap table	124
+isolate genomes with annotation	124
+hypothetical or putative proteins	230714
+clusters with isolate proteins	394
+isolate proteins in clusters	761
+recurring families (>= 3 genomes)	65
+member proteins of recurring families	378
+genomes with a recurring family	100
+hypothetical proteins within 10 genes of a gap-flagged theme gene (%)	11.8
+recurring families with a linked member	16
+expected by chance (mean)	33.2
+permutation P (linked member)	1.0000
+recurring families with at least half of members linked	11
+expected by chance, half of members (mean)	1.6
+permutation P (half of members)	0.0001
+expected by chance, family linked as a unit (mean)	8.8
+P (half of members, family as a unit)	0.2607
+linked families, theme nitrogen	1
+linked families, theme osmolyte	5
+linked families, theme sulfur	10

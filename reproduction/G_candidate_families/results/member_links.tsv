@@ -1,0 +1,75 @@
+family_id	genome	locus_tag	theme	distance_genes	anchor_gene	anchor_product
+NPF0074	16_MR59-83	CBBOLAOF_00046	osmolyte	5	bepA_1	Beta-barrel assembly-enhancing protease
+NPF0074	21_MR59-38	HHBDJDCA_03163	osmolyte	5	bepA_3	Beta-barrel assembly-enhancing protease
+NPF0085	13_MR59-25	ODHEDCOD_02233	sulfur	4	fdhD_3	Sulfur carrier protein FdhD
+NPF0085	14_MR59-27	LEDABGJD_00185	sulfur	4	fdhD_1	Sulfur carrier protein FdhD
+NPF0085	19_MR59-87	JBGFCDEC_00483	sulfur	4	fdhD	Sulfur carrier protein FdhD
+NPF0085	23_MR59-62	JKBBFAKK_00216	sulfur	4	fdhD_1	Sulfur carrier protein FdhD
+NPF0085	30_MR59-99	KIJDNIFJ_01818	sulfur	4	fdhD	Sulfur carrier protein FdhD
+NPF0085	32_MR59-101	ANIHDCDM_03021	sulfur	4	fdhD	Sulfur carrier protein FdhD
+NPF0085	34_MR59-103	HBAKPMIE_02143	sulfur	4	fdhD	Sulfur carrier protein FdhD
+NPF0085	35_MR59-104	DHHPDHLH_02590	sulfur	4	fdhD	Sulfur carrier protein FdhD
+NPF0085	36_MR59-105	AKCMIDDD_00171	sulfur	4	fdhD	Sulfur carrier protein FdhD
+NPF0085	37_MR59-106	COFFCEDB_01974	sulfur	4	fdhD	Sulfur carrier protein FdhD
+NPF0085	38_MR59-107	PKBMKBGB_02141	sulfur	4	fdhD	Sulfur carrier protein FdhD
+NPF0085	39_MR59-58	FIKIOBLE_01784	sulfur	4	fdhD	Sulfur carrier protein FdhD
+NPF0089	03_MR59-5	FGJJJNEF_02693	sulfur	2	glpE	Thiosulfate sulfurtransferase GlpE
+NPF0089	25_MR59-94	DEKHOPKP_02272	sulfur	8	frdB	Fumarate reductase iron-sulfur subunit
+NPF0089	70_rh11	JDDCHLLI_01962	sulfur	8	cysK	Cysteine synthase A
+NPF0089	70_rh11	JDDCHLLI_02203	sulfur	10	apbC	Iron-sulfur cluster carrier protein
+NPF0098	21_MR59-22	PMHOFCCI_03044	sulfur	3	glpE_3	Thiosulfate sulfurtransferase GlpE
+NPF0101	19_MR59-87	JBGFCDEC_00374	sulfur	4	sseB	Putative thiosulfate sulfurtransferase SseB
+NPF0101	23_MR59-62	JKBBFAKK_01331	sulfur	5	sseB	Putative thiosulfate sulfurtransferase SseB
+NPF0101	30_MR59-99	KIJDNIFJ_01709	sulfur	4	sseB	Putative thiosulfate sulfurtransferase SseB
+NPF0101	32_MR59-101	ANIHDCDM_02912	sulfur	4	sseB	Putative thiosulfate sulfurtransferase SseB
+NPF0101	34_MR59-103	HBAKPMIE_02034	sulfur	4	sseB	Putative thiosulfate sulfurtransferase SseB
+NPF0101	35_MR59-104	DHHPDHLH_02481	sulfur	4	sseB	Putative thiosulfate sulfurtransferase SseB
+NPF0101	36_MR59-105	AKCMIDDD_00280	sulfur	4	sseB	Putative thiosulfate sulfurtransferase SseB
+NPF0101	37_MR59-106	COFFCEDB_01865	sulfur	4	sseB	Putative thiosulfate sulfurtransferase SseB
+NPF0101	38_MR59-107	PKBMKBGB_02032	sulfur	4	sseB	Putative thiosulfate sulfurtransferase SseB
+NPF0101	39_MR59-58	FIKIOBLE_01893	sulfur	4	sseB	Putative thiosulfate sulfurtransferase SseB
+NPF0112	19_MR59-87	JBGFCDEC_02736	sulfur	9	cysM	Cysteine synthase B
+NPF0112	30_MR59-99	KIJDNIFJ_00748	sulfur	9	cysM	Cysteine synthase B
+NPF0112	32_MR59-101	ANIHDCDM_01950	sulfur	9	cysM	Cysteine synthase B
+NPF0112	34_MR59-103	HBAKPMIE_01072	sulfur	9	cysM	Cysteine synthase B
+NPF0112	35_MR59-104	DHHPDHLH_01519	sulfur	9	cysM	Cysteine synthase B
+NPF0112	36_MR59-105	AKCMIDDD_01241	sulfur	9	cysM	Cysteine synthase B
+NPF0112	37_MR59-106	COFFCEDB_00903	sulfur	9	cysM	Cysteine synthase B
+NPF0112	38_MR59-107	PKBMKBGB_01071	sulfur	9	cysM	Cysteine synthase B
+NPF0112	39_MR59-58	FIKIOBLE_02853	sulfur	9	cysM	Cysteine synthase B
+NPF0114	19_MR59-87	JBGFCDEC_03124	sulfur	6	dsrF	Intracellular sulfur oxidation protein DsrF
+NPF0114	30_MR59-99	KIJDNIFJ_01136	sulfur	6	dsrF	Intracellular sulfur oxidation protein DsrF
+NPF0114	32_MR59-101	ANIHDCDM_02338	sulfur	6	dsrF	Intracellular sulfur oxidation protein DsrF
+NPF0114	34_MR59-103	HBAKPMIE_01460	sulfur	6	dsrF	Intracellular sulfur oxidation protein DsrF
+NPF0114	35_MR59-104	DHHPDHLH_01907	sulfur	6	dsrF	Intracellular sulfur oxidation protein DsrF
+NPF0114	36_MR59-105	AKCMIDDD_00854	sulfur	6	dsrF	Intracellular sulfur oxidation protein DsrF
+NPF0114	37_MR59-106	COFFCEDB_01291	sulfur	6	dsrF	Intracellular sulfur oxidation protein DsrF
+NPF0114	38_MR59-107	PKBMKBGB_01458	sulfur	6	dsrF	Intracellular sulfur oxidation protein DsrF
+NPF0114	39_MR59-58	FIKIOBLE_02466	sulfur	6	dsrF	Intracellular sulfur oxidation protein DsrF
+NPF0125	02_MR60-13	KJHHHHME_03070	sulfur	2	dsrE2_2	Sulfur carrier protein DsrE2
+NPF0125	09_MR60-22	KDICLCHD_00490	sulfur	2	dsrE2_1	Sulfur carrier protein DsrE2
+NPF0125	20_MR59-9	LLPALKPG_01705	sulfur	5	tusA	Sulfur carrier protein TusA
+NPF0125	46_MR60-8	DLGELMCJ_02190	sulfur	5	tusA_2	Sulfur carrier protein TusA
+NPF0125	69_rh10	NKLEHCDP_02737	sulfur	5	tusA	Sulfur carrier protein TusA
+NPF0128	13_MR59-80	FANDIEEB_03053	sulfur	10	moaD	Molybdopterin synthase sulfur carrier subunit
+NPF0128	14_MR59-81	PJJEGANN_02875	sulfur	10	moaD	Molybdopterin synthase sulfur carrier subunit
+NPF0128	15_MR59-82	AOLPAOIC_00190	sulfur	10	moaD	Molybdopterin synthase sulfur carrier subunit
+NPF0128	25_MR59-94	DEKHOPKP_00395	sulfur	10	moaD	Molybdopterin synthase sulfur carrier subunit
+NPF0128	36_MR59-55	NIFGCOJE_00307	sulfur	10	moaD	Molybdopterin synthase sulfur carrier subunit
+NPF0128	37_MR59-56	EEADKKGJ_02779	sulfur	10	moaD	Molybdopterin synthase sulfur carrier subunit
+NPF0128	70_rh11	JDDCHLLI_00417	sulfur	10	moaD	Molybdopterin synthase sulfur carrier subunit
+NPF0154	16_MR60-30	COJOOFAL_03510	sulfur	7	cyaY	Iron-sulfur cluster assembly protein CyaY
+NPF0159	16_MR60-30	COJOOFAL_03737	sulfur	6	betC	Choline-sulfatase
+NPF0160	08_MR60-21	BIJMKCPN_03336	osmolyte	7	treP	Alpha%2Calpha-trehalose phosphorylase
+NPF0160	44_MR60-4	AMDBJPHO_03499	osmolyte	7	treP	Alpha%2Calpha-trehalose phosphorylase
+NPF0160	67_rh08	FOJMHHCJ_01195	osmolyte	7	treP	Alpha%2Calpha-trehalose phosphorylase
+NPF0172	42_MR60-3	LGDFPPCN_00601	osmolyte	3		Exo-beta-1%2C3-glucanase
+NPF0172	43_MR60-3-2	NFOKOHHF_00146	osmolyte	3		Exo-beta-1%2C3-glucanase
+NPF0173	08_MR60-21	BIJMKCPN_02855	osmolyte	9	bepA_3	Beta-barrel assembly-enhancing protease
+NPF0173	67_rh08	FOJMHHCJ_00715	osmolyte	9	bepA_2	Beta-barrel assembly-enhancing protease
+NPF0196	04_MR60-16	PAIFMKHO_00566	nitrogen	2	glnT	Glutamine synthetase
+NPF0196	13_MR59-25	ODHEDCOD_00607	nitrogen	2	glnT	Glutamine synthetase
+NPF0196	14_MR59-27	LEDABGJD_01811	nitrogen	2	glnT	Glutamine synthetase
+NPF0200	08_MR60-21	BIJMKCPN_02787	osmolyte	9		Beta-hexosaminidase A
+NPF0200	44_MR60-4	AMDBJPHO_00063	osmolyte	9		Beta-hexosaminidase A
+NPF0200	67_rh08	FOJMHHCJ_00647	osmolyte	9		Beta-hexosaminidase A

@@ -31,6 +31,27 @@ need = [f"ES genera (phyla) & {n(T['ES genera'][0])} ({T['ES phyla'][0]}) & {n(T
         f"(${V['S59']['ES_EC']}$ at Site~59 and ${V['S60']['ES_EC']}$ at Site~60)"]
 for s in ("S59", "S60"):
     p = P[s]; need.append(f"$R^{{2}}={float(p['permanova_R2']):.3f}$, $P={float(p['permanova_P']):.4f}$, PERMDISP $P={float(p['permdisp_P']):.3f}$ at Site~{s[1:]}")
+# amplicon diversity (Table S5, Fig. S3) and composition
+rd = lambda name: list(csv.DictReader(open(HERE / "results" / name), delimiter="\t"))
+S5 = rd("table_s5.tsv"); Q = {r["quantity"]: r["value"] for r in rd("diversity_stats.tsv")}; E = rd("unifrac_envfit.tsv")
+sub = [int(r["asv_richness"]) for r in S5 if r["sample"] != "59-MR-SR1"]; soil = [r for r in S5 if r["sample"] == "59-MR-SR1"][0]
+U = {(r["site"], r["rank"]): r["percent_unclassified"] for r in rd("es_unclassified_by_rank.tsv")}
+PH = {r["phylum"]: r for r in rd("es_phylum_percent.tsv")}; GE = {r["genus"]: r for r in rd("es_genus_percent.tsv")}
+mx = lambda r: max(float(v) for k, v in r.items() if k not in ("phylum", "genus"))
+top = [float(r["r2"]) for r in E[:4]]
+need += [f"held ${min(sub)}$--${max(sub)}$ amplicon sequence variants", f"held ${int(soil['asv_richness']):,}$ ASVs".replace(",", "{,}"),
+         f"$R^{{2}}={float(Q['bray_R2_microhabitat']):.3f}$ for microhabitat", f"$R^{{2}}={float(Q['bray_R2_site']):.3f}$ for site",
+         f"$R^{{2}}={min(top):.2f}$--${max(top):.2f}$", f"(up to ${mx(PH['Bipolaricaulota']):.1f}\\%$ of reads)", f"Zixibacteria (${mx(PH['Zixibacteria']):.1f}\\%$)",
+         f"Desulfobacterota (${mx(PH['Desulfobacterota']):.1f}\\%$)", f"\\textit{{Halothiobacillus}} (${mx(GE['Halothiobacillus']):.1f}\\%$)",
+         f"${U['all', 'Species']}\\%$ lacked a species-level assignment", f"${U['S60', 'Genus']}\\%$ versus ${U['S59', 'Genus']}\\%$ at genus rank"]
+if [r["variable"] for r in E[:4]] != ["Cl", "Na", "S", "Total_nitrogen"]: bad.append("the four best-fitting chemistry variables changed")
+sup = (ROOT / "sections/supplement.tex").read_text(); met = (ROOT / "sections/02_methods.tex").read_text()
+for r in S5:
+    x = f"\\texttt{{{r['sample']}}} & {r['site'].replace(' ', '~')} & {r['microhabitat']} & {float(r['shannon_ln']):.3f} & {float(r['simpson']):.3f} & {float(r['chao1']):,.2f} & {int(r['asv_richness']):,} & {int(r['nonchimeric_reads']):,}"
+    if x not in sup: bad.append(f"Table S5 lacks: {x}")
+lo, hi = min(int(r["nonchimeric_reads"]) for r in S5), max(int(r["nonchimeric_reads"]) for r in S5)
+for x in (f"${lo:,}$".replace(",", "{,}"), f"${hi:,}$".replace(",", "{,}")):
+    if x not in met: bad.append(f"Methods lack: {x}")
 bad += [f"manuscript lacks: {x}" for x in need if x not in tex]
 print("\n".join(bad) if bad else f"part D: {len(need)} manuscript statements match the regenerated tables")
 sys.exit(1 if bad else 0)

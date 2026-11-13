@@ -266,16 +266,13 @@ def process_pptx_and_crop():
         check=True,
     )
 
-    # Map slide number to output basename
+    # Map slide number to output basename. Figs. 2, 4, S3 and S4 are drawn from regenerated tables
+    # (reproduction/D_profiles, reproduction/E_bgc), not from the slides.
     slide_map = {
         1: "figS1_workflow",
         2: "fig1_environment",
         3: "figS2_chemistry",
-        4: "figS3_alphadiv_unifrac",
-        5: "fig2_cultivation",
-        6: "figS4_sample_venn",
         7: "fig3_phylogenomics",
-        8: "fig4_bgc",
         9: "figS7_bgc_fine",
         10: "figS8a_subsystem_pcoa",
         11: "fig5_subsystems",

@@ -9,7 +9,8 @@ Reads:
   - provenance/review-loop/05-revision-round2/reproduction/diagnostic-tests.tsv
   - analyses-ibex/09_metabolic_complementarity/results/focal_s60_DoL_genera_detailed.tsv
   - reproduction/F_structure/results/table_s14.tsv
-  - analyses-ibex/11_darkmatter_context/stage4_ranked_families_annotated.tsv
+  - reproduction/G_candidate_families/results/recurring_families.tsv
+  - reproduction/D_profiles/results/table_s5.tsv
 
 Fixes applied deterministically:
   1. Updates 'Supplementary table list' index sheet with all 15 supplementary tables (S1-S15).
@@ -20,7 +21,7 @@ Fixes applied deterministically:
      and adds the CheckM2 v1.1.0 catalogue scores to Tables S7 and S8.
   5. Creates Table S13 with the community MRO summary and directed SMETANA cross-feeding network edges.
   6. Creates Table S14 with the dual sequence-structure annotation counts, length QC metrics, and
-     the 57 recurring unannotated isolate protein families (15 gap-linked within <=10 genes).
+     the recurring isolate protein families that match novel metagenome protein families.
   7. Creates Table S15 with the track-level RAK-PR reconciliation and the complete 124-isolate
      ENA / RAK-PR species-cluster crosswalk.
 """
@@ -79,7 +80,7 @@ def build_workbook(out_path: Path = OUT_XLSX) -> None:
         ("Table S11", "Gene-centric comparison of BV-BRC subsystem gene loads across Site 59 (n=131) and Site 60 (n=80)"),
         ("Table S12", "Phylogenetic dispersion (Fritz-Purvis D), ordinary GLM, class-adjusted GLM, and phyloglm results across 12 ecological traits (seeded run; model-derived traits on 210 genomes)"),
         ("Table S13", "Community metabolic resource overlap (MRO) and directed SMETANA cross-feeding network (score >= 0.10) in the Site 60 oasis consortium"),
-        ("Table S14", "Dual sequence and structure annotation counts, representative ORF length distributions, and recurring unannotated isolate protein families (NPFs) linked to metabolic pathway gaps"),
+        ("Table S14", "Dual sequence and structure annotation counts, representative ORF length distributions, and recurring isolate protein families matching novel metagenome protein families (NPFs)"),
         ("Table S15", "Track-level and isolate-level reconciliation between the 211-genome aquatic catalog and the 722-genome Rub' al-Khali Pangenome Reference (RAK-PR, PRJEB111735)"),
     ]
     ws_idx.cell(2, 1, "Sheet").font = Font(bold=True)
@@ -192,6 +193,17 @@ def build_workbook(out_path: Path = OUT_XLSX) -> None:
         r_cursor += 1
 
     # 6. Create Table S14 (Dual sequence-structure annotation & dark-matter genomic context)
+    # Table S5: alpha diversity and read counts regenerated in reproduction/D_profiles
+    with open(ROOT / "reproduction/D_profiles/results/table_s5.tsv") as fh:
+        s5 = {r["sample"]: r for r in csv.DictReader(fh, delimiter="\t")}
+    ws_s5 = wb["Table S5"]; s5_done = 0
+    for row in ws_s5.iter_rows(min_row=4):
+        r = s5.get(str(row[0].value).strip()) if row[0].value else None
+        if r:
+            for c, key in zip(row[3:8], ("shannon_ln", "simpson", "chao1", "asv_richness", "nonchimeric_reads")):
+                c.value = float(r[key]) if "." in r[key] else int(r[key])
+            s5_done += 1
+    assert s5_done == 8, s5_done
     if "Table S14" in wb.sheetnames:
         del wb["Table S14"]
     ws_s14 = wb.create_sheet("Table S14")
@@ -218,8 +230,9 @@ def build_workbook(out_path: Path = OUT_XLSX) -> None:
         for j, v in enumerate(r, start=1):
             ws_s14.cell(i, j, v)
 
-    ws_s14.cell(14, 1, "Part B. Recurring unannotated isolate protein families (NPFs in >=3 genomes, n=57; 15 co-localized within <=10 genes of GSMM pathway gaps)").font = Font(bold=True)
-    dm_rows = read_tsv(ROOT / "analyses-ibex" / "11_darkmatter_context" / "stage4_ranked_families_annotated.tsv")
+    dm_rows = read_tsv(ROOT / "reproduction" / "G_candidate_families" / "results" / "recurring_families.tsv")
+    dm_linked = sum(r["linked_theme"] != "none" for r in dm_rows)
+    ws_s14.cell(14, 1, f"Part B. Recurring isolate protein families matching novel metagenome protein families (NPFs in >=3 genomes, n={len(dm_rows)}; {dm_linked} with a member within <=10 genes of a gene of a model-gap pathway theme)").font = Font(bold=True)
     dm_headers = list(dm_rows[0].keys())
     for j, h in enumerate(dm_headers, start=1):
         ws_s14.cell(15, j, h).font = Font(bold=True)

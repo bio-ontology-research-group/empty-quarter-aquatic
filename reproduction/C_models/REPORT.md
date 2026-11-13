@@ -42,7 +42,7 @@ command. The models shipped with the package were built on 2026-06-16.
 - Nitrogenase flux in 0 of 130 and 3 of 80 models, the same three genomes; 134 homology hits.
 - Oxidative sulfur flux in 15 of 130 and 19 of 80 models; Sox hits 46.2% and 41.2%; 7 of 11 PF02788
   genomes with Sox reactions; sulfoquinovose and DMSP gene content with zero flux.
-- Dark-matter linkage: 57, 15 and 11 families.
+- Candidate-family linkage: re-executed from the package assemblies in `reproduction/G_candidate_families`.
 - The focal Site 60 community (7 *Allorhizobium*, 2 *Hydrogenophaga*, 1 *Rubrivivax*) and the L-proline,
   ferrous iron, heme and L-cysteine donations stated in the manuscript.
 

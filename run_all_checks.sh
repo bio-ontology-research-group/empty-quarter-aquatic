@@ -52,7 +52,7 @@ for part in A_genomes B_comparative C_models; do
   (cd "reproduction/$part" && python3 check_reproduction.py > /dev/null)
   echo "reproduction/$part: every difference from the manuscript is listed with its cause."
 done
-for part in D_profiles E_bgc F_structure; do
+for part in D_profiles E_bgc F_structure G_candidate_families; do
   (cd "reproduction/$part" && python3 check_reproduction.py > /dev/null)
   echo "reproduction/$part: the manuscript states the regenerated values."
 done
