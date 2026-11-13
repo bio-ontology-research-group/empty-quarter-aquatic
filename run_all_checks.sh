@@ -29,8 +29,6 @@ assert abs(float(t4['coef']) - 1.39760794704753) < 1e-6 and abs(float(t4['p']) -
 assert abs(float(rows['ectoine']['class_p']) - 9.1257714435052e-06) < 1e-12
 assert len(list(csv.DictReader(open('analyses-ibex/05_strain_pangenome/ALL_function_summary.tsv'), delimiter='\t'))) > 0
 assert len(list(csv.DictReader(open('analyses-ibex/09_metabolic_complementarity/results/focal_s60_DoL_genera_detailed.tsv'), delimiter='\t'))) > 0
-qc = json.loads(Path('provenance/review-loop/07-revision-round3/structural-qc/summary.json').read_text())
-assert qc['mapping_checks']['iso']['target_rows'] == 105064 and qc['mapping_checks']['mag']['target_rows'] == 337
 # Replicon contigs against the RAK-PR assemblies of the same isolates.
 paf = lambda n: [l.split('\t') for l in open(f'analyses-ibex/14_rakpr_concordance/replicon/{n}')]
 a = paf('MR60-28_contig_1_vs_rakpr.paf'); assert len(a) == 1 and a[0][9] == a[0][10] == '233977'
@@ -53,5 +51,9 @@ echo "=== [7/7] Re-executed analyses (reproduction/) agree with the recorded com
 for part in A_genomes B_comparative C_models; do
   (cd "reproduction/$part" && python3 check_reproduction.py > /dev/null)
   echo "reproduction/$part: every difference from the manuscript is listed with its cause."
+done
+for part in D_profiles E_bgc F_structure; do
+  (cd "reproduction/$part" && python3 check_reproduction.py > /dev/null)
+  echo "reproduction/$part: the manuscript states the regenerated values."
 done
 echo "=== ALL CHECKS PASSED ==="

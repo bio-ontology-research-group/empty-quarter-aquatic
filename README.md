@@ -91,9 +91,21 @@ cause of every difference, the scripts, the tool versions and the result tables.
 | `C_models` | metabolic models, flux tests, SMETANA, structural annotation | 102 | 62 of the 99 compared on the shipped models |
 
 The `manuscript_value` column records the text as it stood before the re-execution; the manuscript in
-this package reports the values supported by the re-runs. Inputs that are absent from the package
-and were therefore not re-run are listed in each report: the taxonomic profiles behind Table 2 and
-Fig. 2, the biosynthetic gene cluster families, BV-BRC annotations and CheckM v1.
+this package reports the values supported by the re-runs.
+
+Three analyses whose input tables had not been archived were run again from the reads and genomes on
+2026-11-12/13 on KAUST Shaheen III. The manuscript reports the values of these runs, and each part has
+a `REPORT.md`, its scripts, its result tables and a `check_reproduction.py` that compares the manuscript
+text with the tables.
+
+| Part | Analyses | Manuscript items |
+|---|---|---|
+| `D_profiles` | Kraken 2/Bracken profiles of the enrichment metagenomes, nf-core/ampliseq on the 16S amplicons, genus inventories, PERMANOVA | Table 2, Fig. 2, Fig. S4 |
+| `E_bgc` | antiSMASH regions, BiG-SCAPE gene cluster families | Fig. 4 and the GCF counts |
+| `F_structure` | MMseqs2 protein families, Swiss-Prot search, ProstT5/Foldseek search against AFDB50 | Text S2, Table S14, Fig. S10 |
+
+BV-BRC annotations and CheckM v1 were not re-run. The metagenome and amplicon reads are not part of the
+package; the scripts read them from the locations set in `reproduction/env.example.sh`.
 
 ## Running the checks
 

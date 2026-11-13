@@ -57,8 +57,10 @@ q={};minimum=1.0
 for i in range(len(p)-1,-1,-1):
  minimum=min(minimum,p[i][0]*len(p)/(i+1));q[p[i][1]]=minimum
 assert math.isclose(q['t4ss_conj'],.131)
-assert 255763-93855-337+31==161602
-assert 243591-140286-157024+114134==60415
+_s14={(r['set'],r['quantity']):r['value'] for r in csv.DictReader(open(ROOT/'reproduction/F_structure/results/summary.tsv'),delimiter='\t')}
+for _s in ('WGS','MAG'):
+ assert sum(int(_s14[_s,c]) for c in ('both','sequence_only','structure_only','neither'))==int(_s14[_s,'representatives'])
+ assert int(_s14[_s,'both'])+int(_s14[_s,'sequence_only'])==int(_s14[_s,'swissprot_matched']) and int(_s14[_s,'both'])+int(_s14[_s,'structure_only'])==int(_s14[_s,'afdb50_matched'])
 # Figure extraction is byte-for-byte. If the untracked source is absent, hashes still verify the extracted artifacts.
 manifest=json.loads((ROOT/'provenance/figure-manifest.json').read_text())
 expected=['scheme:1','fig:1','fig:S1','fig:S2','fig:S3','fig:2','fig:3','fig:4','fig:S5','fig:S6','fig:5','fig:6','fig:S7','fig:7','fig:8']

@@ -1,0 +1,769 @@
+gcf	category	regions	partition
+7	Terpene	3	shared
+8	Terpene	2	shared
+10	PKS	3	shared
+12	RiPP	1	S59
+13	Terpene	6	shared
+14	Metallophore	2	shared
+15	Multi-BGC region	1	S59
+16	NRPS	1	S59
+17	RiPP	1	S60
+18	NRPS	1	S60
+22	NRPS	1	S60
+23	Betalactone	4	S60
+24	RiPP	1	S60
+25	RiPP	1	S60
+28	Multi-BGC region	1	S60
+29	RiPP	1	S60
+30	RiPP	1	S60
+31	Betalactone	10	S59
+38	Betalactone	3	S59
+39	Terpene	3	S59
+55	NRPS	6	shared
+59	RiPP	8	S59
+60	Betalactone	1	S59
+62	Ectoine	12	S59
+63	Metallophore	5	S59
+68	Multi-BGC region	3	S59
+69	Multi-BGC region	1	S59
+72	PKS	3	S59
+73	Terpene	3	S59
+75	RiPP	1	S60
+76	RiPP	1	S60
+77	Multi-BGC region	1	S60
+78	Metallophore	1	S60
+79	NRPS	1	S60
+80	Signalling & Cofactor	1	S60
+81	NRPS	1	S60
+82	Terpene	1	S60
+83	Terpene	1	S60
+84	Signalling & Cofactor	1	S60
+85	Terpene	3	shared
+86	RiPP	1	S60
+87	Ectoine	1	S60
+88	NRPS	1	S60
+93	Metallophore	4	S59
+95	PKS	4	S59
+101	Terpene	1	S60
+102	PKS	3	shared
+104	Metallophore	1	S59
+105	Signalling & Cofactor	1	S59
+106	Terpene	1	S59
+107	Terpene	1	S59
+108	Hybrid	1	S59
+109	Terpene	4	shared
+110	PKS	1	S59
+112	RiPP	1	S59
+113	Ectoine	1	S59
+114	Ectoine	1	S59
+116	PKS	1	S59
+117	RiPP	1	S59
+118	PKS	1	S60
+119	Terpene	1	S60
+120	Terpene	1	S60
+122	RiPP	1	S59
+123	Metallophore	1	S59
+125	PKS	1	S59
+126	Terpene	2	S59
+127	Terpene	3	S59
+134	Hybrid	3	S59
+135	Terpene	1	S59
+136	Hybrid	1	S59
+137	RiPP	1	S59
+139	RiPP	1	S59
+141	PKS	1	S59
+143	PKS	1	S59
+144	Ectoine	1	S60
+145	Multi-BGC region	1	S60
+146	Other	1	S60
+150	Hybrid	1	S60
+151	Metallophore	1	S60
+152	RiPP	1	S60
+153	Multi-BGC region	1	S60
+154	NRPS	1	S60
+155	Other	1	S60
+157	Terpene	1	S60
+158	Multi-BGC region	1	S60
+159	Signalling & Cofactor	1	S60
+160	NRPS	1	S60
+162	Terpene	1	S60
+163	Ectoine	1	S60
+164	Other	1	S60
+165	Terpene	1	S60
+166	RiPP	1	S60
+168	Terpene	2	S59
+180	Terpene	1	S59
+181	Terpene	1	S59
+182	PKS	1	S59
+184	RiPP	7	S59
+185	Terpene	10	S59
+186	RiPP	1	S60
+188	PKS	6	shared
+190	Betalactone	1	S60
+191	Metallophore	1	S60
+198	PKS	1	S59
+199	Terpene	1	S59
+200	Multi-BGC region	1	S59
+204	RiPP	1	S59
+206	Metallophore	1	S59
+207	Multi-BGC region	1	S59
+212	PKS	1	S59
+214	RiPP	7	shared
+222	Terpene	1	S60
+224	Multi-BGC region	2	S59
+225	RiPP	2	S59
+226	Signalling & Cofactor	2	S59
+227	Metallophore	2	S59
+228	PKS	2	S59
+230	RiPP	1	S60
+235	Terpene	1	S60
+240	RiPP	2	S59
+242	PKS	2	S59
+243	Ectoine	3	S59
+246	Multi-BGC region	3	S59
+247	Terpene	3	S59
+249	Terpene	1	S60
+250	RiPP	1	S60
+251	NRPS	1	S60
+252	Hybrid	1	S60
+253	PKS	1	S60
+254	Terpene	1	S60
+255	RiPP	1	S60
+256	Multi-BGC region	1	S60
+257	RiPP	1	S60
+258	Signalling & Cofactor	1	S60
+259	Metallophore	1	S60
+260	RiPP	1	S60
+262	Metallophore	3	shared
+263	RiPP	3	shared
+265	RiPP	3	shared
+279	RiPP	3	shared
+280	AA-derived	2	S59
+286	Terpene	2	S59
+287	Betalactone	11	S59
+303	Multi-BGC region	4	S60
+304	Terpene	1	S59
+305	Terpene	1	S59
+306	Terpene	1	S59
+307	Terpene	1	S59
+308	Terpene	1	S59
+309	PKS	1	S59
+320	Terpene	2	S60
+321	Multi-BGC region	2	S60
+322	Terpene	1	S59
+323	Betalactone	1	S59
+326	AA-derived	3	S59
+330	Hybrid	2	S59
+331	Betalactone	2	S60
+336	RiPP	2	S60
+337	RiPP	2	S60
+338	RiPP	2	S60
+340	Terpene	1	S59
+341	RiPP	1	S59
+342	Signalling & Cofactor	1	S59
+343	RiPP	1	S59
+345	Terpene	1	S59
+346	RiPP	1	S59
+347	Metallophore	1	S59
+350	PKS	1	S59
+351	Terpene	1	S59
+352	NRPS	1	S59
+353	Signalling & Cofactor	1	S59
+358	Signalling & Cofactor	4	S59
+362	PKS	2	S59
+366	RiPP	1	S59
+367	Metallophore	1	S59
+368	NRPS	1	S59
+369	Multi-BGC region	1	S59
+370	Metallophore	1	S59
+371	Signalling & Cofactor	1	S59
+372	Terpene	1	S59
+373	RiPP	1	S59
+374	RiPP	1	S59
+375	Signalling & Cofactor	1	S59
+376	RiPP	1	S59
+377	PKS	1	S59
+378	Ectoine	2	S59
+382	Terpene	9	S59
+383	Signalling & Cofactor	9	S59
+390	Betalactone	4	shared
+391	Terpene	4	shared
+397	Other	4	shared
+398	Multi-BGC region	4	shared
+399	RiPP	3	shared
+409	Multi-BGC region	5	shared
+410	RiPP	2	S59
+411	Metallophore	6	shared
+412	RiPP	6	shared
+413	NRPS	6	shared
+415	RiPP	1	S59
+416	RiPP	1	S59
+417	Metallophore	2	S59
+421	Terpene	1	S59
+422	RiPP	1	S59
+435	NRPS	7	S59
+436	RiPP	2	S59
+442	Terpene	14	shared
+443	NRPS	12	shared
+444	Hybrid	7	shared
+447	PKS	1	S59
+449	Hybrid	1	S59
+457	PKS	1	S59
+458	Signalling & Cofactor	2	shared
+461	RiPP	1	S59
+462	AA-derived	1	S59
+463	NRPS	1	S59
+464	NRPS	1	S59
+465	AA-derived	1	S59
+466	Betalactone	1	S59
+467	Metallophore	1	S59
+469	PKS	1	S59
+471	RiPP	1	S59
+472	Multi-BGC region	1	S59
+473	RiPP	1	S59
+474	Multi-BGC region	1	S59
+475	Signalling & Cofactor	1	S59
+476	Metallophore	1	S59
+477	PKS	1	S59
+478	RiPP	3	S59
+479	Multi-BGC region	3	S59
+485	RiPP	3	S59
+487	RiPP	1	S59
+488	NRPS	2	S59
+489	RiPP	2	S59
+491	Hybrid	2	S59
+503	Terpene	4	S59
+505	Terpene	20	shared
+507	Signalling & Cofactor	1	S59
+508	Multi-BGC region	1	S60
+509	Terpene	15	shared
+510	PKS	4	shared
+513	Multi-BGC region	4	shared
+522	RiPP	1	S59
+529	NRPS	1	S60
+533	Metallophore	1	S59
+534	Terpene	1	S59
+536	Terpene	1	S59
+537	PKS	1	S59
+539	Ectoine	1	S59
+540	Multi-BGC region	1	S59
+541	NRPS	1	S59
+542	Terpene	1	S59
+543	Metallophore	1	S59
+544	Metallophore	1	S59
+545	Terpene	1	S59
+546	PKS	1	S59
+548	RiPP	1	S59
+550	RiPP	1	S59
+551	RiPP	1	S59
+559	RiPP	4	S60
+563	RiPP	1	S60
+564	Terpene	4	S60
+571	RiPP	7	shared
+573	RiPP	2	S59
+574	NRPS	1	S59
+575	NRPS	3	S59
+591	NRPS	4	shared
+598	RiPP	4	shared
+599	Betalactone	4	shared
+601	NRPS	1	S59
+602	PKS	1	S59
+603	Terpene	1	S59
+604	RiPP	1	S59
+605	PKS	1	S59
+606	Metallophore	1	S59
+607	NRPS	1	S59
+608	RiPP	1	S59
+609	RiPP	1	S59
+610	RiPP	1	S59
+611	RiPP	1	S59
+612	NRPS	1	S59
+613	RiPP	3	S59
+615	RiPP	3	S59
+617	RiPP	1	S59
+618	RiPP	1	S59
+619	Terpene	1	S59
+620	Multi-BGC region	1	S59
+621	NRPS	1	S59
+622	RiPP	1	S59
+624	RiPP	1	S59
+625	Hybrid	1	S59
+626	Metallophore	1	S59
+627	Metallophore	1	S59
+628	Terpene	1	S59
+629	Terpene	1	S59
+630	Betalactone	1	S59
+631	PKS	1	S59
+633	RiPP	1	S59
+638	RiPP	9	S59
+639	RiPP	9	S59
+671	PKS	1	S59
+672	Betalactone	1	S59
+673	Ectoine	1	S59
+677	RiPP	3	S59
+678	RiPP	4	S59
+679	Metallophore	4	S59
+685	RiPP	1	S59
+693	Terpene	5	S59
+694	Multi-BGC region	1	S59
+695	RiPP	1	S59
+696	Betalactone	2	S59
+697	Betalactone	1	S59
+698	Ectoine	1	S59
+702	PKS	9	S59
+703	Ectoine	9	S59
+720	Metallophore	3	S59
+722	PKS	1	S59
+723	Hybrid	1	S59
+724	Terpene	1	S59
+732	Multi-BGC region	1	S59
+733	RiPP	1	S59
+734	RiPP	1	S59
+735	Multi-BGC region	1	S59
+736	RiPP	1	S59
+737	Multi-BGC region	1	S59
+738	Terpene	1	S59
+739	Ectoine	1	S59
+740	RiPP	1	S59
+741	RiPP	1	S59
+742	Terpene	1	S59
+743	PKS	1	S59
+744	Terpene	1	S59
+745	RiPP	1	S59
+746	PKS	1	S59
+747	RiPP	1	S59
+748	NRPS	1	S59
+761	Terpene	1	S59
+762	Hybrid	1	S59
+763	Multi-BGC region	1	S59
+764	Terpene	1	S59
+765	RiPP	1	S59
+766	AA-derived	1	S59
+767	PKS	1	S59
+787	Ectoine	10	shared
+788	Betalactone	8	S59
+789	Multi-BGC region	8	S59
+790	RiPP	8	S59
+791	RiPP	8	S59
+792	Terpene	8	S59
+799	Metallophore	10	S59
+801	PKS	1	S60
+802	NRPS	2	S60
+803	RiPP	1	S60
+808	Betalactone	1	S60
+809	RiPP	1	S60
+810	Multi-BGC region	1	S60
+811	Multi-BGC region	1	S60
+823	PKS	3	S60
+827	Terpene	4	S60
+828	Betalactone	4	S60
+829	Signalling & Cofactor	3	S60
+831	Ectoine	8	S59
+832	Multi-BGC region	1	S59
+833	RiPP	1	S59
+835	NRPS	2	S60
+836	PKS	2	S60
+840	Multi-BGC region	2	S60
+848	RiPP	2	shared
+857	Other	2	S60
+858	Terpene	2	S60
+859	AA-derived	2	S60
+861	PKS	14	shared
+873	Terpene	2	S59
+874	Metallophore	2	S59
+875	Metallophore	2	S59
+876	Multi-BGC region	1	S59
+877	PKS	2	S59
+879	RiPP	1	S59
+880	RiPP	1	S59
+885	Multi-BGC region	7	shared
+886	Terpene	16	shared
+888	Terpene	22	shared
+889	Multi-BGC region	17	shared
+891	RiPP	10	shared
+892	Other	8	shared
+894	RiPP	5	shared
+895	Multi-BGC region	6	shared
+906	AA-derived	1	S60
+907	Multi-BGC region	1	S60
+908	Terpene	1	S60
+922	RiPP	4	shared
+937	RiPP	2	S60
+948	Multi-BGC region	3	S60
+956	PKS	6	S60
+959	Signalling & Cofactor	4	S60
+971	RiPP	2	S59
+977	Terpene	5	shared
+981	Terpene	6	shared
+983	PKS	3	shared
+988	Multi-BGC region	1	S59
+990	RiPP	4	S59
+991	Terpene	12	S59
+993	RiPP	1	S59
+1000	RiPP	1	S59
+1011	PKS	3	S59
+1012	Terpene	5	S59
+1015	RiPP	3	S59
+1306	NRPS	5	shared
+1641	Terpene	1	S60
+1822	Ectoine	3	shared
+1842	Other	1	S60
+2126	Other	4	S59
+2294	PKS	1	S59
+2361	Metallophore	1	S60
+2364	Terpene	1	S60
+2393	Multi-BGC region	1	S60
+2415	Multi-BGC region	1	S60
+2941	NRPS	5	shared
+3512	Ectoine	1	S59
+3513	RiPP	1	S59
+3514	Betalactone	1	S59
+3515	Terpene	1	S59
+3520	PKS	2	S59
+3523	AA-derived	2	S59
+3527	RiPP	1	S60
+3528	NRPS	1	S60
+3529	Signalling & Cofactor	1	S60
+3530	RiPP	1	S60
+3531	Terpene	1	S60
+3532	Terpene	2	S60
+3533	NRPS	1	S60
+3534	Multi-BGC region	1	S60
+3535	Terpene	1	S60
+3536	AA-derived	1	S60
+3542	Betalactone	3	S60
+3543	RiPP	3	S60
+3548	AA-derived	1	S60
+3549	Terpene	1	S60
+3550	Signalling & Cofactor	1	S60
+3551	Signalling & Cofactor	1	S60
+3552	Terpene	1	S60
+3553	Hybrid	1	S60
+3554	Terpene	1	S60
+3560	RiPP	2	S59
+3561	Ectoine	2	S59
+3562	RiPP	2	S59
+3563	Metallophore	2	S59
+3564	Terpene	2	S59
+3565	PKS	2	S59
+3566	Ectoine	2	S59
+3568	Betalactone	1	S59
+3569	NRPS	2	S59
+3570	RiPP	1	S59
+3571	PKS	2	S59
+3572	RiPP	1	S59
+3573	Multi-BGC region	1	S59
+3574	Ectoine	1	S59
+3575	RiPP	1	S59
+3576	Ectoine	1	S59
+3577	Terpene	1	S59
+3578	Terpene	2	S59
+3579	Terpene	1	S59
+3581	Betalactone	1	S59
+3582	RiPP	1	S59
+3583	Ectoine	1	S59
+3584	Terpene	1	S59
+3585	NRPS	1	S59
+3595	Metallophore	1	S59
+3596	Metallophore	1	S59
+3597	RiPP	1	S59
+3598	Terpene	1	S59
+3599	Betalactone	1	S59
+3600	PKS	1	S59
+3601	Ectoine	1	S59
+3602	Terpene	1	S59
+3604	PKS	1	S59
+3606	PKS	1	S59
+3607	RiPP	1	S59
+3608	PKS	1	S59
+3609	PKS	1	S59
+3610	Ectoine	1	S59
+3611	AA-derived	1	S59
+3612	Multi-BGC region	1	S59
+3613	Metallophore	1	S59
+3614	Terpene	1	S59
+3615	RiPP	1	S59
+3616	PKS	2	S59
+3617	NRPS	1	S59
+3618	PKS	1	S59
+3620	Terpene	2	S59
+3623	Terpene	4	S59
+3624	RiPP	2	S59
+3625	AA-derived	2	S59
+3635	Terpene	8	S59
+3636	Betalactone	1	S60
+3638	Terpene	1	S60
+3639	Hybrid	1	S60
+3640	Signalling & Cofactor	1	S60
+3641	RiPP	1	S60
+3642	Signalling & Cofactor	1	S60
+3643	Signalling & Cofactor	1	S60
+3644	RiPP	2	S60
+3646	Signalling & Cofactor	2	S60
+3647	Signalling & Cofactor	1	S60
+3648	Betalactone	1	S60
+3649	Terpene	2	S60
+3651	Multi-BGC region	2	S60
+3654	Signalling & Cofactor	2	S60
+3655	Betalactone	1	S60
+3656	Terpene	2	S60
+3657	Signalling & Cofactor	2	S60
+3658	RiPP	1	S60
+3659	Terpene	1	S60
+3660	AA-derived	1	S60
+3661	Terpene	1	S60
+3662	RiPP	1	S60
+3663	Terpene	1	S60
+3665	RiPP	1	S60
+3668	RiPP	2	S60
+3671	Metallophore	4	S60
+3673	RiPP	1	S60
+3674	RiPP	1	S60
+3675	RiPP	1	S60
+3677	RiPP	2	S60
+3678	RiPP	1	S60
+3679	Terpene	1	S60
+3680	Signalling & Cofactor	2	S59
+3681	RiPP	2	S59
+3682	Multi-BGC region	2	S59
+3683	Ectoine	1	S59
+3684	RiPP	1	S59
+3687	Betalactone	1	S59
+3688	Multi-BGC region	1	S59
+3689	Ectoine	1	S59
+3691	Ectoine	1	S59
+3695	NRPS	1	S60
+3696	Terpene	1	S60
+3697	PKS	1	S60
+3698	Signalling & Cofactor	1	S60
+3699	Signalling & Cofactor	1	S60
+3700	Terpene	1	S60
+3701	AA-derived	1	S60
+3702	AA-derived	1	S60
+3703	PKS	1	S60
+3704	Terpene	1	S60
+3705	RiPP	1	S60
+3706	Terpene	1	S60
+3707	RiPP	1	S60
+3708	RiPP	1	S60
+3709	Signalling & Cofactor	1	S60
+3710	Terpene	1	S60
+3711	Multi-BGC region	1	S60
+3712	RiPP	1	S60
+3720	Metallophore	2	S59
+3721	Signalling & Cofactor	2	S59
+3722	PKS	2	S59
+3724	Terpene	1	S59
+3737	Terpene	2	S59
+3738	PKS	2	S59
+3739	Terpene	1	S59
+3740	Terpene	2	S59
+3741	Terpene	3	shared
+3743	PKS	1	S60
+3744	RiPP	3	shared
+3745	AA-derived	2	S60
+3746	NRPS	2	S60
+3747	RiPP	1	S60
+3748	NRPS	1	S60
+3749	Terpene	1	S60
+3750	PKS	1	S60
+3751	Terpene	1	S60
+3752	PKS	1	S60
+3753	PKS	1	S60
+3754	Terpene	1	S60
+3755	Terpene	1	S60
+3756	Terpene	1	S60
+3757	RiPP	1	S60
+3758	NRPS	1	S60
+3759	Terpene	1	S60
+3760	Terpene	1	S60
+3761	PKS	1	S60
+3762	Terpene	1	S60
+3764	RiPP	2	S60
+3768	PKS	2	S60
+3771	Ectoine	6	S60
+3774	Metallophore	4	S60
+3775	RiPP	4	S60
+3779	Signalling & Cofactor	4	S60
+3781	Terpene	1	S59
+3782	RiPP	1	S59
+3783	Betalactone	1	S59
+3784	Terpene	1	S59
+3785	RiPP	1	S59
+3786	Terpene	1	S59
+3787	Hybrid	1	S59
+3788	Signalling & Cofactor	1	S59
+3789	Terpene	1	S59
+3790	Terpene	2	S59
+3792	Terpene	1	S59
+3793	Terpene	1	S59
+3794	Metallophore	1	S59
+3795	Terpene	1	S59
+3796	PKS	1	S59
+3797	Terpene	1	S59
+3798	NRPS	1	S59
+3799	Terpene	1	S59
+3800	Terpene	1	S59
+3801	RiPP	1	S59
+3802	PKS	1	S59
+3803	RiPP	1	S59
+3804	Terpene	1	S59
+3805	RiPP	1	S59
+3806	PKS	1	S59
+3808	PKS	2	S59
+3809	Betalactone	1	S59
+3810	PKS	1	S59
+3811	Ectoine	1	S59
+3813	RiPP	1	S59
+3814	Terpene	1	S59
+3816	PKS	2	S59
+3817	Terpene	1	S59
+3820	Terpene	1	S59
+3821	Ectoine	1	S59
+3823	PKS	1	S59
+3824	Betalactone	1	S59
+3825	Terpene	1	S59
+3826	Multi-BGC region	7	shared
+3827	Terpene	1	S59
+3828	PKS	1	S59
+3829	Terpene	1	S59
+3834	Ectoine	1	S59
+3835	Terpene	1	S59
+3836	Terpene	1	S59
+3837	Terpene	10	S60
+3838	RiPP	6	S60
+3839	RiPP	4	S60
+3842	Multi-BGC region	1	S60
+3847	Multi-BGC region	4	S60
+3851	PKS	3	S60
+3852	RiPP	3	S60
+3853	Terpene	3	S60
+3854	AA-derived	3	S60
+3855	AA-derived	3	S60
+3859	PKS	1	S60
+3862	PKS	4	S60
+3863	Multi-BGC region	4	S60
+3868	NRPS	1	S60
+3869	Terpene	1	S60
+3870	RiPP	1	S60
+3871	RiPP	1	S60
+3872	Terpene	1	S60
+3873	Terpene	1	S60
+3874	PKS	1	S60
+3875	Signalling & Cofactor	2	S60
+3878	Signalling & Cofactor	3	shared
+3881	Terpene	2	S60
+3882	Terpene	1	S60
+3883	NRPS	1	S60
+3885	NRPS	1	S60
+3886	Signalling & Cofactor	4	S60
+3887	RiPP	4	S60
+3889	RiPP	2	S60
+3896	Terpene	1	S60
+3897	Signalling & Cofactor	1	S60
+3898	Multi-BGC region	2	S60
+3901	RiPP	2	S60
+3902	Terpene	6	S60
+3903	PKS	2	S60
+3904	Ectoine	1	S60
+3905	Signalling & Cofactor	1	S60
+3906	Signalling & Cofactor	1	S60
+3907	Terpene	1	S60
+3908	Ectoine	1	S60
+3909	Terpene	1	S60
+3910	RiPP	1	S60
+3911	Terpene	3	S60
+3919	RiPP	3	S60
+3920	Terpene	1	S59
+3921	Terpene	1	S59
+3922	NRPS	1	S59
+3923	PKS	1	S59
+3924	Signalling & Cofactor	1	S59
+3925	RiPP	1	S59
+3926	RiPP	1	S59
+3927	Terpene	1	S59
+3929	AA-derived	1	S59
+3930	Terpene	1	S59
+3932	Betalactone	1	S59
+3934	Terpene	3	shared
+3935	PKS	4	S59
+3938	RiPP	2	S59
+3941	Metallophore	2	S59
+3943	Signalling & Cofactor	4	S59
+3948	RiPP	1	S59
+3949	Signalling & Cofactor	1	S59
+3950	Terpene	1	S59
+3951	Ectoine	1	S59
+3952	RiPP	1	S60
+3953	Multi-BGC region	1	S60
+3954	RiPP	1	S60
+3955	AA-derived	1	S60
+3956	Terpene	1	S60
+3957	NRPS	1	S60
+3958	NRPS	1	S60
+3959	AA-derived	1	S60
+3960	Terpene	1	S60
+3961	Multi-BGC region	1	S60
+3962	NRPS	1	S60
+3963	NRPS	1	S60
+3964	Multi-BGC region	1	S60
+3965	PKS	1	S60
+3966	RiPP	1	S60
+3967	AA-derived	1	S60
+3968	Terpene	1	S60
+3969	Terpene	1	S60
+3970	Terpene	1	S60
+3971	RiPP	1	S60
+3972	Terpene	2	S60
+3973	Terpene	1	S60
+3974	RiPP	1	S60
+3975	RiPP	1	S60
+3976	Terpene	1	S60
+3977	Signalling & Cofactor	2	S60
+3978	Terpene	2	S60
+3980	Betalactone	2	S60
+3984	Multi-BGC region	2	S60
+3985	AA-derived	2	S60
+3986	PKS	1	S60
+3987	AA-derived	1	S60
+3988	AA-derived	1	S60
+3989	Terpene	1	S60
+3990	RiPP	1	S60
+3991	PKS	1	S60
+3992	Terpene	1	S60
+3993	AA-derived	1	S60
+3994	Terpene	1	S60
+3995	PKS	1	S60
+3996	Betalactone	1	S60
+3997	Terpene	1	S60
+3998	RiPP	1	S60
+3999	Signalling & Cofactor	1	S60
+4000	RiPP	1	S60
+4001	Ectoine	1	S60
+4002	Terpene	1	S60
+4003	Signalling & Cofactor	1	S60
+4004	Terpene	1	S60
+4005	NRPS	1	S60
+4006	Terpene	1	S60
+4007	PKS	1	S60
+4008	Multi-BGC region	1	S60
+4009	Terpene	1	S60
+4010	RiPP	1	S60
+4011	Signalling & Cofactor	1	S60
+4012	Terpene	1	S60
+4013	PKS	1	S60
+4014	Betalactone	1	S60
+4015	AA-derived	1	S60
+4016	Betalactone	3	shared
+4017	Terpene	1	S60
+4019	Betalactone	1	S60
+4020	Terpene	2	S60
+4024	RiPP	1	S60
+4026	PKS	1	S60
+4027	Signalling & Cofactor	1	S60
+4028	Ectoine	1	S60
+4029	Terpene	1	S60
+4030	RiPP	1	S60
+4031	Signalling & Cofactor	1	S60
+4032	Ectoine	1	S60
+4033	Signalling & Cofactor	1	S60

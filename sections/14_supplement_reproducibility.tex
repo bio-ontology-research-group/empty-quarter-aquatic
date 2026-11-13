@@ -37,14 +37,14 @@ The coverage-aware diagnostic used 211 genomes for sequence-derived traits and 2
 \toprule
 Source & Output subset & Representatives & Median length & Below 100 aa \\
 \midrule
-Isolate & Unmatched & 60,415 & 218 & 13,350 \\
-Isolate & Structure-only match & 42,890 & 275 & 2,966 \\
-MAG & Unmatched & 161,602 & 237 & 23,215 \\
-MAG & Structure-only match & 306 & 199 & 38 \\
+Isolate & Unmatched & 39,973 & 126 & 16,254 \\
+Isolate & Structure-only match & 29,131 & 173 & 4,767 \\
+MAG & Unmatched & 56,668 & 156 & 17,521 \\
+MAG & Structure-only match & 31,757 & 177 & 4,816 \\
 \bottomrule
 \end{tabular}
-\caption{Lengths in archived representative-protein output subsets. Lengths are in amino acids. The header sets are unique within each file and disjoint between unmatched and structure-only subsets.}
+\caption{Lengths of the protein-family representatives without a database match and with a structural match only. Lengths are in amino acids and exclude the stop symbol.}
 \label{tab:structuralqc}
 \end{table}
 
-The structural-hit summary lists 157,024 distinct isolate queries and 337 distinct MAG queries. All structure-only FASTA identifiers occur in the corresponding hit summary, and all unmatched identifiers fall outside it. The exported headers omit Prodigal partial-gene flags. Assessing gene completeness and the cause of the search asymmetry requires the original gene-call annotations, full query sets and prediction execution logs.
+The structural search returned a qualifying AFDB50 match for 128,391 of 247,401 isolate representatives and 124,210 of 255,729 MAG representatives. Each representative belongs to exactly one of the four annotation classes, and the class counts sum to the number of representatives in each catalog. The per-representative table with the Swiss-Prot hit, the AFDB50 hit and the class is part of the reproducibility package.

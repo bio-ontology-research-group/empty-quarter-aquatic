@@ -1,0 +1,39 @@
+set	quantity	value	percent
+WGS	representatives	247401	
+WGS	foldseek_result_chunks	62	
+WGS	swissprot_matched	178297	72.1
+WGS	afdb50_matched	128391	51.9
+WGS	afdb50_distinct_targets	80862	
+WGS	both	99260	40.1
+WGS	both_median_length_aa	261	
+WGS	both_fraction_ge_100aa	93.7	
+WGS	sequence_only	79037	31.9
+WGS	sequence_only_median_length_aa	347	
+WGS	sequence_only_fraction_ge_100aa	95.6	
+WGS	structure_only	29131	11.8
+WGS	structure_only_median_length_aa	173	
+WGS	structure_only_fraction_ge_100aa	83.6	
+WGS	neither	39973	16.2
+WGS	neither_median_length_aa	126	
+WGS	neither_fraction_ge_100aa	59.3	
+WGS	swissprot_unmatched	69104	27.9
+WGS	structure_only_share_of_swissprot_unmatched	42.2	
+MAG	representatives	255729	
+MAG	foldseek_result_chunks	64	
+MAG	swissprot_matched	167304	65.4
+MAG	afdb50_matched	124210	48.6
+MAG	afdb50_distinct_targets	91806	
+MAG	both	92453	36.2
+MAG	both_median_length_aa	259	
+MAG	both_fraction_ge_100aa	93.6	
+MAG	sequence_only	74851	29.3
+MAG	sequence_only_median_length_aa	352	
+MAG	sequence_only_fraction_ge_100aa	96.4	
+MAG	structure_only	31757	12.4
+MAG	structure_only_median_length_aa	177	
+MAG	structure_only_fraction_ge_100aa	84.8	
+MAG	neither	56668	22.2
+MAG	neither_median_length_aa	156	
+MAG	neither_fraction_ge_100aa	69.1	
+MAG	swissprot_unmatched	88425	34.6
+MAG	structure_only_share_of_swissprot_unmatched	35.9	

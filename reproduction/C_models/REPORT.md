@@ -76,14 +76,8 @@ manuscript states this result.
 
 ## Structural annotation
 
-A sample of 1,256 representatives was re-annotated with ProstT5 (Foldseek 10.941cd33) and searched
-against AFDB50 v6 (identity above 0.60, query coverage above 0.80). 165 of 250 isolate structure-only
-representatives, 186 of 250 with both annotations and 250 of 306 MAG structure-only representatives
-again have a passing hit; 187 of 250 isolate and 127 of 200 MAG unannotated representatives again have
-none. The original search parameters are not archived. Further differences: protein lengths in Tables
-S6 and S14 include the stop symbol; the Table S14 summary statistics differ from the archive; the
-structural run used a different genome set; re-clustering gives 247,297 and 255,710 representatives
-(manuscript 243,591 and 255,763).
+The sequence and structure annotation of the protein-family representatives (Table S14, Fig. S10) was
+re-executed in full for both catalogues; see `reproduction/F_structure/REPORT.md`.
 
 ## Not re-run
 

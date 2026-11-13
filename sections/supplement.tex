@@ -9,16 +9,16 @@ Autotrophic carbon fixation, diazotrophy, and inorganic sulfur oxidation were ev
 
 \subsection*{Text S2. Sequence- and structure-based annotation of protein families}
 
-To quantify unannotated coding diversity across the cultivated genomes and test whether structural-alphabet homology matches proteins that lack curated sequence-database hits, we clustered the predicted proteomes of the $124$ isolate assemblies and $87$ enrichment MAGs at $90\%$ sequence identity into $243{,}591$ and $255{,}763$ non-redundant protein-family representatives and queried every representative against curated UniProtKB/Swiss-Prot by sequence homology and, for the isolate catalog, against the much broader AlphaFold~DB (\texttt{AFDB50}) by ProstT5 3Di structural alignment in Foldseek (Fig.~S10a; Table~S14) \citep{ref63,ref64,abdallah2025microbial,ghaly2025ecofolddb}.
+To quantify unannotated coding diversity across the cultivated genomes and test whether structural-alphabet homology matches proteins that lack curated sequence-database hits, we clustered the predicted proteomes of the $124$ isolate assemblies and $87$ enrichment MAGs at $90\%$ sequence identity into $247{,}401$ and $255{,}729$ non-redundant protein-family representatives and queried every representative of both catalogs against curated UniProtKB/Swiss-Prot by sequence homology and against the much broader AlphaFold~DB (\texttt{AFDB50}) by ProstT5 3Di structural alignment in Foldseek (Fig.~S10a; Table~S14) \citep{ref63,ref64,abdallah2025microbial,ghaly2025ecofolddb}.
 
 
-In the isolate catalog ($243{,}591$ families), sequence searches against UniProtKB/Swiss-Prot annotated $140{,}286$ representatives ($57.6\%$) and Foldseek alignment against AFDB50 matched $157{,}024$ ($64.5\%$ across $105{,}064$ AFDB50 target structures); $42{,}890$ families ($17.6\%$ of the catalog, or $41.5\%$ of the $103{,}305$ Swiss-Prot-unannotated families) matched an AFDB50 target structure without a Swiss-Prot sequence hit (a difference that combines fold-level sensitivity beyond sequence similarity with the broader taxonomic scope of AFDB50 relative to curated Swiss-Prot), and $60{,}415$ ($24.8\%$) had no match in either search (Fig.~S10b). In the MAG catalog ($255{,}763$ families), sequence homology annotated $93{,}855$ representatives ($36.7\%$) and left $161{,}908$ ($63.3\%$) without a sequence hit; the structural search covered $933$ MAG query proteins, so structure-based rates are reported for the isolate catalog only (Fig.~S10b; Materials and Methods; Table~S14). Across both catalogs, the unannotated representatives are predominantly full-length open reading frames, with median lengths of $218$ amino acids in isolates ($77.9\% \ge 100~\mathrm{aa}$) and $237$ amino acids in MAGs ($85.6\% \ge 100~\mathrm{aa}$), and $93.1\%$ of the $42{,}890$ structure-matched isolate families are $\ge 100~\mathrm{aa}$ (median $275~\mathrm{aa}$; Fig.~S10c; Table~S14).
+In the isolate catalog ($247{,}401$ families), sequence searches against UniProtKB/Swiss-Prot annotated $178{,}297$ representatives ($72.1\%$) and Foldseek alignment against AFDB50 matched $128{,}391$ ($51.9\%$, across $80{,}862$ AFDB50 target structures); $29{,}131$ families ($11.8\%$ of the catalog, or $42.2\%$ of the $69{,}104$ families without a Swiss-Prot hit) matched an AFDB50 target structure without a Swiss-Prot sequence hit, and $39{,}973$ ($16.2\%$) had no match in either search (Fig.~S10b). The MAG catalog ($255{,}729$ families) gave the same pattern at a lower annotation rate: sequence homology annotated $167{,}304$ representatives ($65.4\%$), the structural search matched $124{,}210$ ($48.6\%$, across $91{,}806$ AFDB50 target structures), $31{,}757$ families ($12.4\%$ of the catalog, or $35.9\%$ of the $88{,}425$ families without a Swiss-Prot hit) had a structural match only, and $56{,}668$ ($22.2\%$) had no match (Fig.~S10b; Table~S14). The structural search therefore assigned a database match to more than one-third of the families that sequence homology to Swiss-Prot left unannotated in both catalogs. Families with a structural match only are predominantly full-length open reading frames ($83.6\%$ $\ge 100~\mathrm{aa}$, median $173~\mathrm{aa}$ in isolates; $84.8\%$ $\ge 100~\mathrm{aa}$, median $177~\mathrm{aa}$ in MAGs), whereas the families without any match are shorter (median $126~\mathrm{aa}$, $59.3\%$ $\ge 100~\mathrm{aa}$ in isolates; median $156~\mathrm{aa}$, $69.1\%$ $\ge 100~\mathrm{aa}$ in MAGs; Fig.~S10c; Table~S14).
 
 To nominate uncharacterized protein families for experimental characterization, we examined the genomic neighborhoods of $393$ unannotated protein clusters across the Prokka-annotated isolate genomes and linked them to reaction gaps in the paired genome-scale metabolic models \citep{ref66}. Fifty-seven families recurred across at least three genomes, and $15$ of these lay within ten genes ($\le 10$ genes on the same contig) of a metabolic pathway gap in the same host genomes, $11$ of them adjacent to sulfur-carrier or sulfur-assimilation loci. The top-ranked candidate, family \texttt{NPF0086}, recurred across $12$ Site~59 halophilic isolate genomes, in each case four genes upstream of the sulfurtransferase/sulfur-carrier accessory gene \textit{fdhD} within a conserved formate-dehydrogenase and $\mathrm{NADP}$-reducing hydrogenase neighborhood, making it a direct target for reverse genetics in the cultured isolate collection.
 
-Open reading frames were predicted across the $124$ WGS isolate genomes and $87$ enrichment MAG assemblies using \texttt{Prodigal} v2.6.3 \citep{ref33} and clustered into non-redundant protein families using \texttt{MMseqs2} v13.4 \citep{ref34} (Set-Cover mode at a minimum sequence identity of $90\%$ and bidirectional alignment coverage of $80\%$), yielding $243{,}591$ non-redundant WGS protein-family representatives and $255{,}763$ non-redundant MAG protein-family representatives.
+Open reading frames were predicted across the $124$ WGS isolate genomes and $87$ enrichment MAG assemblies using \texttt{Prodigal} v2.6.3 \citep{ref33} ($501{,}564$ and $327{,}958$ proteins) and clustered into non-redundant protein families using \texttt{MMseqs2} v13.45111 \citep{ref34} (\texttt{easy-cluster}, Set-Cover mode at a minimum sequence identity of $90\%$ and bidirectional alignment coverage of $80\%$), yielding $247{,}401$ non-redundant WGS protein-family representatives and $255{,}729$ non-redundant MAG protein-family representatives.
 
-Each protein-family representative was subjected to sequence- and structure-based functional annotation. Sequence-level homology searches were performed against curated UniProtKB/Swiss-Prot and supplemented by \texttt{Bakta} \citep{schwengers2021bakta} and KOfam/Pfam domain annotations. Structure-level annotation was performed by translating amino-acid sequences into 3Di structural-alphabet states with \texttt{ProstT5} \citep{ref36,lin2023esmfold,ref35} and querying them with \texttt{Foldseek} v10.941cd33 \citep{ref36} against the AlphaFold Database clustered at $50\%$ sequence identity (\texttt{AFDB50}), retaining structural matches with $>60\%$ sequence-to-structure identity and $>80\%$ query coverage. In the isolate catalog ($243{,}591$ families), the complete Foldseek alignment table ($105{,}064$ AFDB50 target rows covering $157{,}024$ query families) partitioned representatives into four quadrants: \texttt{Both} ($114{,}134$), \texttt{Sequence only} ($26{,}152$), \texttt{Structure only} ($42{,}890$), and \texttt{Neither} ($60{,}415$). In the MAG catalog ($255{,}763$ families), sequence homology matched $93{,}855$ ($36.7\%$) and left $161{,}908$ ($63.3\%$) unmatched, and the Foldseek search covered $933$ MAG query proteins from $66$ MAGs ($337$ top-ranked target rows after filtering; Table~S14); structure-based rates are therefore reported for the isolate catalog only. Representative amino-acid length distributions and the proportion of sequences shorter than $100$ amino acids were quantified across the structure-matched and unannotated FASTA repertoires. Finally, to nominate candidate functions among recurring unannotated isolate proteins, unannotated WGS proteins were clustered with \texttt{MCL} (inflation $I = 2.0$, yielding $393$ multi-member unannotated protein families, labeled \texttt{NPF}), and families recurring across at least three genomes ($n = 57$) were scanned for conserved genomic co-localization ($\le 10$ genes on the same contig) with metabolic pathway gaps in the paired genome-scale metabolic models.
+Each protein-family representative was subjected to sequence- and structure-based annotation. Sequence-level homology searches were performed against UniProtKB/Swiss-Prot release 2026\_04 with \texttt{DIAMOND} v2.1.11 (\texttt{blastp}, sensitive mode, $E \le 10^{-5}$, best hit). Structure-level annotation was performed by translating amino-acid sequences into 3Di structural-alphabet states with \texttt{ProstT5} \citep{ref36,lin2023esmfold,ref35} and querying them with \texttt{Foldseek} v10.941cd33 \citep{ref36} against the AlphaFold Database clustered at $50\%$ sequence identity (\texttt{AFDB50}, version~6), retaining for each representative the highest-scoring structural match with $>60\%$ sequence identity over the alignment and $>80\%$ query coverage. The two searches partitioned the representatives of each catalog into four classes (Table~S14): \texttt{Both} ($99{,}260$ isolate and $92{,}453$ MAG families), \texttt{Sequence only} ($79{,}037$ and $74{,}851$), \texttt{Structure only} ($29{,}131$ and $31{,}757$), and \texttt{Neither} ($39{,}973$ and $56{,}668$). The length distribution of the representatives and the proportion shorter than $100$ amino acids were computed for each class. Finally, to nominate candidate functions among recurring unannotated isolate proteins, unannotated WGS proteins were clustered with \texttt{MCL} (inflation $I = 2.0$, yielding $393$ multi-member unannotated protein families, labeled \texttt{NPF}), and families recurring across at least three genomes ($n = 57$) were scanned for conserved genomic co-localization ($\le 10$ genes on the same contig) with metabolic pathway gaps in the paired genome-scale metabolic models.
 
 \clearpage
 \subsection*{Supplementary Figures}
@@ -95,7 +95,7 @@ Each protein-family representative was subjected to sequence- and structure-base
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth,height=0.52\textheight,keepaspectratio]{figures/clean/fig10_dark_matter.pdf}
-\caption{\textbf{Dual sequence and structure annotation of protein families across the isolate WGS and enrichment MAG catalogs.} \textbf{a}, Two-branch annotation workflow combining sequence homology search against UniProtKB/Swiss-Prot with ProstT5 3Di structural-state translation and Foldseek alignment against AFDB50. \textbf{b}, Proportions and counts of non-redundant protein-family representatives ($90\%$ sequence identity) matched by both sequence and AFDB50 structure, AFDB50 structure only, sequence only, or neither modality across the Isolate WGS catalog ($243{,}591$ families) and sequence homology across the Enrichment MAG catalog ($255{,}763$ families, sequence search only). \textbf{c}, Percentage of protein-family representatives with length $\ge 100$ versus $<100$ amino acids and median amino-acid length across structure-matched and unannotated subsets.}
+\caption{\textbf{Dual sequence and structure annotation of protein families across the isolate WGS and enrichment MAG catalogs.} \textbf{a}, Two-branch annotation workflow combining sequence homology search against UniProtKB/Swiss-Prot with ProstT5 3Di structural-state translation and Foldseek alignment against AFDB50. \textbf{b}, Proportions and counts of non-redundant protein-family representatives ($90\%$ sequence identity) matched by both sequence and AFDB50 structure, AFDB50 structure only, sequence only, or neither search in the Isolate WGS catalog ($247{,}401$ families) and the Enrichment MAG catalog ($255{,}729$ families). \textbf{c}, Percentage of protein-family representatives with length $\ge 100$ versus $<100$ amino acids and median amino-acid length in the structure-only and unannotated classes of both catalogs.}
 \label{fig:S10}
 \end{figure}
 
@@ -295,9 +295,9 @@ Total & All 8 samples & 238 (237 named) & 37\textsuperscript{c} & -- \\
 \toprule
 GTDB class & Site~59 ($n$) & Site~60 ($n$) & Total WGS ($n$) & Mean CheckM2 completeness ($\%$)\textsuperscript{a} & Median size ($\mathrm{Mb}$) & Unassigned species ($n$, $\%$) \\
 \midrule
-Bacilli & 45 & 17 & 62 & 99.98 (99.5) & 4.39 & 15 (24.2\%) \\
-Gammaproteobacteria & 43 & 9 & 52 & 99.98 (99.4) & 3.64 & 13 (25.0\%) \\
-Actinomycetes & 2 & 4 & 6 & 99.83 (99.5) & 3.92 & 3 (50.0\%) \\
+Bacilli & 45 & 17 & 62 & 99.97 (99.5) & 4.39 & 15 (24.2\%) \\
+Gammaproteobacteria & 43 & 9 & 52 & 99.99 (99.4) & 3.64 & 13 (25.0\%) \\
+Actinomycetes & 2 & 4 & 6 & 99.86 (99.5) & 3.92 & 3 (50.0\%) \\
 Alphaproteobacteria & 0 & 3 & 3 & 99.94 (96.8) & 4.74 & 3 (100.0\%) \\
 Bacteroidia & 1 & 0 & 1 & 100.00 (100.0) & 5.16 & 1 (100.0\%) \\
 \midrule
@@ -315,7 +315,7 @@ Total / overall & 91 & 33 & 124 & 99.97 (99.4 CheckM / 98.1 EvalG) & 4.20 & 35 (
 \resizebox{\linewidth}{!}{%
 \begin{tabular}{lrrrrrr}
 \toprule
-GTDB class & Site~59 ($n$) & Site~60 ($n$) & Total MAGs ($n$) & Mean completeness ($\%$) & Median size ($\mathrm{Mb}$) & Unassigned species ($n$, $\%$) \\
+GTDB class & Site~59 ($n$) & Site~60 ($n$) & Total MAGs ($n$) & Mean CheckM2 v1.1.0 completeness ($\%$) & Median size ($\mathrm{Mb}$) & Unassigned species ($n$, $\%$) \\
 \midrule
 Alphaproteobacteria & 4 & 32 & 36 & 87.4 & 3.65 & 26 (72.2\%) \\
 Gammaproteobacteria & 22 & 9 & 31 & 93.3 & 4.25 & 20 (64.5\%) \\
@@ -413,30 +413,27 @@ Benzoyl-CoA anaerobic aromatic pathway & Site~60 only & 0 & 12 & 0.000 & 0.150 \
 
 \begin{table}[htbp]
 \centering
-\caption{\textbf{Phylogenetic dispersion (Fritz--Purvis $D$), ordinary binomial logistic regression (\texttt{glm}), and phylogenetic logistic regression (\texttt{phyloglm}) across twelve ecological traits in the primary 211-genome run and the complete-case sensitivity fits ($n=210$ for model-derived traits).} Site~59 ($n=131$) is the reference level; positive coefficients indicate higher prevalence at Site~60 ($n=80$). $P_{\mathrm{random}} < 0.001$ ($1{,}000$ permutations) for all eleven testable traits. In the complete-case sensitivity fits (R v4.5.0, seed \texttt{20261012}), isolate \texttt{MR59-10} was masked to \texttt{NA} ($n=210$) for the five metabolic-model-derived traits and assigned to \texttt{Actinomycetes} per GTDB R226.}
+\caption{\textbf{Phylogenetic dispersion (Fritz--Purvis $D$), ordinary binomial logistic regression (\texttt{glm}), and phylogenetic logistic regression (\texttt{phyloglm}) across twelve ecological traits.} Site~59 is the reference level; positive coefficients indicate higher prevalence at Site~60. The five metabolic-model-derived traits were tested on $210$ genomes ($130$ at Site~59), because isolate \texttt{MR59-10} has no metabolic model; the other traits were tested on $211$ genomes ($131$ at Site~59). $P_{\mathrm{random}} < 0.001$ ($1{,}000$ permutations) for all eleven tested traits. Benjamini--Hochberg $q$ is computed across the eleven phylogenetic tests (R v4.5.0, seed \texttt{20261012}).}
 \label{tab:S12}
 \resizebox{\linewidth}{!}{%
 \begin{tabular}{lrrrrrrrrrrrr}
 \toprule
- & & & & & & & & \multicolumn{2}{c}{Primary ($n=211$)} & \multicolumn{3}{c}{Complete-case rerun (seed 20261012)} \\
-\cmidrule(lr){9-10}\cmidrule(lr){11-13}
-Trait & S59 prev & S60 prev & $n_{\mathrm{pos}}$ & $D$ & $P_{\mathrm{Brownian}}$ & \texttt{glm} coef & \texttt{glm} $P$ & \texttt{phyloglm} coef & \texttt{phyloglm} $P$ & $n_{\mathrm{obs}}$ & \texttt{phyloglm} coef & \texttt{phyloglm} $P$ ($q_{\mathrm{finite}}$) \\
+Trait & $n_{\mathrm{obs}}$ & S59 prev & S60 prev & $n_{\mathrm{pos}}$ & $D$ & $P_{\mathrm{Brownian}}$ & \texttt{glm} coef & \texttt{glm} $P$ & class-adjusted $P$ & \texttt{phyloglm} coef & \texttt{phyloglm} $P$ & $q$ \\
 \midrule
-\texttt{t4ss\_conj} (\textit{virB4/virD4}) & 0.023 & 0.175 & 17 & 0.501 & 0.004 & 2.203 & $7.56\times 10^{-4}$ & 1.398 & 0.0131 & 211 & 1.398 & 0.0131 (0.144) \\
-\texttt{umuC\_tls} (Pol~V \textit{umuC}) & 0.244 & 0.000 & 32 & $-0.255$ & 0.945 & $-18.437$ & 0.988 & $-3.220$ & 0.1840 & 211 & $-3.220$ & 0.1837 (1.000) \\
-\texttt{hyd\_nife} ($\mathrm{[NiFe]}$-H\textsubscript{2}ase) & 0.153 & 0.362 & 49 & 0.260 & 0.027 & 1.149 & $6.32\times 10^{-4}$ & 0.165 & 0.5130 & 210 & 0.165 & 0.5152 (1.000) \\
-\texttt{kdp\_potassium} (\textit{kdpB}) & 0.053 & 0.400 & 39 & 0.132 & 0.175 & 2.469 & $4.26\times 10^{-8}$ & 0.187 & 0.5500 & 211 & 0.192 & 0.5439 (1.000) \\
-\texttt{nir\_denit} (\textit{nirK/nirS}) & 0.260 & 0.200 & 50 & 0.280 & 0.014 & $-0.338$ & 0.325 & 0.114 & 0.6950 & 211 & 0.114 & 0.6949 (1.000) \\
-\texttt{sox\_thiosulf} (Sox model) & 0.466 & 0.412 & 94 (93)\textsuperscript{a} & 0.141 & 0.103 & $-0.216$ & 0.451 & $-0.063$ & 0.7840 & 210 & $-0.062$ & 0.7889 (1.000) \\
-\texttt{ectoine} (\textit{ectC}) & 0.473 & 0.225 & 80 & $-0.029$ & 0.621 & $-1.130$ & $4.12\times 10^{-4}$ & $-0.001$ & 0.9950 & 211 & $-0.001$ & 0.9947 (1.000) \\
-\texttt{nif\_nitrogenase} (model) & 0.000 & 0.037 & 3 & $-1.558$ & 0.993 & 18.321 & 0.994 & $-0.001$ & 0.9980 & 210 & $0.000$ & 0.9999 (1.000) \\
-\texttt{cysteate} (FBA flux) & 0.290 & 0.075 & 44 & 0.191 & 0.076 & $-1.617$ & $5.21\times 10^{-4}$ & 0.000 & 1.0000 & 210 & $0.000$ & 0.9991 (1.000) \\
-\texttt{taurine\_dox} (\textit{tauD}) & 0.031 & 0.037 & 7 & $-0.038$ & 0.561 & 0.213 & 0.784 & 0.000 & 1.0000 & 211 & $0.000$ & 0.9995 (1.000) \\
-\texttt{rubisco\_cbb} (CBB flux) & 0.000 & 0.075 & 6 & $-0.571$ & 0.913 & 19.054 & 0.994 & -- & -- & 210 & $0.000$\textsuperscript{b} & 0.9995\textsuperscript{b} (1.000) \\
-\texttt{dsrAB} (\textit{dsrA/dsrB}) & 0.000 & 0.013 & 1 & -- & -- & -- & -- & -- & -- & 211 & -- & -- \\
+\texttt{t4ss\_conj} (\textit{virB4/virD4}) & 211 & 0.023 & 0.175 & 17 & 0.496 & 0.008 & 2.203 & $7.6\times 10^{-4}$ & 0.160 & 1.398 & 0.0131 & 0.144 \\
+\texttt{umuC\_tls} (Pol~V \textit{umuC}) & 211 & 0.244 & 0.000 & 32 & $-0.264$ & 0.957 & $-18.437$ & 0.988 & 0.994 & $-3.220$ & 0.1840 & 1.000 \\
+\texttt{hyd\_nife} ($\mathrm{[NiFe]}$-H\textsubscript{2}ase) & 210 & 0.154 & 0.362 & 49 & 0.262 & 0.019 & 1.140 & $7.0\times 10^{-4}$ & 0.577 & 0.165 & 0.5150 & 1.000 \\
+\texttt{kdp\_potassium} (\textit{kdpB}) & 211 & 0.053 & 0.400 & 39 & 0.128 & 0.189 & 2.469 & $4.3\times 10^{-8}$ & $6.2\times 10^{-8}$ & 0.192 & 0.5440 & 1.000 \\
+\texttt{nir\_denit} (\textit{nirK/nirS}) & 211 & 0.260 & 0.200 & 50 & 0.278 & 0.011 & $-0.338$ & 0.325 & 0.152 & 0.114 & 0.6950 & 1.000 \\
+\texttt{sox\_thiosulf} (Sox model) & 210 & 0.462 & 0.412 & 93 & 0.123 & 0.134 & $-0.199$ & 0.487 & 0.055 & $-0.062$ & 0.7890 & 1.000 \\
+\texttt{ectoine} (\textit{ectC}) & 211 & 0.473 & 0.225 & 80 & $-0.031$ & 0.625 & $-1.130$ & $4.1\times 10^{-4}$ & $9.1\times 10^{-6}$ & $-0.001$ & 0.9950 & 1.000 \\
+\texttt{nif\_nitrogenase} (model) & 210 & 0.000 & 0.037 & 3 & $-1.530$ & 0.985 & 18.321 & 0.994 & 0.997 & 0.000 & 1.0000 & 1.000 \\
+\texttt{cysteate} (FBA flux) & 210 & 0.292 & 0.075 & 44 & 0.183 & 0.096 & $-1.628$ & $4.8\times 10^{-4}$ & 0.008 & 0.000 & 0.9990 & 1.000 \\
+\texttt{taurine\_dox} (\textit{tauD}) & 211 & 0.031 & 0.037 & 7 & $-0.043$ & 0.568 & 0.213 & 0.784 & 0.768 & 0.000 & 1.0000 & 1.000 \\
+\texttt{rubisco\_cbb} (CBB flux) & 210 & 0.000 & 0.075 & 6 & $-0.569$ & 0.907 & 19.054 & 0.994 & 0.996 & 0.000 & 1.0000 & 1.000 \\
+\texttt{dsrAB} (\textit{dsrA/dsrB}) & 211 & 0.000 & 0.013 & 1 & -- & -- & -- & -- & -- & -- & -- & -- \\
 \bottomrule
-\multicolumn{13}{l}{\footnotesize \textsuperscript{a}In the complete-case rerun with \texttt{MR59-10} masked ($n=210$), \texttt{sox\_thiosulf} has $93$ positive genomes ($60/130 = 0.462$ at Site~59).}\\
-\multicolumn{13}{l}{\footnotesize \textsuperscript{b}Reached the linear-predictor boundary (\texttt{btol = 50}) under complete site separation; Benjamini--Hochberg $q$ for \texttt{t4ss\_conj} is $0.131$ across the $10$ converged fits, $0.144$ across all $11$ finite fits, and $0.157$ across all $12$ planned tests.}
+\multicolumn{13}{l}{\footnotesize The \texttt{phyloglm} fits for \texttt{nif\_nitrogenase} and \texttt{rubisco\_cbb} reached the linear-predictor boundary (\texttt{btol = 50}) under complete site separation.}
 \end{tabular}%
 }
 \end{table}
@@ -466,24 +463,23 @@ Site~60 \texttt{MR60-7} (singleton group) & 1 & 0 & Excluded (singleton) \\
 
 \begin{table}[htbp]
 \centering
-\caption{\textbf{Sequence and structure annotation counts and amino-acid length distributions across the 90\%-identity protein-family representatives of the Isolate WGS ($243{,}591$ families) and Enrichment MAG ($255{,}763$ families) datasets.} In the Isolate WGS catalog, the complete Foldseek target table ($105{,}064$ AFDB50 targets) covers $157{,}024$ query families; in the Enrichment MAG catalog, sequence homology evaluated all $255{,}763$ families ($93{,}855$ [$36.69\%$] matched, $161{,}908$ [$63.31\%$] unmatched by sequence), whereas the archived MAG Foldseek table is a singleton-filtered export retaining $337$ single-query target rows.}
+\caption{\textbf{Sequence and structure annotation counts and amino-acid length distributions across the 90\%-identity protein-family representatives of the Isolate WGS ($247{,}401$ families) and Enrichment MAG ($255{,}729$ families) datasets.} Sequence: best DIAMOND hit in UniProtKB/Swiss-Prot ($E \le 10^{-5}$). Structure: best Foldseek hit in AFDB50 with $>60\%$ sequence identity and $>80\%$ query coverage. The structural matches cover $80{,}862$ (isolate) and $91{,}806$ (MAG) distinct AFDB50 targets.}
 \label{tab:S14}
 \resizebox{\linewidth}{!}{%
 \begin{tabular}{llrrrr}
 \toprule
 Dataset source & Annotation category & Families ($n$) & Share of dataset ($\%$) & Median length ($\mathrm{aa}$) & Families $<100~\mathrm{aa}$ ($n$, $\%$) \\
 \midrule
-Isolate WGS & Both sequence and structure & 114,134 & 46.85 & -- & -- \\
-Isolate WGS & Structure only (AFDB50, complete export) & 42,890 & 17.61 & 275 & 2,966 (6.9\%) \\
-Isolate WGS & Sequence only (Swiss-Prot) & 26,152 & 10.74 & -- & -- \\
-Isolate WGS & Unannotated (neither modality) & 60,415 & 24.80 & 218 & 13,350 (22.1\%) \\
+Isolate WGS & Both sequence and structure & 99,260 & 40.12 & 261 & 6,250 (6.3\%) \\
+Isolate WGS & Structure only (AFDB50) & 29,131 & 11.77 & 173 & 4,767 (16.4\%) \\
+Isolate WGS & Sequence only (Swiss-Prot) & 79,037 & 31.95 & 347 & 3,487 (4.4\%) \\
+Isolate WGS & Unannotated (neither search) & 39,973 & 16.16 & 126 & 16,254 (40.7\%) \\
 \midrule
-Enrichment MAG & Both sequence and structure (singleton export)\textsuperscript{a} & 31 & 0.01 & -- & -- \\
-Enrichment MAG & Structure only (AFDB50, singleton export)\textsuperscript{a} & 306 & 0.12 & 199 & 38 (12.4\%) \\
-Enrichment MAG & Sequence only (Swiss-Prot) & 93,824 & 36.68 & -- & -- \\
-Enrichment MAG & Unannotated in archived outputs\textsuperscript{a} & 161,602 & 63.18 & 237 & 23,215 (14.4\%) \\
+Enrichment MAG & Both sequence and structure & 92,453 & 36.15 & 259 & 5,931 (6.4\%) \\
+Enrichment MAG & Structure only (AFDB50) & 31,757 & 12.42 & 177 & 4,816 (15.2\%) \\
+Enrichment MAG & Sequence only (Swiss-Prot) & 74,851 & 29.27 & 352 & 2,686 (3.6\%) \\
+Enrichment MAG & Unannotated (neither search) & 56,668 & 22.16 & 156 & 17,521 (30.9\%) \\
 \bottomrule
-\multicolumn{6}{l}{\footnotesize \textsuperscript{a}In the MAG catalog, $93{,}855$ ($36.69\%$) families matched UniProtKB/Swiss-Prot by sequence and $161{,}908$ ($63.31\%$) lacked a sequence match; subtracting the $306$ structure-only rows in the 337-row singleton Foldseek export leaves $161{,}602$ ($63.18\%$) unannotated in the archived FASTA outputs.}
 \end{tabular}%
 }
 \end{table}

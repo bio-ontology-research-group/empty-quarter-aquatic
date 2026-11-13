@@ -1,0 +1,11 @@
+set	class	label	n	share_percent	median_aa	mean_aa	min_aa	max_aa	n_below_100aa	percent_below_100aa
+WGS	both	Both sequence and structure	99260	40.12	261	293.4	31	1848	6250	6.30
+WGS	structure_only	Structure only (AFDB50)	29131	11.77	173	211.7	29	1746	4767	16.36
+WGS	sequence_only	Sequence only (Swiss-Prot)	79037	31.95	347	399.7	29	9997	3487	4.41
+WGS	neither	Unannotated (neither search)	39973	16.16	126	195.6	20	12972	16254	40.66
+WGS	swissprot_unmatched	No Swiss-Prot match (structure only + unannotated)	69104	27.93	151	202.4	20	12972	21021	30.42
+MAG	both	Both sequence and structure	92453	36.15	259	293.0	23	1612	5931	6.42
+MAG	structure_only	Structure only (AFDB50)	31757	12.42	177	216.8	23	1746	4816	15.17
+MAG	sequence_only	Sequence only (Swiss-Prot)	74851	29.27	352	404.6	21	11812	2686	3.59
+MAG	neither	Unannotated (neither search)	56668	22.16	156	225.8	20	21705	17521	30.92
+MAG	swissprot_unmatched	No Swiss-Prot match (structure only + unannotated)	88425	34.58	166	222.6	20	21705	22337	25.26

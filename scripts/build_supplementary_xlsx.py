@@ -8,7 +8,7 @@ Reads:
   - provenance/review-loop/03-revision-round1/reproduction/adjusted-trait-tests.tsv
   - provenance/review-loop/05-revision-round2/reproduction/diagnostic-tests.tsv
   - analyses-ibex/09_metabolic_complementarity/results/focal_s60_DoL_genera_detailed.tsv
-  - provenance/review-loop/07-revision-round3/structural-qc/summary.json
+  - reproduction/F_structure/results/table_s14.tsv
   - analyses-ibex/11_darkmatter_context/stage4_ranked_families_annotated.tsv
 
 Fixes applied deterministically:
@@ -16,8 +16,8 @@ Fixes applied deterministically:
   2. Harmonizes the Site 60 sediment sample label from legacy '60-MR-MD1' to '60-MR-MD2' across
      Tables S1, S3, S5, S6, S7, and S8 so all tables match the main text and knowledge graph.
   3. Appends the verified ENA and RAK-PR crosswalk columns to the 124 catalog isolates in Table S7.
-  4. Populates Table S12 with both the primary 211-genome phylogenetic trait regression results and
-     the seeded complete-case sensitivity rerun (R v4.5.0, seed 20261012).
+  4. Populates Table S12 from analyses-ibex/12_phylo_trait/stats_results_complete.tsv (R v4.5.0, seed 20261012)
+     and adds the CheckM2 v1.1.0 catalogue scores to Tables S7 and S8.
   5. Creates Table S13 with the community MRO summary and directed SMETANA cross-feeding network edges.
   6. Creates Table S14 with the dual sequence-structure annotation counts, length QC metrics, and
      the 57 recurring unannotated isolate protein families (15 gap-linked within <=10 genes).
@@ -77,7 +77,7 @@ def build_workbook(out_path: Path = OUT_XLSX) -> None:
         ("Table S9", "Biosynthetic gene clusters (BGCs) predicted by antiSMASH v8.0.2 across all 211 catalog genomes"),
         ("Table S10", "Genome metadata and BV-BRC subsystem presence-absence matrix (211 genomes x 619 subsystems)"),
         ("Table S11", "Gene-centric comparison of BV-BRC subsystem gene loads across Site 59 (n=131) and Site 60 (n=80)"),
-        ("Table S12", "Phylogenetic dispersion (Fritz-Purvis D), ordinary GLM, class-adjusted GLM, and phyloglm results across 12 ecological traits (primary n=211 run and seeded complete-case n=210 sensitivity rerun)"),
+        ("Table S12", "Phylogenetic dispersion (Fritz-Purvis D), ordinary GLM, class-adjusted GLM, and phyloglm results across 12 ecological traits (seeded run; model-derived traits on 210 genomes)"),
         ("Table S13", "Community metabolic resource overlap (MRO) and directed SMETANA cross-feeding network (score >= 0.10) in the Site 60 oasis consortium"),
         ("Table S14", "Dual sequence and structure annotation counts, representative ORF length distributions, and recurring unannotated isolate protein families (NPFs) linked to metabolic pathway gaps"),
         ("Table S15", "Track-level and isolate-level reconciliation between the 211-genome aquatic catalog and the 722-genome Rub' al-Khali Pangenome Reference (RAK-PR, PRJEB111735)"),
@@ -120,52 +120,37 @@ def build_workbook(out_path: Path = OUT_XLSX) -> None:
             for j, cname in enumerate(extra_cols):
                 ws_s7.cell(row_idx, start_col + j, crow.get(cname, ""))
 
-    # 4. Populate Table S12 (Phylogenetic trait tests: primary + complete-case diagnostic)
+    # 3b. CheckM2 v1.1.0 catalogue scores (the dRep input) beside the per-assembly values in Tables S7 and S8
+    cm2_by_key = {r["Name"]: r for r in read_tsv(ROOT / "reproduction" / "A_genomes" / "results" / "checkm2_quality_report.tsv")}
+    cm2 = {r["genome_id"]: cm2_by_key[r["catalog_key"]] for r in read_tsv(ROOT / "data" / "genome_files.tsv")}
+    for sheet, key_col, first_row in (("Table S7", 2, 4), ("Table S8", 2, 4)):
+        ws = wb[sheet]
+        hdr = "CheckM2 v1.1.0 completeness (catalogue scoring)"
+        col = next((c for c in range(1, ws.max_column + 1) if ws.cell(3, c).value == hdr), ws.max_column + 1)
+        ws.cell(3, col, "CheckM2 v1.1.0 completeness (catalogue scoring)").font = Font(bold=True)
+        ws.cell(3, col + 1, "CheckM2 v1.1.0 contamination (catalogue scoring)").font = Font(bold=True)
+        for row_idx in range(first_row, ws.max_row + 1):
+            key = str(ws.cell(row_idx, key_col).value or "").strip()
+            if key in cm2:
+                ws.cell(row_idx, col, float(cm2[key]["Completeness"]))
+                ws.cell(row_idx, col + 1, float(cm2[key]["Contamination"]))
+
+    # 4. Populate Table S12 (phylogenetic trait tests; one seeded run, model-derived traits on 210 genomes)
     ws_s12 = wb["Table S12"]
     for r in range(1, ws_s12.max_row + 5):
-        for c in range(1, 25):
+        for c in range(1, 30):
             ws_s12.cell(r, c).value = None
     ws_s12.cell(
         1, 1,
-        "Table S12 | Phylogenetic dispersion (Fritz-Purvis D), ordinary GLM, class-adjusted GLM, and phylogenetic logistic regression (phyloglm) across 12 ecological traits (primary n=211 run and seeded complete-case n=210 sensitivity rerun)"
+        "Table S12 | Phylogenetic dispersion (Fritz-Purvis D), ordinary GLM, class-adjusted GLM, and phylogenetic logistic regression (phyloglm) across 12 ecological traits (seed 20261012; the five model-derived traits are tested on 210 genomes because isolate MR59-10 has no metabolic model)"
     ).font = Font(bold=True)
-
-    prim_tests = read_tsv(ROOT / "provenance" / "evidence" / "phylogenetic-tests.tsv")
-    adj_tests = {r["trait"]: r for r in read_tsv(ROOT / "provenance" / "review-loop" / "03-revision-round1" / "reproduction" / "adjusted-trait-tests.tsv")}
-    diag_tests = {r["trait"]: r for r in read_tsv(ROOT / "provenance" / "review-loop" / "05-revision-round2" / "reproduction" / "diagnostic-tests.tsv")}
-
-    s12_headers = [
-        "trait", "S59_prev", "S60_prev", "n_pos_primary", "n_neg_primary",
-        "Fritz_Purvis_D", "D_p_random", "D_p_brownian",
-        "glm_coef", "glm_p", "glm_class_site_p",
-        "phyloglm_coef_primary", "phyloglm_p_primary", "phyloglm_alpha_primary",
-        "BH_q_10_finite_primary", "BH_q_12_planned_primary",
-        "complete_case_n", "complete_case_n_pos", "complete_case_n_missing",
-        "complete_case_class_adj_p", "complete_case_phyloglm_coef",
-        "complete_case_phyloglm_p", "complete_case_phyloglm_alpha",
-        "complete_case_BH_q_finite", "complete_case_BH_q_planned",
-        "complete_case_status", "complete_case_warning", "interpretation"
-    ]
+    s12_rows = read_tsv(ROOT / "analyses-ibex" / "12_phylo_trait" / "stats_results_complete.tsv")
+    s12_headers = list(s12_rows[0].keys())
     for j, h in enumerate(s12_headers, start=1):
         ws_s12.cell(3, j, h).font = Font(bold=True)
-    for i, r in enumerate(prim_tests, start=4):
-        tr = r["trait"]
-        adj = adj_tests.get(tr, {})
-        dg = diag_tests.get(tr, {})
-        vals = [
-            tr, r["S59_prev"], r["S60_prev"], r["n_pos"], r["n_neg"],
-            r["D"], r["D_p_random"], r["D_p_brownian"],
-            r["glm_coef"], r["glm_p"], r["glm_class_site_p"],
-            r["phyloglm_coef"], r["phyloglm_p"], r["phyloglm_alpha"],
-            adj.get("BH_10_finite", "NA"), adj.get("BH_12_planned_sensitivity", "NA"),
-            dg.get("n", ""), dg.get("n_positive", ""), dg.get("n_missing", ""),
-            dg.get("class_p", ""), dg.get("coef", ""),
-            dg.get("p", ""), dg.get("alpha", ""),
-            dg.get("q_finite", ""), dg.get("q_planned", ""),
-            dg.get("status", ""), dg.get("warning", "").replace("\n", " "), r["interpretation"]
-        ]
-        for j, v in enumerate(vals, start=1):
-            ws_s12.cell(i, j, v)
+    for i, r in enumerate(s12_rows, start=4):
+        for j, h in enumerate(s12_headers, start=1):
+            ws_s12.cell(i, j, r[h])
 
     # 5. Create Table S13 (Community MRO + Site 60 SMETANA network)
     if "Table S13" in wb.sheetnames:
@@ -215,16 +200,20 @@ def build_workbook(out_path: Path = OUT_XLSX) -> None:
     s14a_headers = ["Dataset source", "Annotation category", "Families (n)", "Share of dataset (%)", "Median length (aa)", "Mean length (aa)", "Min length (aa)", "Max length (aa)", "Families <100 aa (n)", "Families <100 aa (%)", "Notes"]
     for j, h in enumerate(s14a_headers, start=1):
         ws_s14.cell(4, j, h).font = Font(bold=True)
-    s14a_rows = [
-        ("Isolate WGS (243,591 families)", "Both sequence and structure", 114134, 46.85, "NA", "NA", "NA", "NA", "NA", "NA", "Matched in both UniProtKB/Swiss-Prot and AFDB50 (complete Foldseek table: 105,064 targets covering 157,024 queries)"),
-        ("Isolate WGS (243,591 families)", "Structure only (AFDB50)", 42890, 17.61, 275.0, 297.6, 16, 3695, 2966, 6.92, "Matched in AFDB50 (>60% identity, >80% coverage) but unannotated by sequence homology"),
-        ("Isolate WGS (243,591 families)", "Sequence only (Swiss-Prot)", 26152, 10.74, "NA", "NA", "NA", "NA", "NA", "NA", "Matched in UniProtKB/Swiss-Prot but below AFDB50 structural threshold"),
-        ("Isolate WGS (243,591 families)", "Unannotated (neither modality)", 60415, 24.80, 218.0, 260.4, 31, 5609, 13350, 22.10, "No qualifying hit in either sequence or structure search"),
-        ("Enrichment MAG (255,763 families)", "Both sequence and structure (singleton export)", 31, 0.01, "NA", "NA", "NA", "NA", "NA", "NA", "Archived magtarget_mapping_stats_top1_full.tsv retains 337 single-query rows (unique_query_count = 1 for all rows)"),
-        ("Enrichment MAG (255,763 families)", "Structure only (AFDB50, singleton export)", 306, 0.12, 199.0, 223.9, 53, 870, 38, 12.42, "306 structure-only rows in the 337-row singleton-filtered MAG Foldseek export"),
-        ("Enrichment MAG (255,763 families)", "Sequence only (Swiss-Prot)", 93824, 36.68, "NA", "NA", "NA", "NA", "NA", "NA", "Total sequence-annotated MAG families = 93,855 (36.69%); sequence-unannotated = 161,908 (63.31%)"),
-        ("Enrichment MAG (255,763 families)", "Unannotated in archived outputs", 161602, 63.18, 237.0, 276.5, 20, 9169, 23215, 14.37, "161,908 sequence-unannotated MAG families minus 306 structure-only rows in the archived export"),
-    ]
+    s14a_rows = []
+    with open(ROOT / "reproduction/F_structure/results/table_s14.tsv") as fh:
+        s14 = list(csv.DictReader(fh, delimiter="\t"))
+    s14n = {s: sum(int(r["n"]) for r in s14 if r["set"] == s and r["class"] != "swissprot_unmatched") for s in ("WGS", "MAG")}
+    s14note = {"both": "Swiss-Prot sequence hit (DIAMOND, E <= 1e-5) and AFDB50 structural hit (Foldseek, >60% identity, >80% query coverage)",
+               "structure_only": "AFDB50 structural hit without a Swiss-Prot sequence hit",
+               "sequence_only": "Swiss-Prot sequence hit without a qualifying AFDB50 structural hit",
+               "neither": "No qualifying hit in either search"}
+    for r in s14:
+        if r["class"] == "swissprot_unmatched":
+            continue
+        src = ("Isolate WGS" if r["set"] == "WGS" else "Enrichment MAG") + f" ({s14n[r['set']]:,} families)"
+        s14a_rows.append((src, r["label"], int(r["n"]), float(r["share_percent"]), float(r["median_aa"]), float(r["mean_aa"]), int(r["min_aa"]),
+                          int(r["max_aa"]), int(r["n_below_100aa"]), float(r["percent_below_100aa"]), s14note[r["class"]]))
     for i, r in enumerate(s14a_rows, start=5):
         for j, v in enumerate(r, start=1):
             ws_s14.cell(i, j, v)

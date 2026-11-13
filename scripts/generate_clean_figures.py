@@ -308,7 +308,7 @@ def process_pptx_and_crop():
 def generate_fig6_phylo_and_pangenome():
     """Regenerate Fig. 6: Phylogenetic trait test (a, b) + Site 59 strain pangenome matrix (c)."""
     # Load trait stats
-    stats_df = pd.read_csv(os.path.join(ROOT, "analyses-ibex", "12_phylo_trait", "stats_results.tsv"), sep="\t")
+    stats_df = pd.read_csv(os.path.join(ROOT, "analyses-ibex", "12_phylo_trait", "stats_results_complete.tsv"), sep="\t")
     trait_labels = {
         "kdp_potassium": "Kdp K$^+$ pump",
         "ectoine": "Ectoine biosynthesis",
@@ -323,9 +323,9 @@ def generate_fig6_phylo_and_pangenome():
         "nif_nitrogenase": "Nitrogenase (nif)",
     }
 
-    # BH correction over the ten finite phylogenetic tests; keep NA tests excluded.
+    # BH correction over the eleven phylogenetic tests; the untested trait (dsrAB) is excluded.
     finite = pd.to_numeric(stats_df["phyloglm_p"], errors="coerce").dropna().sort_values()
-    assert len(finite) == 10
+    assert len(finite) == 11
     adjusted = np.minimum.accumulate((finite.values * len(finite) / np.arange(1, len(finite)+1))[::-1])[::-1]
     stats_df["phyloglm_q"] = pd.Series(np.minimum(adjusted, 1.0), index=finite.index)
 
@@ -855,7 +855,11 @@ def generate_fig9_plasmid_and_crossfeeding():
 
 
 def generate_fig10_dark_matter():
-    """Regenerate Fig. 10 (formerly Fig. 8): Dual sequence-structure annotation & length QC."""
+    """Fig. S10: sequence and structure annotation of protein-family representatives and their lengths,
+    from reproduction/F_structure/results/summary.tsv."""
+    import csv as _csv
+    with open(os.path.join(ROOT, "reproduction", "F_structure", "results", "summary.tsv")) as fh:
+        Q = {(r["set"], r["quantity"]): (r["value"], r["percent"]) for r in _csv.DictReader(fh, delimiter="\t")}
     fig = plt.figure(figsize=(15.0, 4.9))
     gs = fig.add_gridspec(1, 3, width_ratios=[1.22, 1.85, 1.30], wspace=0.38, left=0.02, right=0.98, top=0.86, bottom=0.14)
     ax_a = fig.add_subplot(gs[0, 0])
@@ -865,15 +869,15 @@ def generate_fig10_dark_matter():
     ax_c = fig.add_subplot(gs[0, 2])
 
     # --- Panel a: Clean vector schematic of dual sequence-structure pipeline ---
-    ax_a.set_xlim(0, 10)
+    ax_a.set_xlim(-0.3, 10.3)
     ax_a.set_ylim(0, 10)
     ax_a.axis("off")
 
     boxes = [
         (0.4, 8.3, 9.2, 1.15, "#2b5c8f", "white", "Genome Catalog (211 Genomes)\n124 Isolate WGS  |  87 Enrichment MAGs"),
-        (0.4, 6.4, 9.2, 1.15, "#d97a2b", "white", "Non-redundant Protein Families\n243,591 WGS  |  255,763 MAG"),
-        (0.1, 3.2, 4.6, 2.2, "#4f8c5a", "white", "Sequence Homology\nBakta / eggNOG / Pfam\nDiamond & HMMER"),
-        (5.3, 3.2, 4.6, 2.2, "#6c558f", "white", "Structural Homology (WGS)\nProstT5 3Di Translation\nFoldseek vs. AFDB50"),
+        (0.4, 6.4, 9.2, 1.15, "#d97a2b", "white", f"Non-redundant Protein Families\n{int(Q[('WGS', 'representatives')][0]):,} WGS  |  {int(Q[('MAG', 'representatives')][0]):,} MAG"),
+        (0.1, 3.2, 4.6, 2.2, "#4f8c5a", "white", "Sequence Homology\nUniProtKB/Swiss-Prot\nDIAMOND"),
+        (5.3, 3.2, 4.6, 2.2, "#6c558f", "white", "Structural Homology\nProstT5 3Di Translation\nFoldseek vs. AFDB50"),
         (0.4, 0.6, 9.2, 1.5, "#f0f2f5", "#222222", "Four-Quadrant Classification\nBoth | Sequence only | Structure match | Neither"),
     ]
     for x, y, w, h, fc, tc, txt in boxes:
@@ -899,44 +903,26 @@ def generate_fig10_dark_matter():
         "Sequence only": "#de9576",
         "Neither": "#b491b0",
     }
-    wgs_counts = [114134, 42890, 26152, 60415]
-    ax_b1.pie(
-        wgs_counts, colors=[cols_q["Both"], cols_q["Structure only"], cols_q["Sequence only"], cols_q["Neither"]],
-        startangle=95, counterclock=False, wedgeprops=dict(edgecolor="white", linewidth=1.8)
-    )
-    ax_b1.text(0.42, 0.15, "Both\n114,134\n(46.9%)", ha="center", va="center", fontsize=7.3, fontweight="bold", color="#1a1a1a")
-    ax_b1.text(-0.05, -0.62, "AFDB50 structure\n42,890 (17.6%)", ha="center", va="center", fontsize=7.0, fontweight="bold", color="#1a1a1a")
-    ax_b1.text(-0.56, -0.22, "Seq. only\n26,152\n(10.7%)", ha="center", va="center", fontsize=7.0, fontweight="bold", color="#1a1a1a")
-    ax_b1.text(-0.42, 0.42, "Neither\n60,415\n(24.8%)", ha="center", va="center", fontsize=7.3, fontweight="bold", color="#1a1a1a")
-    ax_b1.set_title("Isolate WGS\n(243,591 families)", fontsize=10.2, fontweight="bold", pad=6)
+    for ax_p, S, title, lab in ((ax_b1, "WGS", "Isolate WGS", True), (ax_b2, "MAG", "Enrichment MAGs", False)):
+        n = int(Q[(S, "representatives")][0])
+        keys = [("both", "Both"), ("structure_only", "Structure only"), ("sequence_only", "Sequence only"), ("neither", "Neither")]
+        vals = [int(Q[(S, k)][0]) for k, _ in keys]
+        wedges, _ = ax_p.pie(vals, colors=[cols_q[l] for _, l in keys], startangle=95, counterclock=False,
+                             wedgeprops=dict(edgecolor="white", linewidth=1.8))
+        for w, v, (_, l) in zip(wedges, vals, keys):
+            ang = np.deg2rad((w.theta1 + w.theta2) / 2)
+            rad = 1.28 if v / n < 0.15 else 0.6
+            ax_p.text(rad * np.cos(ang), rad * np.sin(ang), f"{l}\n{v:,}\n({100 * v / n:.1f}%)", ha="center", va="center",
+                      fontsize=6.9, fontweight="bold", color="#1a1a1a")
+        ax_p.set_title(f"{title}\n({n:,} families)", fontsize=10.2, fontweight="bold", pad=6)
     ax_b1.text(-0.08, 1.06, "b", transform=ax_b1.transAxes, fontsize=13, fontweight="bold", va="top")
 
-    mag_counts = [93855, 161908]
-    ax_b2.pie(
-        mag_counts, colors=[cols_q["Sequence only"], cols_q["Neither"]],
-        startangle=-15, counterclock=False, wedgeprops=dict(edgecolor="white", linewidth=1.8)
-    )
-    ax_b2.text(-0.18, -0.45, "Sequence homology\n93,855 (36.7%)", ha="center", va="center", fontsize=7.4, fontweight="bold", color="#1a1a1a")
-    ax_b2.text(0.05, 0.42, "Unannotated\n161,908 (63.3%)", ha="center", va="center", fontsize=7.4, fontweight="bold", color="#1a1a1a")
-    ax_b2.text(
-        0.0, -1.18, "(Foldseek restricted to\n337 singleton queries)",
-        ha="center", va="top", fontsize=6.9, color="#444444",
-        bbox=dict(boxstyle="round,pad=0.20", facecolor="#f7f7f7", edgecolor="#bbbbbb", lw=0.7)
-    )
-    ax_b2.set_title("Enrichment MAGs\n(255,763 families)", fontsize=10.2, fontweight="bold", pad=6)
-
     # --- Panel c: Length stratification of Structure-only and Unannotated subsets ---
-    # Exact verified numbers from provenance/review-loop/07-revision-round3/structural-qc/summary.json:
-    # WGS structure-only (42,890): <100 aa = 2,966 (6.9%), >=100 aa = 39,924 (93.1%), median = 275 aa
-    # WGS unannotated (60,415): <100 aa = 13,350 (22.1%), >=100 aa = 47,065 (77.9%), median = 218 aa
-    # MAG structure-only (306): <100 aa = 38 (12.4%), >=100 aa = 268 (87.6%), median = 199 aa
-    # MAG unannotated (161,602): <100 aa = 23,215 (14.4%), >=100 aa = 138,387 (85.6%), median = 237 aa
-    cats = [
-        ("WGS Structure only\n(n = 42,890)", 93.1, 6.9, "275 aa"),
-        ("WGS Unannotated\n(n = 60,415)", 77.9, 22.1, "218 aa"),
-        ("MAG Structure only\n(n = 306)", 87.6, 12.4, "199 aa"),
-        ("MAG Unannotated\n(n = 161,602)", 85.6, 14.4, "237 aa"),
-    ]
+    cats = []
+    for S in ("WGS", "MAG"):
+        for k, l in (("structure_only", "Structure only"), ("neither", "Unannotated")):
+            ge = float(Q[(S, k + "_fraction_ge_100aa")][0])
+            cats.append((f"{S} {l}\n(n = {int(Q[(S, k)][0]):,})", ge, 100 - ge, f"{Q[(S, k + '_median_length_aa')][0]} aa"))
     y_c = np.arange(len(cats))[::-1]
     ge100 = np.array([c[1] for c in cats])
     lt100 = np.array([c[2] for c in cats])

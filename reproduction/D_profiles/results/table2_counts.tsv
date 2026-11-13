@@ -1,0 +1,256 @@
+quantity	S59	S60
+ES genera	1015	312
+ES phyla	38	42
+IC genera	28	13
+IC phyla	4	3
+EC genera	1166	781
+EC phyla	27	24
+ES and EC shared genera	272	46
+ES and EC shared genera not in IC	255	45
+EC genera absent from ES	894	735
+EC-exclusive fraction	0.767	0.941
+EC enriched-genus ratio to ES	0.88	2.36
+IC recall of ES genera	0.017	0.003
+IC genera absent from ES	11	12
+EC recall of ES genera	0.268	0.147
+EC genera absent from ES	894	735
+Acidobacteriota genera, ES	34	5
+Acidobacteriota genera, IC	0	0
+Acidobacteriota genera, EC	9	3
+Acidobacteriota genera, EC only (absent from ES)	7	3
+Actinomycetota genera, ES	179	9
+Actinomycetota genera, IC	2	3
+Actinomycetota genera, EC	128	100
+Actinomycetota genera, EC only (absent from ES)	76	99
+Armatimonadota genera, ES	4	0
+Armatimonadota genera, IC	0	0
+Armatimonadota genera, EC	0	0
+Armatimonadota genera, EC only (absent from ES)	0	0
+Babelota genera, ES	1	2
+Babelota genera, IC	0	0
+Babelota genera, EC	0	0
+Babelota genera, EC only (absent from ES)	0	0
+Bacillota genera, ES	100	11
+Bacillota genera, IC	16	5
+Bacillota genera, EC	164	46
+Bacillota genera, EC only (absent from ES)	122	44
+Bacteroidota genera, ES	62	19
+Bacteroidota genera, IC	2	0
+Bacteroidota genera, EC	110	76
+Bacteroidota genera, EC only (absent from ES)	91	72
+Bacteroidota_A genera, ES	20	6
+Bacteroidota_A genera, IC	0	0
+Bacteroidota_A genera, EC	10	3
+Bacteroidota_A genera, EC only (absent from ES)	7	3
+Bdellovibrionota genera, ES	20	0
+Bdellovibrionota genera, IC	0	0
+Bdellovibrionota genera, EC	1	1
+Bdellovibrionota genera, EC only (absent from ES)	1	1
+Bdellovibrionota_B genera, ES	3	3
+Bdellovibrionota_B genera, IC	0	0
+Bdellovibrionota_B genera, EC	0	0
+Bdellovibrionota_B genera, EC only (absent from ES)	0	0
+Bipolaricaulota genera, ES	1	0
+Bipolaricaulota genera, IC	0	0
+Bipolaricaulota genera, EC	0	0
+Bipolaricaulota genera, EC only (absent from ES)	0	0
+Calditrichota genera, ES	0	1
+Calditrichota genera, IC	0	0
+Calditrichota genera, EC	0	0
+Calditrichota genera, EC only (absent from ES)	0	0
+Campylobacterota genera, ES	2	8
+Campylobacterota genera, IC	0	0
+Campylobacterota genera, EC	7	7
+Campylobacterota genera, EC only (absent from ES)	6	4
+Chlamydiota genera, ES	2	2
+Chlamydiota genera, IC	0	0
+Chlamydiota genera, EC	2	1
+Chlamydiota genera, EC only (absent from ES)	2	1
+Chloroflexota genera, ES	47	39
+Chloroflexota genera, IC	0	0
+Chloroflexota genera, EC	6	1
+Chloroflexota genera, EC only (absent from ES)	3	0
+Chrysiogenota genera, ES	0	1
+Chrysiogenota genera, IC	0	0
+Chrysiogenota genera, EC	0	0
+Chrysiogenota genera, EC only (absent from ES)	0	0
+Cyanobacteriota genera, ES	13	6
+Cyanobacteriota genera, IC	0	0
+Cyanobacteriota genera, EC	13	6
+Cyanobacteriota genera, EC only (absent from ES)	11	6
+Deinococcota genera, ES	10	0
+Deinococcota genera, IC	0	0
+Deinococcota genera, EC	2	2
+Deinococcota genera, EC only (absent from ES)	1	2
+Desulfobacterota genera, ES	0	18
+Desulfobacterota genera, IC	0	0
+Desulfobacterota genera, EC	16	10
+Desulfobacterota genera, EC only (absent from ES)	16	10
+Desulfobacterota_B genera, ES	2	0
+Desulfobacterota_B genera, IC	0	0
+Desulfobacterota_B genera, EC	0	0
+Desulfobacterota_B genera, EC only (absent from ES)	0	0
+Desulfobacterota_D genera, ES	1	0
+Desulfobacterota_D genera, IC	0	0
+Desulfobacterota_D genera, EC	0	0
+Desulfobacterota_D genera, EC only (absent from ES)	0	0
+Desulfobacterota_I genera, ES	1	2
+Desulfobacterota_I genera, IC	0	0
+Desulfobacterota_I genera, EC	9	5
+Desulfobacterota_I genera, EC only (absent from ES)	9	3
+Eisenbacteria genera, ES	0	1
+Eisenbacteria genera, IC	0	0
+Eisenbacteria genera, EC	0	0
+Eisenbacteria genera, EC only (absent from ES)	0	0
+Electryoneota genera, ES	0	3
+Electryoneota genera, IC	0	0
+Electryoneota genera, EC	0	0
+Electryoneota genera, EC only (absent from ES)	0	0
+Elusimicrobiota genera, ES	2	1
+Elusimicrobiota genera, IC	0	0
+Elusimicrobiota genera, EC	0	0
+Elusimicrobiota genera, EC only (absent from ES)	0	0
+Fibrobacterota genera, ES	1	0
+Fibrobacterota genera, IC	0	0
+Fibrobacterota genera, EC	0	0
+Fibrobacterota genera, EC only (absent from ES)	0	0
+Fusobacteriota genera, ES	0	0
+Fusobacteriota genera, IC	0	0
+Fusobacteriota genera, EC	4	1
+Fusobacteriota genera, EC only (absent from ES)	4	1
+Gemmatimonadota genera, ES	17	3
+Gemmatimonadota genera, IC	0	0
+Gemmatimonadota genera, EC	2	2
+Gemmatimonadota genera, EC only (absent from ES)	2	2
+Halobacteriota genera, ES	10	1
+Halobacteriota genera, IC	0	0
+Halobacteriota genera, EC	35	13
+Halobacteriota genera, EC only (absent from ES)	28	13
+Hinthialibacterota genera, ES	0	1
+Hinthialibacterota genera, IC	0	0
+Hinthialibacterota genera, EC	0	0
+Hinthialibacterota genera, EC only (absent from ES)	0	0
+Hydrogenedentota genera, ES	2	1
+Hydrogenedentota genera, IC	0	0
+Hydrogenedentota genera, EC	0	0
+Hydrogenedentota genera, EC only (absent from ES)	0	0
+Krumholzibacteriota genera, ES	0	3
+Krumholzibacteriota genera, IC	0	0
+Krumholzibacteriota genera, EC	0	0
+Krumholzibacteriota genera, EC only (absent from ES)	0	0
+Margulisbacteria genera, ES	0	1
+Margulisbacteria genera, IC	0	0
+Margulisbacteria genera, EC	0	0
+Margulisbacteria genera, EC only (absent from ES)	0	0
+Marinisomatota genera, ES	0	1
+Marinisomatota genera, IC	0	0
+Marinisomatota genera, EC	0	0
+Marinisomatota genera, EC only (absent from ES)	0	0
+Methanobacteriota genera, ES	0	0
+Methanobacteriota genera, IC	0	0
+Methanobacteriota genera, EC	2	0
+Methanobacteriota genera, EC only (absent from ES)	2	0
+Methanobacteriota_B genera, ES	0	0
+Methanobacteriota_B genera, IC	0	0
+Methanobacteriota_B genera, EC	1	0
+Methanobacteriota_B genera, EC only (absent from ES)	1	0
+Methylomirabilota genera, ES	2	0
+Methylomirabilota genera, IC	0	0
+Methylomirabilota genera, EC	0	0
+Methylomirabilota genera, EC only (absent from ES)	0	0
+Micrarchaeota genera, ES	0	3
+Micrarchaeota genera, IC	0	0
+Micrarchaeota genera, EC	0	0
+Micrarchaeota genera, EC only (absent from ES)	0	0
+Muiribacteriota genera, ES	1	0
+Muiribacteriota genera, IC	0	0
+Muiribacteriota genera, EC	0	0
+Muiribacteriota genera, EC only (absent from ES)	0	0
+Myxococcota genera, ES	37	4
+Myxococcota genera, IC	0	0
+Myxococcota genera, EC	14	13
+Myxococcota genera, EC only (absent from ES)	6	13
+Nanobdellota genera, ES	2	1
+Nanobdellota genera, IC	0	0
+Nanobdellota genera, EC	0	0
+Nanobdellota genera, EC only (absent from ES)	0	0
+Nitrospinota genera, ES	0	0
+Nitrospinota genera, IC	0	0
+Nitrospinota genera, EC	1	0
+Nitrospinota genera, EC only (absent from ES)	1	0
+Nitrospirota genera, ES	3	2
+Nitrospirota genera, IC	0	0
+Nitrospirota genera, EC	1	0
+Nitrospirota genera, EC only (absent from ES)	0	0
+Omnitrophota genera, ES	0	8
+Omnitrophota genera, IC	0	0
+Omnitrophota genera, EC	0	0
+Omnitrophota genera, EC only (absent from ES)	0	0
+Patescibacteriota genera, ES	41	33
+Patescibacteriota genera, IC	0	0
+Patescibacteriota genera, EC	0	1
+Patescibacteriota genera, EC only (absent from ES)	0	1
+Planctomycetota genera, ES	62	18
+Planctomycetota genera, IC	0	0
+Planctomycetota genera, EC	24	9
+Planctomycetota genera, EC only (absent from ES)	14	8
+Pseudomonadota genera, ES	293	60
+Pseudomonadota genera, IC	8	5
+Pseudomonadota genera, EC	587	476
+Pseudomonadota genera, EC only (absent from ES)	468	444
+RBG-13-61-14 genera, ES	0	1
+RBG-13-61-14 genera, IC	0	0
+RBG-13-61-14 genera, EC	0	0
+RBG-13-61-14 genera, EC only (absent from ES)	0	0
+SAR324 genera, ES	0	1
+SAR324 genera, IC	0	0
+SAR324 genera, EC	0	0
+SAR324 genera, EC only (absent from ES)	0	0
+Spirochaetota genera, ES	2	12
+Spirochaetota genera, IC	0	0
+Spirochaetota genera, EC	6	1
+Spirochaetota genera, EC only (absent from ES)	5	1
+Sumerlaeota genera, ES	5	1
+Sumerlaeota genera, IC	0	0
+Sumerlaeota genera, EC	0	0
+Sumerlaeota genera, EC only (absent from ES)	0	0
+Synergistota genera, ES	0	0
+Synergistota genera, IC	0	0
+Synergistota genera, EC	2	1
+Synergistota genera, EC only (absent from ES)	2	1
+Tectomicrobia genera, ES	1	0
+Tectomicrobia genera, IC	0	0
+Tectomicrobia genera, EC	0	0
+Tectomicrobia genera, EC only (absent from ES)	0	0
+Thermoplasmatota genera, ES	2	1
+Thermoplasmatota genera, IC	0	0
+Thermoplasmatota genera, EC	0	1
+Thermoplasmatota genera, EC only (absent from ES)	0	1
+Thermoproteota genera, ES	2	0
+Thermoproteota genera, IC	0	0
+Thermoproteota genera, EC	0	0
+Thermoproteota genera, EC only (absent from ES)	0	0
+Thermotogota genera, ES	0	0
+Thermotogota genera, IC	0	0
+Thermotogota genera, EC	1	0
+Thermotogota genera, EC only (absent from ES)	1	0
+UBA10199 genera, ES	0	2
+UBA10199 genera, IC	0	0
+UBA10199 genera, EC	0	0
+UBA10199 genera, EC only (absent from ES)	0	0
+Verrucomicrobiota genera, ES	24	13
+Verrucomicrobiota genera, IC	0	0
+Verrucomicrobiota genera, EC	9	2
+Verrucomicrobiota genera, EC only (absent from ES)	8	2
+Vulcanimicrobiota genera, ES	4	0
+Vulcanimicrobiota genera, IC	0	0
+Vulcanimicrobiota genera, EC	0	0
+Vulcanimicrobiota genera, EC only (absent from ES)	0	0
+WOR-3 genera, ES	0	1
+WOR-3 genera, IC	0	0
+WOR-3 genera, EC	0	0
+WOR-3 genera, EC only (absent from ES)	0	0
+Zixibacteria genera, ES	0	3
+Zixibacteria genera, IC	0	0
+Zixibacteria genera, EC	0	0
+Zixibacteria genera, EC only (absent from ES)	0	0

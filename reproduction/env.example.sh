@@ -74,3 +74,10 @@ export PKG_11=/path/to/package/analyses-ibex/11_darkmatter_context/scripts
 # SCAV_RUN is exported by 03_fba_rerun.sbatch for the original_fba/*.py scripts (not set here).
 # Optional (part C): PKG_SEQ_DIR (sequence DB of the bioconda gapseq-1.4.0 package), GAPSMITH_BIN, GAPSMITH_DATA,
 # COBRA_PY, REBUILD_SET, SEQ_DIR, FOLDSEEK_MODULE (foldseek/10-941cd33), MMSEQS_MODULE (mmseqs2/13.4).
+
+# --- Parts D (taxonomic profiles), E (biosynthetic gene clusters), F (structural annotation) ---
+# Run on KAUST Shaheen III with Singularity images; any Slurm cluster with Singularity works.
+export AQ_ROOT=/path/to/aquatic-repro          # inputs/, db/, sw/images/, scripts/pkg/ (read-only for jobs)
+export AQ_WORK=/path/to/scratch/aquatic-repro  # job outputs
+# export AQ_SCRIPTS=$AQ_ROOT/scripts/pkg       # location of reproduction/{D_profiles,E_bgc,F_structure}
+# export BRACKEN_READ_LENGTH=300 BRACKEN_THRESHOLD=10 CHUNK_SIZE=4000 PROSTT5_PARALLEL=8
