@@ -1,3 +1,4 @@
+import json
 #!/usr/bin/env python3
 """
 Generate and clean all figures for the Empty Quarter aquatic culturomics manuscript.
@@ -468,6 +469,10 @@ def generate_fig6_phylo_and_pangenome():
     print("Saved", out_pdf)
 
 
+# Contig lengths of the shared replicon, from the re-executed replicon comparison (the last gene ends before the contig end).
+REPLICON_LENGTHS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "reproduction", "B_comparative", "results", "replicon", "replicon_summary.json")))["contigs"]
+
+
 def generate_fig9_plasmid_and_crossfeeding():
     """Regenerate Fig. 9: Megaplasmid synteny (a, b, c) + Site 60 SMETANA cross-feeding & MRO (d, e)."""
     data_dir = os.path.join(ROOT, "analyses-ibex", "figures", "data")
@@ -564,7 +569,8 @@ def generate_fig9_plasmid_and_crossfeeding():
             for k in kos(r.get("annotation_accessions")):
                 ko_pos[i][k].append((x0 + x1) / 2.0)
         ax_a.text(xs - 5, y + 0.33, label, ha="left", va="bottom", fontsize=9.8, fontweight="bold")
-        ax_a.text(xs - 5, y + 0.14, f"{contig} | {L/1000:.1f} kb plasmid", ha="left", va="bottom", fontsize=7.8, color="#555555")
+        contig_len = next((v["length_bp"] for k, v in REPLICON_LENGTHS.items() if label.replace("\n", " ").strip().startswith(k)), L)
+        ax_a.text(xs - 5, y + 0.14, f"{contig} | {contig_len/1000:.1f} kb plasmid", ha="left", va="bottom", fontsize=7.8, color="#555555")
 
     for i in range(n - 1):
         yA, yB = track_y[i] - arrow_h * 0.55, track_y[i + 1] + arrow_h * 0.55

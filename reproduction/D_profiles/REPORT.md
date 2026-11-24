@@ -13,7 +13,7 @@ Venn sectors and the PERMANOVA statistics in the manuscript equal the regenerate
 | ES amplicons | `scripts/30_ampliseq.sbatch` | nf-core/ampliseq 2.14.0, primers 341F/785R, `--illumina_novaseq`, SBDI-GTDB R10-RS226-1, `--skip_qiime --skip_barrnap --skip_tse` | `ampliseq/` (ASV table, taxonomy, sequences, DADA2 read counts) |
 | ES genus table | `scripts/30_es_genus_table.py` | ASVs with a genus assignment | `es_genus_counts.tsv`, `es_summary.tsv` |
 | Inventories and Table 2 | `scripts/40_genus_inventories.py` | presence = at least one read (ES), Bracken estimate above zero (EC), Sanger 16S genus of an isolate (IC, Table S6) | `genus_presence.tsv`, `table2_counts.tsv`, `venn_counts.tsv`, `per_sample_metrics.tsv`, `names_not_in_gtdb.tsv` |
-| Statistics | `scripts/50_permanova.R` | vegan `adonis2` and `betadisper` on binary Jaccard distances, 9,999 permutations, seed 20261012 | `permanova.tsv`, `pcoa_coordinates.tsv` |
+| Statistics | `scripts/50_permanova.R` | vegan `adonis2` (specimen + workflow, labels permuted within specimens; 7,776 and 216 allocations enumerated) and `betadisper` (9,999 permutations, seed 20261012) on binary Jaccard distances | `permanova.tsv`, `pcoa_coordinates.tsv` |
 | ES composition and chemistry | `scripts/65_composition_chemistry.py` | phylum and genus read shares, unclassified ASVs per rank, chemistry of the six submerged samples (Tables S2, S3) | `es_phylum_percent.tsv`, `es_genus_percent.tsv`, `es_unclassified_by_rank.tsv`, `chemistry_six_samples.tsv` |
 | ASV tree | `scripts/35_asv_tree.sbatch` | MAFFT 7.526 (`--auto`), FastTree 2.1.11 (`-nt -gtr -gamma`) | `ASV_tree.nwk` |
 | Diversity (Table S5, Fig. S3) | `scripts/70_diversity.R` | vegan: rarefaction to 110,746 reads (seed 20261012), richness, Chao1, Shannon, Simpson; `adonis2` on Bray-Curtis (site, then microhabitat); unweighted UniFrac of the six submerged samples, principal coordinates, `envfit` | `table_s5.tsv`, `diversity_stats.tsv`, `bray_pcoa.tsv`, `unifrac_unweighted.tsv`, `unifrac_pcoa.tsv`, `unifrac_envfit.tsv` |
@@ -28,7 +28,7 @@ Venn sectors and the PERMANOVA statistics in the manuscript equal the regenerate
 | IC genera (phyla) | 28 (4) | 13 (3) |
 | EC genera (phyla) | 1,166 (27) | 781 (24) |
 | EC genera absent from ES | 894 (76.7%) | 735 (94.1%) |
-| PERMANOVA R2, P | 0.373, 0.0001 | 0.523, 0.0042 |
+| PERMANOVA R2, P (workflow labels permuted within specimens, complete enumeration) | 0.373, 0.0008 | 0.523, 0.0278 |
 | PERMDISP P | 0.199 | 0.684 |
 
 ## Notes
