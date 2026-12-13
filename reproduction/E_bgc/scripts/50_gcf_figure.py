@@ -54,7 +54,7 @@ with open(RES / "bgc_category_by_class.tsv", "w") as f:
     for c in classes: f.write(f"{c}\t{ngen[c]}\t" + "\t".join(str(cls[c][k]) for k in ORDER) + "\n")
 
 plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False})
-fig = plt.figure(figsize=(14, 6.2)); gs = fig.add_gridspec(2, 3, width_ratios=[1.25, 0.9, 1.5], height_ratios=[1.5, 1], wspace=0.42, hspace=0.3)
+fig = plt.figure(figsize=(14, 7.8)); gs = fig.add_gridspec(2, 3, width_ratios=[1.25, 0.9, 1.5], height_ratios=[1, 1.5], wspace=0.42, hspace=0.3)
 a1 = fig.add_subplot(gs[:, 0]); y = range(len(classes))
 left = [0] * len(classes)
 for k in ORDER:
@@ -65,19 +65,20 @@ multi = [sum(1 for g in G if g["category"] == k and g["regions"] > 1) for k in O
 a2.barh(yy, multi, color=[COL[k] for k in ORDER]); a2.barh(yy, single, left=multi, color=[COL[k] for k in ORDER], alpha=0.45, hatch="///", edgecolor="white")
 a2.set_yticks(yy); a2.set_yticklabels(ORDER); a2.invert_yaxis(); a2.set_xlabel(f"GCFs (n = {len(G)}; hatched: singletons)")
 b1 = fig.add_subplot(gs[0, 2]); n = {p: sum(cnt[p].values()) for p in PART}; T = len(G)
-b1.add_patch(Circle((0.36, 0.5), 0.3, color="#6baed6", alpha=0.6)); b1.add_patch(Circle((0.64, 0.5), 0.3, color="#ef6b5a", alpha=0.6))
+b1.add_patch(Circle((0.36, 0.5), 0.3, color="#0072B2", alpha=0.6)); b1.add_patch(Circle((0.64, 0.5), 0.3, color="#D55E00", alpha=0.6))
 for x, p, lab in ((0.2, "S59", "GCFs"), (0.5, "shared", "shared"), (0.8, "S60", "GCFs")):
     b1.text(x, 0.53, n[p], ha="center", fontsize=17 if p != "shared" else 13, fontweight="bold"); b1.text(x, 0.40, f"{lab} ({100 * n[p] / T:.1f}%)", ha="center", fontsize=8)
 b1.text(0.3, 0.86, "Site 59\nHypersaline pond", ha="center", fontweight="bold"); b1.text(0.7, 0.86, "Site 60\nOasis", ha="center", fontweight="bold")
 b1.set_xlim(0, 1); b1.set_ylim(0.15, 1); b1.set_aspect("equal"); b1.axis("off")
 b2 = fig.add_subplot(gs[1, 2]); lab = {"S59": "Site 59 only", "shared": "Shared", "S60": "Site 60 only"}
-for i, p in enumerate(PART):
-    l = 0
-    for k in ORDER:
-        w = 100 * cnt[p][k] / n[p]; b2.barh(i, w, left=l, color=COL[k]); 
-        if w >= 8: b2.text(l + w / 2, i, f"{w:.0f}", ha="center", va="center", fontsize=7, color="white")
-        l += w
-b2.set_yticks(range(3)); b2.set_yticklabels([f"{lab[p]} (n={n[p]})" for p in PART]); b2.invert_yaxis(); b2.set_xlabel("GCF category composition (%)"); b2.set_xlim(0, 100)
+b2.axis("off")
+cell = [[k, *[f"{100*cnt[p][k]/n[p]:.1f}" for p in PART]] for k in ORDER]
+tab = b2.table(cellText=cell, colLabels=["Category", "59 only", "Shared", "60 only"], cellLoc="right", loc="center", colWidths=[.49,.17,.17,.17])
+tab.auto_set_font_size(False); tab.set_fontsize(6.8); tab.scale(1, .88)
+for (i,j), cell in tab.get_celld().items():
+    cell.set_linewidth(.25)
+    if j==0: cell.set_text_props(ha="left")
+b2.set_title("Category share (%) within partitions: n = 395 / 60 / 313",fontsize=7,pad=4)
 a1.text(-0.45, 1.02, "a", transform=a1.transAxes, fontsize=16, fontweight="bold"); b1.text(-0.05, 1.0, "b", transform=b1.transAxes, fontsize=16, fontweight="bold")
 OUT = ROOT / "figures/clean"
 for ext in ("png", "pdf"): fig.savefig(OUT / f"fig4_bgc.{ext}", dpi=300, bbox_inches="tight")

@@ -6,7 +6,7 @@ from pathlib import Path
 import openpyxl
 HERE = Path(__file__).resolve().parents[1]; ROOT = HERE.parents[1]; RES = HERE / "results"
 NAME = {"S59_MR_MD1": "59-MR-MD1", "S59_MR_MD2": "59-MR-MD2", "S59_MR_SRR1": "59-MR-SR1", "S59_MR_WR1": "59-MR-WR1", "S59_MR_WR2": "59-MR-WR2",
-        "S60_MR_BF1": "60-MR-BF1", "S60_MR_MD2": "60-MR-MD2", "S60_MR_WR1": "60-MR-WR1"}
+        "S60_MR_BF1": "60-MR-BF1", "S60_MR_MD2": "60-MR-MD1", "S60_MR_WR1": "60-MR-WR1"}
 tax = {r["ASV_ID"]: r for r in csv.DictReader(open(RES / "ampliseq/ASV_tax.user.tsv"), delimiter="\t")}
 sp = {r["ASV_ID"]: r.get("Species", "") for r in csv.DictReader(open(RES / "ampliseq/ASV_tax_species.user.tsv"), delimiter="\t")}
 rows = list(csv.DictReader(open(RES / "ampliseq/ASV_table.tsv"), delimiter="\t")); S = [c for c in rows[0] if c != "ASV_ID"]
@@ -39,6 +39,6 @@ with open(RES / "chemistry_six_samples.tsv", "w") as o:
     o.write("sample\t" + "\t".join(v[0] for v in var) + "\n")
     for s in ("59-MR-WR1", "59-MR-WR2", "60-MR-WR1"):
         o.write(s + "\t" + "\t".join(f"{float(W[w][s]) * (32.06/96.06 if v == 'S' else 1):.4g}" for v, w, _ in var) + "\n")
-    for s in ("59-MR-MD1", "59-MR-MD2", "60-MR-MD2"):
+    for s in ("59-MR-MD1", "59-MR-MD2", "60-MR-MD1"):
         o.write(s + "\t" + "\t".join(f"{float(Sd[d][s]):.4g}" for v, _, d in var) + "\n")
 print(open(RES / "chemistry_six_samples.tsv").read()); print(open(RES / "es_unclassified_by_rank.tsv").read())

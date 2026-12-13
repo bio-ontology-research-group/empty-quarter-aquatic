@@ -5,9 +5,9 @@ suppressPackageStartupMessages({library(vegan); library(ape); library(phangorn)}
 set.seed(20261012)
 res <- "results"
 name <- c(S59_MR_MD1="59-MR-MD1", S59_MR_MD2="59-MR-MD2", S59_MR_SRR1="59-MR-SR1", S59_MR_WR1="59-MR-WR1", S59_MR_WR2="59-MR-WR2",
-          S60_MR_BF1="60-MR-BF1", S60_MR_MD2="60-MR-MD2", S60_MR_WR1="60-MR-WR1")
+          S60_MR_BF1="60-MR-BF1", S60_MR_MD2="60-MR-MD1", S60_MR_WR1="60-MR-WR1")
 hab <- c("59-MR-WR1"="Surface water", "59-MR-WR2"="Surface water", "59-MR-MD1"="Sediment", "59-MR-MD2"="Sediment", "59-MR-SR1"="Shoreline soil",
-         "60-MR-WR1"="Surface water", "60-MR-MD2"="Sediment", "60-MR-BF1"="Biofilm")
+         "60-MR-WR1"="Surface water", "60-MR-MD1"="Sediment", "60-MR-BF1"="Biofilm")
 a <- read.delim(file.path(res, "ampliseq/ASV_table.tsv"), row.names = 1, check.names = FALSE)
 m <- t(as.matrix(a)); rownames(m) <- name[rownames(m)]; m <- m[names(hab), ]
 site <- factor(ifelse(grepl("^59", rownames(m)), "Site 59", "Site 60")); habitat <- factor(hab)
@@ -25,7 +25,7 @@ stats <- data.frame(quantity = c("rarefaction_depth", "bray_R2_site", "bray_R2_m
                     value = c(depth, round(ad$R2[1], 3), round(ad$R2[2], 3), round(100 * eb[1], 1), round(100 * eb[2], 1)))
 # unweighted UniFrac of the six submerged water and sediment samples
 tr <- midpoint(read.tree(file.path(res, "ASV_tree.nwk")))
-six <- c("59-MR-WR1", "59-MR-WR2", "59-MR-MD1", "59-MR-MD2", "60-MR-WR1", "60-MR-MD2")
+six <- c("59-MR-WR1", "59-MR-WR2", "59-MR-MD1", "59-MR-MD2", "60-MR-WR1", "60-MR-MD1")
 p <- r[six, ] > 0; p <- p[, colSums(p) > 0]; tr <- keep.tip(tr, colnames(p)); tr <- reorder(tr, "postorder")
 nt <- Ntip(tr); has <- matrix(FALSE, nrow = nt + tr$Nnode, ncol = length(six))
 has[seq_len(nt), ] <- t(p[, tr$tip.label])

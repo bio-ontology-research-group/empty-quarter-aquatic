@@ -5,5 +5,5 @@ sample	site	microhabitat	shannon_ln	simpson	chao1	asv_richness	nonchimeric_reads
 59-MR-MD2	Site 59	Sediment	4.465	0.974	493	481	520535
 59-MR-SR1	Site 59	Shoreline soil	8.195	0.998	8718.48	8394	385988
 60-MR-WR1	Site 60	Surface water	1.609	0.665	368.45	261	424070
-60-MR-MD2	Site 60	Sediment	2.32	0.833	409.29	257	530107
+60-MR-MD1	Site 60	Sediment	2.32	0.833	409.29	257	530107
 60-MR-BF1	Site 60	Biofilm	3.982	0.914	478.5	471	530790

@@ -228,7 +228,7 @@ pf_mtnW	PF02788 genomes that carry KOfam RuBisCO-like protein MtnW K08965 (Form 
 rbcL_S60_set	Site 60 genomes with KOfam K01601 among PF02788 genomes vs the six CBB genomes named in the text	sections/03_results.tex:217	EQ60_MAG03; EQ60_MAG24; EQ60_MAG26; EQ60_MAG40; MR60-2; MR60-28	NA	EQ60_MAG03; EQ60_MAG18; EQ60_MAG24; EQ60_MAG26; EQ60_MAG27; EQ60_MAG28; EQ60_MAG40; MR60-2; MR60-28	differs			text: six CBB-competent genomes (from the metabolic models)
 hpem	HPEM-7 vs HPEM-15 metagenome copy densities	sections/03_results.tex:156	2.64 vs 1.40 etc.	NA	NA	not re-run			metagenomic assemblies of the enrichments are not in the package (only the 211 genomes)
 excluded18	18 isolate assemblies excluded by 16S identity / co-binning	sections/02_methods.tex:36	18	NA	NA	not re-run			excluded assemblies not in the package
-stat_contigs_S7S8	per-genome agreement: contig count = Table S7/S8	per-genome		211	209/211 (99.1%)	agreement	floor 0.99		211 genomes matched to a Table S7/S8 row
+stat_contigs_S7S8	per-genome agreement: contig count = Table S7/S8	per-genome		211	211/211 (100.0%)	agreement	floor 0.99		211 genomes matched to a Table S7/S8 row
 stat_len_S7S8	per-genome agreement: total length = Table S7/S8	per-genome		211	211/211 (100.0%)	agreement	floor 0.99		
 stat_n50_S7S8	per-genome agreement: N50 = Table S7/S8	per-genome		211	211/211 (100.0%)	agreement	floor 0.99		
 stat_gc_S7S8	per-genome agreement: GC within 0.01 (S7) / 0.5 (S8, two decimals of a fraction) percentage points of Table S7/S8	per-genome		211	211/211 (100.0%)	agreement	floor 0.99		

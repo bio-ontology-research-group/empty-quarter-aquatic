@@ -1,0 +1,55 @@
+KO	category	gene	description	n70_with	n150_with	mean_copies_70	mean_copies_150	copies_per_Mbp_70	copies_per_Mbp_150
+K06718	ectoine_biosynth	ectA	L-2,4-diaminobutyrate acetyltransferase (EctA)	4	3	0.857	0.800	0.1952	0.2019
+K00836	ectoine_biosynth	ectB	diaminobutyrate-2-oxoglutarate transaminase (EctB)	4	4	0.714	0.800	0.1478	0.1966
+K06720	ectoine_biosynth	ectC	ectoine synthase (EctC)	4	4	0.571	0.800	0.1264	0.1966
+K10674	ectoine_biosynth	ectD	ectoine hydroxylase (EctD)	4	3	0.857	0.800	0.1909	0.2019
+K06014	ectoine_transport	ehuA	ectoine/hydroxyectoine ABC transporter ATP-binding (EhuA/UehA)	0	0	0.000	0.000	0.0000	0.0000
+K00544	glycine_betaine_biosynth	betA	choline dehydrogenase (BetA)	0	2	0.000	0.400	0.0000	0.0979
+K00130	glycine_betaine_biosynth	betB	betaine-aldehyde dehydrogenase (BetB)	2	4	0.286	1.000	0.0688	0.2483
+K00499	glycine_betaine_biosynth	gbsA	glycine/sarcosine/betaine pathway aldehyde dehydrogenase	0	0	0.000	0.000	0.0000	0.0000
+K03568	glycine_betaine_biosynth	gsmt	glycine sarcosine N-methyltransferase	3	2	0.429	0.400	0.1006	0.0986
+K05521	glycine_betaine_transport	betS	betaine/carnitine/choline BCCT transporter	0	0	0.000	0.000	0.0000	0.0000
+K02000	gb_proline_abc	proV	glycine betaine/proline ABC transporter ATP-binding (ProV/OpuAA)	4	4	0.857	1.000	0.2072	0.2483
+K02001	gb_proline_abc	proW	glycine betaine/proline ABC transporter permease (ProW)	4	4	0.857	1.000	0.2072	0.2483
+K02002	gb_proline_abc	proX	glycine betaine/proline ABC substrate-binding (ProX/OpuAC)	4	5	1.857	3.200	0.4454	0.8307
+K05845	gb_proline_abc	opuC	osmoprotectant transport ABC (OpuC/OpuB substrate-binding)	4	4	0.571	1.600	0.1369	0.3887
+K05846	gb_proline_abc	opuBD	osmoprotectant transport ABC permease (OpuBD)	4	4	0.857	2.400	0.2057	0.5853
+K05847	gb_proline_abc	opuA_atp	osmoprotectant transport ABC ATP-binding (OpuA)	4	4	0.571	1.400	0.1369	0.3416
+K02168	glycine_betaine_biosynth	betI	choline ABC / Bet regulon	4	2	0.857	0.600	0.1909	0.1501
+K11069	gb_proline_abc	potD	spermidine/putrescine-like / compatible solute ABC binding	2	0	0.286	0.000	0.0576	0.0000
+K03451	choline_transport	betT	choline BCCT transporter (BetT)	2	4	0.571	1.600	0.1370	0.3885
+K02567	trehalose_biosynth	otsA	trehalose-6-phosphate synthase (OtsA)	0	0	0.000	0.000	0.0000	0.0000
+K01087	trehalose_biosynth	otsB	trehalose-6-phosphatase (OtsB)	4	1	0.714	0.400	0.1553	0.1030
+K03719	regulator	lrp	leucine-responsive / osmo regulator	5	2	1.286	1.800	0.2901	0.4371
+K03313	na_h_antiport	nhaB	Na+/H+ antiporter NhaB	0	0	0.000	0.000	0.0000	0.0000
+K03315	na_h_antiport	nhaC	Na+/H+ antiporter NhaC	5	4	1.000	0.800	0.2191	0.2346
+K03316	na_h_antiport	nhaA	Na+/H+ antiporter NhaA	3	2	0.429	0.400	0.1028	0.1413
+K07300	na_h_antiport	nhaD	Na+/H+ antiporter NhaD	0	0	0.000	0.000	0.0000	0.0000
+K05802	na_h_antiport	chaA	Ca2+/Na+:H+ antiporter ChaA	2	2	0.286	0.400	0.0688	0.0986
+K05559	mrp_antiport	mnhA	multicomponent Na+/H+ antiporter MnhA/MrpA	4	2	0.571	0.400	0.1221	0.0986
+K05560	mrp_antiport	mnhB	multicomponent Na+/H+ antiporter MnhB/MrpB	4	2	0.571	0.400	0.1221	0.0986
+K05561	mrp_antiport	mnhC	multicomponent Na+/H+ antiporter MnhC/MrpC	3	2	0.429	0.400	0.0902	0.0986
+K05562	mrp_antiport	mnhD	multicomponent Na+/H+ antiporter MnhD/MrpD	3	2	0.429	0.400	0.0902	0.0986
+K05563	mrp_antiport	mnhE	multicomponent Na+/H+ antiporter MnhE/MrpE	3	2	0.429	0.400	0.0902	0.0986
+K05564	mrp_antiport	mnhF	multicomponent Na+/H+ antiporter MnhF/MrpF	3	2	0.429	0.400	0.0902	0.0986
+K05565	mrp_antiport	mnhG	multicomponent Na+/H+ antiporter MnhG/MrpG	7	4	1.143	1.200	0.2553	0.2952
+K03455	na_h_antiport	nhaP	monovalent cation/H+ antiporter (NhaP/CPA1)	0	0	0.000	0.000	0.0000	0.0000
+K11105	mrp_antiport	mrpA2	Na+/H+ antiporter subunit	5	4	0.714	1.000	0.1525	0.2428
+K03499	k_uptake	trkA	Trk K+ uptake NAD-binding (TrkA)	7	5	1.714	1.800	0.3863	0.4827
+K03498	k_uptake	trkH	Trk K+ uptake permease (TrkH)	7	5	1.857	2.400	0.4225	0.6704
+K03549	k_uptake	kup	low-affinity K+ uptake (Kup/TrkD)	0	0	0.000	0.000	0.0000	0.0000
+K10716	k_uptake	ktrA	Ktr K+ uptake regulator (KtrA)	4	2	0.571	0.400	0.1221	0.0986
+K10715	k_uptake	ktrB	Ktr K+ uptake permease (KtrB)	0	0	0.000	0.000	0.0000	0.0000
+K01546	k_uptake	kdpA	K+-transporting ATPase A (KdpA)	0	0	0.000	0.000	0.0000	0.0000
+K01547	k_uptake	kdpB	K+-transporting ATPase B (KdpB)	0	0	0.000	0.000	0.0000	0.0000
+K01548	k_uptake	kdpC	K+-transporting ATPase C (KdpC)	0	0	0.000	0.000	0.0000	0.0000
+K07646	k_uptake	kdpD	K+ sensor histidine kinase (KdpD)	0	1	0.000	0.200	0.0000	0.0471
+K07667	k_uptake	kdpE	K+ response regulator (KdpE)	1	1	0.143	0.200	0.0304	0.0471
+K09699	k_efflux	kefB	glutathione-regulated K+ efflux (KefB)	3	5	0.857	1.800	0.2028	0.5639
+K11747	k_efflux	kefC	glutathione-regulated K+ efflux (KefC)	4	2	0.571	0.400	0.1221	0.0986
+K05802	cation_antiport	chaA2	cation/H+ antiporter	2	2	0.286	0.400	0.0688	0.0986
+K16012	glycerol_osmo	glpF	glycerol uptake facilitator (aquaglyceroporin)	2	2	0.286	0.400	0.0688	0.0933
+K00864	glycerol_osmo	glpK	glycerol kinase (GlpK)	5	4	0.714	1.000	0.1583	0.2428
+K00057	glycerol_osmo	gpsA	glycerol-3-P dehydrogenase (compatible-solute glycerol)	6	5	0.857	1.000	0.1887	0.2864
+K06217	stress	mscS	small-conductance mechanosensitive channel (MscS)	6	5	0.857	1.000	0.1887	0.2864
+K03282	stress	mscL	large-conductance mechanosensitive channel (MscL)	7	4	1.143	0.800	0.2510	0.1966

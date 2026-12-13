@@ -23,7 +23,9 @@ for r in csv.DictReader(open(RES / "ampliseq/ASV_table.tsv"), delimiter="\t"):
     for s, v in r.items():
         if s != "ASV_ID" and int(v) > 0: counts[(s, t["Genus"])] += int(v); kept[s] += int(v)
 def canon(s):                      # S59_MR_SRR1 -> 59-SR1
-    site, _, smp = s.split("_"); return site[1:] + "-" + smp.replace("SRR", "SR")
+    site, _, smp = s.split("_")
+    value = site[1:] + "-" + smp.replace("SRR", "SR")
+    return "60-MD1" if value == "60-MD2" else value
 with open(RES / "es_genus_counts.tsv", "w") as f:
     f.write("sample\tgenus\tphylum\treads\n")
     for (s, g), v in sorted(counts.items()): f.write(f"{canon(s)}\t{g}\t{phylum[g]}\t{v}\n")

@@ -38,5 +38,4 @@ The structure search ran as 21 array tasks on 192-core nodes (about 39,000 core 
   database releases were not archived. This run searches every representative of both catalogues.
 - The DIAMOND settings are the choice of this run (the first analysis did not record them).
 - Lengths exclude the stop symbol.
-- The 393 candidate families (`NPF`) of Text S2 come from a separate archived analysis
-  (`analyses-ibex/11_darkmatter_context`) and were not re-run here.
+- Candidate protein families (`394` NPF clusters, `65` recurring in >=3 genomes) were re-executed separately in Part G (`reproduction/G_candidate_families/`). Both Part F and Part G are archived auxiliary analyses omitted from the revised manuscript supplement.

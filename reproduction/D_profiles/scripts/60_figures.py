@@ -40,6 +40,7 @@ def strip(ax, key, ylabel):
     ax.set_xticks(xs); ax.set_xticklabels(lab); ax.set_ylabel(ylabel); ax.set_xlim(-0.7, 4.3)
 a = fig.add_subplot(gs[0, 0:3]); strip(a, "recall", "ES-normalized recall")
 b = fig.add_subplot(gs[0, 3:6]); strip(b, "enriched_ratio", "ES-normalized enriched genera"); b.set_yscale("symlog", linthresh=1); b.set_yticks([0, 1, 10, 40]); b.set_yticklabels(["0", "1", "10", "40"]); b.set_ylim(-0.1, 60)
+b.annotate("59-MR-MD1\n912 / 23 = 39.65", xy=(0.86, 39.6522), xytext=(2.0, 18), fontsize=7, arrowprops=dict(arrowstyle="->", lw=0.7))
 c1 = fig.add_subplot(gs[0, 6:9]); venn(c1, V["S59"], "Site 59", 10); c2 = fig.add_subplot(gs[0, 9:12]); venn(c2, V["S60"], "Site 60", 10)
 dax = []
 for i, (s, sl) in enumerate(SITES):

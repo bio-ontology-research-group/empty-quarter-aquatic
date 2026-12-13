@@ -45,10 +45,35 @@
       }
     },
     "S59_soil": {
-      "clusters": 19,
+      "clusters": 27,
       "sources": {
+        "MAG": 8,
         "MAG+WGS": 1,
         "WGS": 18
+      }
+    },
+    "S59_surfacewater": {
+      "clusters": 9,
+      "sources": {
+        "MAG+WGS": 3,
+        "WGS": 4,
+        "MAG": 2
+      }
+    },
+    "S60_biofilm": {
+      "clusters": 30,
+      "sources": {
+        "WGS": 11,
+        "MAG": 16,
+        "MAG+WGS": 3
+      }
+    },
+    "S60_sediment": {
+      "clusters": 17,
+      "sources": {
+        "MAG+WGS": 2,
+        "MAG": 14,
+        "WGS": 1
       }
     },
     "S60_surfacewater": {
@@ -62,19 +87,21 @@
   },
   "phylogenetic_tests": {
     "planned": 12,
-    "finite": 10,
-    "t4ss_nominal_p": 0.0131,
-    "BH_ten_finite": 0.131,
-    "BH_twelve_planned_sensitivity": 0.1572
+    "finite": 11,
+    "t4ss_nominal_p": 0.0131236273852248,
+    "BH_eleven_finite": 0.1443599012374728,
+    "BH_twelve_planned_sensitivity": 0.157483528622697
   },
-  "GCF_one_site_fraction": 0.9330143540669856,
-  "MAG_no_match_fraction": 0.6318427606807865,
-  "WGS_no_match_fraction": 0.24801819443247083,
-  "WGS_structure_only": 42890,
-  "MAG_structure_only": 306,
+  "GCF_one_site_fraction": 0.921875,
+  "bvbrc_permanova": {
+    "habitat_R2": 0.0958659367648445,
+    "habitat_p": 0.001,
+    "site_R2": 0.0251026375350335,
+    "site_p": 0.001
+  },
   "rakpr_crosswalk": {
     "total_wgs": 124,
-    "in_rakpr_122": 109,
+    "in_rakpr_hq_mq": 109,
     "rakpr_sc_clusters": 66
   },
   "figure_order": [
@@ -94,6 +121,6 @@
     "fig:7",
     "fig:8"
   ],
-  "bibtex_entries": 114,
+  "bibtex_entries": 115,
   "validation": "All assertions passed"
 }

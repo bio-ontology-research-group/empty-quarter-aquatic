@@ -1,0 +1,16 @@
+category	mean_copies_per_genome_70	mean_copies_per_genome_150	mean_copies_per_Mbp_70	mean_copies_per_Mbp_150
+cation_antiport	0.286	0.400	0.0688	0.0986
+choline_transport	0.571	1.600	0.1370	0.3885
+ectoine_biosynth	3.000	3.200	0.6603	0.7968
+ectoine_transport	0.000	0.000	0.0000	0.0000
+gb_proline_abc	5.857	10.600	1.3969	2.6428
+glycerol_osmo	1.857	2.400	0.4158	0.6225
+glycine_betaine_biosynth	1.571	2.400	0.3603	0.5950
+glycine_betaine_transport	0.000	0.000	0.0000	0.0000
+k_efflux	1.429	2.200	0.3249	0.6625
+k_uptake	4.286	5.000	0.9614	1.3460
+mrp_antiport	4.714	4.600	1.0127	1.1297
+na_h_antiport	1.714	1.600	0.3907	0.4746
+regulator	1.286	1.800	0.2901	0.4371
+stress	2.000	1.800	0.4397	0.4829
+trehalose_biosynth	0.714	0.400	0.1553	0.1030

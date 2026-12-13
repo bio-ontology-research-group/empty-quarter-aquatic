@@ -12,12 +12,12 @@ gtdb_phylum = {r["gtdb_genus"]: r["gtdb_phylum"] for r in m.values()}
 rows = []          # method, site, sample, genus, phylum
 dropped = collections.Counter()
 # One sample name per water or sediment sample across the three workflows. The two EC libraries of 59-SR1
-# (70 and 150 mL inoculum) are pooled; the Site 60 mud sample is labelled MD1 in the EC library sheet and
+# (70 and 150 g/L NaCl) are pooled; the Site 60 mud sample is labelled MD1 in the EC library sheet and
 # MD2 in the amplicon and isolate sheets.
 def canon(s):
     s = s.split("_", 1)[1] if s[:2].isdigit() and s[2] == "_" else s
     s = s.replace("-MR-", "-").replace("-70", "").replace("-150", "")
-    return "60-MD2" if s == "60-MD1" else s
+    return "60-MD1" if s in ("60-MD1", "60-MD2") else s
 # EC: Bracken genus estimates > 0
 for d in sorted((RES / "kraken").iterdir()):
     for r in csv.DictReader(open(d / "bracken.genus.tsv"), delimiter="\t"):
