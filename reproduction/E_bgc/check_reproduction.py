@@ -23,8 +23,9 @@ num = lambda q: f"{int(S[q]['n']):,}".replace(",", "{,}")
 need = [f"formed ${num('GCFs')}$ GCFs", f"${num('singleton GCFs')}$ (${S['singleton GCFs']['percent_of_GCFs']}\\%$) were singletons",
         f"${num('GCFs in one class')}$ GCFs (${S['GCFs in one class']['percent_of_GCFs']}\\%$)", f"${num('GCFs in one genus')}$ (${S['GCFs in one genus']['percent_of_GCFs']}\\%$) to one genus",
         f"${num('site-restricted GCFs')}$ of ${num('GCFs')}$ GCFs (${S['site-restricted GCFs']['percent_of_GCFs']}\\%$)",
-        f"${num('Site 59 only')}$ exclusive GCFs, ${S['Site 59 only']['percent_of_GCFs']}\\%$", f"${num('Site 60 only')}$ exclusive GCFs, ${S['Site 60 only']['percent_of_GCFs']}\\%$",
-        f"${num('shared between sites')}$ GCFs, ${S['shared between sites']['percent_of_GCFs']}\\%$"]
+        f"${num('Site 59 only')}$ (${S['Site 59 only']['percent_of_GCFs']}\\%$) exclusive to Site~59", f"${num('Site 60 only')}$ (${S['Site 60 only']['percent_of_GCFs']}\\%$) to Site~60",
+        f"${num('shared between sites')}$ (${S['shared between sites']['percent_of_GCFs']}\\%$)",
+        f"${num('multi-member GCFs in one genus')}$ of the ${num('multi-member GCFs')}$", f"${num('multi-member GCFs at one site')}$"]
 bad += [f"manuscript lacks: {n}" for n in need if n not in tex]
 print("\n".join(bad) if bad else f"part E: {len(mine)} genomes, {S['regions']['n']} regions, {S['GCFs']['n']} GCFs; manuscript values match")
 sys.exit(1 if bad else 0)

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Fig. 4 and the GCF category table from results/gcf_membership.tsv.
+"""Fig. S10 (quantitative GCF summary) and the GCF category table from results/gcf_membership.tsv.
 Each region gets one of 12 broad categories from its antiSMASH product list (rules below); a GCF takes the most
 frequent category of its member regions. Writes results/gcf_categories.tsv, results/gcf_category_by_partition.tsv,
-results/bgc_category_by_class.tsv and figures/clean/fig4_bgc.{png,pdf}."""
+results/bgc_category_by_class.tsv and figures/clean/figS10_gcf_summary.{png,pdf}."""
 import csv, collections
 from pathlib import Path
 import matplotlib; matplotlib.use("Agg")
@@ -36,7 +36,7 @@ for g, rs in fam.items():
     sites = {r["site"] for r in rs}
     G.append({"gcf": g, "category": cat, "regions": len(rs), "partition": "shared" if len(sites) > 1 else sites.pop()})
 with open(RES / "gcf_categories.tsv", "w") as f:
-    f.write("gcf\tcategory\tregions\tpartition\n"); f.writelines(f"{g['gcf']}\t{g['category']}\t{g['regions']}\t{g['partition']}\n" for g in sorted(G, key=lambda g: int(g["gcf"])))
+    f.write("gcf\tcategory\tregions\tpartition\n"); f.writelines(f"{g['gcf']}\t{g['category']}\t{g['regions']}\t{g['partition']}\n" for g in sorted(G, key=lambda g: g["gcf"]))
 PART = ["S59", "shared", "S60"]; cnt = {p: collections.Counter(g["category"] for g in G if g["partition"] == p) for p in PART}
 with open(RES / "gcf_category_by_partition.tsv", "w") as f:
     f.write("category\t" + "\t".join(f"{p}_n\t{p}_pct" for p in PART) + "\n")
@@ -78,8 +78,8 @@ tab.auto_set_font_size(False); tab.set_fontsize(6.8); tab.scale(1, .88)
 for (i,j), cell in tab.get_celld().items():
     cell.set_linewidth(.25)
     if j==0: cell.set_text_props(ha="left")
-b2.set_title("Category share (%) within partitions: n = 395 / 60 / 313",fontsize=7,pad=4)
+b2.set_title(f"Category share (%) within partitions: n = {n['S59']} / {n['shared']} / {n['S60']}",fontsize=7,pad=4)
 a1.text(-0.45, 1.02, "a", transform=a1.transAxes, fontsize=16, fontweight="bold"); b1.text(-0.05, 1.0, "b", transform=b1.transAxes, fontsize=16, fontweight="bold")
 OUT = ROOT / "figures/clean"
-for ext in ("png", "pdf"): fig.savefig(OUT / f"fig4_bgc.{ext}", dpi=300, bbox_inches="tight")
+for ext in ("png", "pdf"): fig.savefig(OUT / f"figS10_gcf_summary.{ext}", dpi=300, bbox_inches="tight")
 print(open(RES / "gcf_category_by_partition.tsv").read())

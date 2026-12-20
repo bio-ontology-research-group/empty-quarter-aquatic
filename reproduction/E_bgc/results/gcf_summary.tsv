@@ -1,10 +1,13 @@
 quantity	n	percent_of_GCFs
 regions	1538	
-GCFs	768	
-singleton GCFs	519	67.6
-GCFs in one class	766	99.7
-GCFs in one genus	753	98.0
-site-restricted GCFs	708	92.2
-Site 59 only	395	51.4
-Site 60 only	313	40.8
-shared between sites	60	7.8
+GCFs	836	
+singleton GCFs	581	69.5
+GCFs in one class	834	99.8
+GCFs in one genus	822	98.3
+multi-member GCFs	255	30.5
+multi-member GCFs in one genus	241	
+multi-member GCFs at one site	199	
+site-restricted GCFs	780	93.3
+Site 59 only	433	51.8
+Site 60 only	347	41.5
+shared between sites	56	6.7
